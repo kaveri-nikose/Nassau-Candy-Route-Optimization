@@ -1,0 +1,10 @@
+﻿venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+_backup_archive/
+_script_archive/
+_setup_backup/
+.DS_Store
+*.log

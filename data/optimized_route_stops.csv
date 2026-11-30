@@ -1,0 +1,1284 @@
+Factory,Stop_Number,Stop_Type,Country,State,City,Latitude,Longitude,Leg_Distance_KM,Cumulative_Distance_KM
+Lot's O' Nuts,1,Destination,United States,Arizona,Chandler,33.282765,-111.851819,45.25,45.25
+Lot's O' Nuts,2,Destination,United States,Arizona,Gilbert,33.310345,-111.743121,10.56,55.81
+Lot's O' Nuts,3,Destination,United States,Arizona,Mesa,33.400626,-111.716487,10.34,66.15
+Lot's O' Nuts,4,Destination,United States,Arizona,Tempe,33.388414,-111.931782,20.03,86.18
+Lot's O' Nuts,5,Destination,United States,Arizona,Phoenix,33.572154,-112.090132,25.16,111.35
+Lot's O' Nuts,6,Destination,United States,Arizona,Glendale,33.533111,-112.189901,10.21,121.56
+Lot's O' Nuts,7,Destination,United States,Arizona,Avondale,33.313236,-112.328928,27.64,149.2
+Lot's O' Nuts,8,Destination,United States,Arizona,Peoria,33.786186,-112.308042,52.63,201.83
+Lot's O' Nuts,9,Destination,United States,Arizona,Scottsdale,33.684272,-111.861448,42.82,244.65
+Lot's O' Nuts,10,Destination,United States,Arizona,Tucson,32.153036,-110.870773,193.75,438.41
+Lot's O' Nuts,11,Destination,United States,Arizona,Sierra Vista,31.56541,-110.314508,83.84,522.25
+Lot's O' Nuts,12,Destination,United States,New Mexico,Las Cruces,32.326444,-106.789695,343.16,865.41
+Lot's O' Nuts,13,Destination,United States,Texas,El Paso,31.84778,-106.431106,63.04,928.45
+Lot's O' Nuts,14,Destination,United States,New Mexico,Carlsbad,32.40079,-104.241012,215.21,1143.66
+Lot's O' Nuts,15,Destination,United States,Texas,Odessa,31.880461,-102.345314,187.63,1331.28
+Lot's O' Nuts,16,Destination,United States,Texas,San Angelo,31.441078,-100.450499,185.87,1517.15
+Lot's O' Nuts,17,Destination,United States,Texas,Lubbock,33.561901,-101.888883,271.67,1788.82
+Lot's O' Nuts,18,Destination,United States,New Mexico,Clovis,34.438569,-103.194194,154.86,1943.68
+Lot's O' Nuts,19,Destination,United States,Texas,Amarillo,35.198064,-101.833107,150.23,2093.91
+Lot's O' Nuts,20,Destination,United States,Oklahoma,Lawton,34.617172,-98.4214,317.72,2411.63
+Lot's O' Nuts,21,Destination,United States,Oklahoma,Norman,35.240569,-97.345299,120.12,2531.75
+Lot's O' Nuts,22,Destination,United States,Oklahoma,Oklahoma City,35.467079,-97.513657,29.45,2561.21
+Lot's O' Nuts,23,Destination,United States,Oklahoma,Edmond,35.673807,-97.413076,24.72,2585.93
+Lot's O' Nuts,24,Destination,United States,Oklahoma,Tulsa,36.127949,-95.902316,145.14,2731.07
+Lot's O' Nuts,25,Destination,United States,Oklahoma,Broken Arrow,36.036529,-95.780996,14.91,2745.98
+Lot's O' Nuts,26,Destination,United States,Oklahoma,Muskogee,35.743797,-95.356405,50.22,2796.2
+Lot's O' Nuts,27,Destination,United States,Arkansas,Fayetteville,36.071455,-94.166564,113.18,2909.39
+Lot's O' Nuts,28,Destination,United States,Arkansas,Rogers,36.318085,-94.152287,27.45,2936.84
+Lot's O' Nuts,29,Destination,United States,Missouri,Springfield,37.194157,-93.292642,123.91,3060.75
+Lot's O' Nuts,30,Destination,United States,Missouri,Jefferson City,38.567461,-92.175254,181.48,3242.23
+Lot's O' Nuts,31,Destination,United States,Missouri,Columbia,38.94729,-92.326387,44.22,3286.45
+Lot's O' Nuts,32,Destination,United States,Illinois,Quincy,39.933675,-91.379304,136.54,3423.0
+Lot's O' Nuts,33,Destination,United States,Iowa,Burlington,40.807102,-91.123676,99.51,3522.5
+Lot's O' Nuts,34,Destination,United States,Iowa,Iowa City,41.655661,-91.530859,100.31,3622.81
+Lot's O' Nuts,35,Destination,United States,Iowa,Cedar Rapids,41.96419,-91.67917,36.44,3659.26
+Lot's O' Nuts,36,Destination,United States,Iowa,Marion,42.044596,-91.58616,11.79,3671.04
+Lot's O' Nuts,37,Destination,United States,Iowa,Dubuque,42.498901,-90.707258,88.21,3759.26
+Lot's O' Nuts,38,Destination,United States,Illinois,Freeport,42.289011,-89.634265,91.15,3850.41
+Lot's O' Nuts,39,Destination,United States,Illinois,Rockford,42.2593,-89.063478,47.08,3897.49
+Lot's O' Nuts,40,Destination,United States,Illinois,Woodstock,42.309542,-88.435342,51.97,3949.46
+Lot's O' Nuts,41,Destination,United States,Illinois,Buffalo Grove,42.165981,-87.961826,42.12,3991.59
+Lot's O' Nuts,42,Destination,United States,Illinois,Wheeling,42.129614,-87.921503,5.23,3996.82
+Lot's O' Nuts,43,Destination,United States,Illinois,Arlington Heights,42.097362,-87.981671,6.12,4002.94
+Lot's O' Nuts,44,Destination,United States,Illinois,Des Plaines,42.034398,-87.901136,9.65,4012.6
+Lot's O' Nuts,45,Destination,United States,Illinois,Park Ridge,42.011762,-87.843434,5.39,4017.99
+Lot's O' Nuts,46,Destination,United States,Illinois,Glenview,42.085162,-87.827388,8.27,4026.26
+Lot's O' Nuts,47,Destination,United States,Illinois,Skokie,42.03597,-87.739994,9.05,4035.31
+Lot's O' Nuts,48,Destination,United States,Illinois,Evanston,42.046391,-87.694352,3.94,4039.25
+Lot's O' Nuts,49,Destination,United States,Illinois,Highland Park,42.182372,-87.810845,17.92,4057.17
+Lot's O' Nuts,50,Destination,United States,Illinois,Oak Park,41.887164,-87.78994,32.87,4090.04
+Lot's O' Nuts,51,Destination,United States,Illinois,Chicago,41.837045,-87.684939,10.33,4100.37
+Lot's O' Nuts,52,Destination,United States,Illinois,Elmhurst,41.897014,-87.943657,22.44,4122.81
+Lot's O' Nuts,53,Destination,United States,Illinois,Carol Stream,41.920346,-88.133223,15.9,4138.71
+Lot's O' Nuts,54,Destination,United States,Illinois,Saint Charles,41.919447,-88.310743,14.69,4153.39
+Lot's O' Nuts,55,Destination,United States,Illinois,Aurora,41.763455,-88.290099,17.43,4170.82
+Lot's O' Nuts,56,Destination,United States,Illinois,Oswego,41.68322,-88.338849,9.8,4180.62
+Lot's O' Nuts,57,Destination,United States,Illinois,Naperville,41.749173,-88.162019,16.41,4197.03
+Lot's O' Nuts,58,Destination,United States,Illinois,Bolingbrook,41.687466,-88.106215,8.28,4205.31
+Lot's O' Nuts,59,Destination,United States,Illinois,Romeoville,41.627924,-88.101182,6.63,4211.94
+Lot's O' Nuts,60,Destination,United States,Illinois,Frankfort,41.507025,-87.870966,23.4,4235.34
+Lot's O' Nuts,61,Destination,United States,Illinois,Tinley Park,41.568579,-87.804217,8.82,4244.15
+Lot's O' Nuts,62,Destination,United States,Indiana,La Porte,41.606072,-86.713679,90.79,4334.95
+Lot's O' Nuts,63,Destination,United States,Indiana,South Bend,41.676643,-86.268809,37.79,4372.74
+Lot's O' Nuts,64,Destination,United States,Indiana,Mishawaka,41.676606,-86.165356,8.59,4381.33
+Lot's O' Nuts,65,Destination,United States,Indiana,Elkhart,41.691543,-85.962248,16.95,4398.28
+Lot's O' Nuts,66,Destination,United States,Michigan,Holland,42.767049,-86.098572,120.12,4518.4
+Lot's O' Nuts,67,Destination,United States,Michigan,Grand Rapids,42.961156,-85.65557,42.07,4560.46
+Lot's O' Nuts,68,Destination,United States,Michigan,Lansing,42.714341,-84.560889,93.38,4653.84
+Lot's O' Nuts,69,Destination,United States,Michigan,Jackson,42.243441,-84.404858,53.9,4707.74
+Lot's O' Nuts,70,Destination,United States,Michigan,Ann Arbor,42.276147,-83.73086,55.59,4763.33
+Lot's O' Nuts,71,Destination,United States,Michigan,Canton,42.307541,-83.485775,20.46,4783.79
+Lot's O' Nuts,72,Destination,United States,Michigan,Westland,42.319173,-83.380778,8.73,4792.52
+Lot's O' Nuts,73,Destination,United States,Michigan,Dearborn Heights,42.335671,-83.288832,7.78,4800.3
+Lot's O' Nuts,74,Destination,United States,Michigan,Dearborn,42.313057,-83.211488,6.84,4807.13
+Lot's O' Nuts,75,Destination,United States,Michigan,Lincoln Park,42.243291,-83.181258,8.15,4815.28
+Lot's O' Nuts,76,Destination,United States,Michigan,Taylor,42.225283,-83.267691,7.39,4822.67
+Lot's O' Nuts,77,Destination,United States,Michigan,Trenton,42.140058,-83.192914,11.3,4833.98
+Lot's O' Nuts,78,Destination,United States,Michigan,Detroit,42.383037,-83.102237,28.03,4862.01
+Lot's O' Nuts,79,Destination,United States,Michigan,Oak Park,42.464943,-83.18241,11.24,4873.24
+Lot's O' Nuts,80,Destination,United States,Michigan,Royal Oak,42.507816,-83.15389,5.31,4878.55
+Lot's O' Nuts,81,Destination,United States,Michigan,Sterling Heights,42.581206,-83.030316,13.0,4891.56
+Lot's O' Nuts,82,Destination,United States,Michigan,Roseville,42.507586,-82.936582,11.22,4902.78
+Lot's O' Nuts,83,Destination,United States,Michigan,Rochester Hills,42.663484,-83.159196,25.15,4927.93
+Lot's O' Nuts,84,Destination,United States,Michigan,Saginaw,43.419945,-83.950172,105.86,5033.8
+Lot's O' Nuts,85,Destination,United States,Michigan,Midland,43.624796,-84.231984,32.17,5065.97
+Lot's O' Nuts,86,Destination,United States,Michigan,Mount Pleasant,43.59671,-84.775972,43.91,5109.88
+Lot's O' Nuts,87,Destination,United States,Ohio,Toledo,41.664071,-83.581861,236.05,5345.93
+Lot's O' Nuts,88,Destination,United States,Ohio,Bowling Green,41.377677,-83.649584,32.34,5378.27
+Lot's O' Nuts,89,Destination,United States,Ohio,Marion,40.596746,-83.123185,97.43,5475.7
+Lot's O' Nuts,90,Destination,United States,Ohio,Dublin,40.113304,-83.145774,53.79,5529.49
+Lot's O' Nuts,91,Destination,United States,Ohio,Columbus,39.983938,-82.984882,19.86,5549.35
+Lot's O' Nuts,92,Destination,United States,Ohio,Grove City,39.885822,-83.096959,14.5,5563.86
+Lot's O' Nuts,93,Destination,United States,Ohio,Lancaster,39.725228,-82.605246,45.64,5609.5
+Lot's O' Nuts,94,Destination,United States,Ohio,Newark,40.071503,-82.424221,41.49,5650.98
+Lot's O' Nuts,95,Destination,United States,Ohio,Springfield,39.928908,-83.794241,117.77,5768.75
+Lot's O' Nuts,96,Destination,United States,Ohio,Troy,40.041012,-84.222355,38.55,5807.3
+Lot's O' Nuts,97,Destination,United States,Indiana,Richmond,39.832086,-84.890917,61.55,5868.85
+Lot's O' Nuts,98,Destination,United States,Indiana,New Castle,39.919835,-85.370064,42.04,5910.89
+Lot's O' Nuts,99,Destination,United States,Indiana,Lawrence,39.865956,-85.989646,53.2,5964.09
+Lot's O' Nuts,100,Destination,United States,Indiana,Indianapolis,39.776664,-86.145935,16.64,5980.72
+Lot's O' Nuts,101,Destination,United States,Indiana,Greenwood,39.603372,-86.105227,19.58,6000.3
+Lot's O' Nuts,102,Destination,United States,Indiana,Columbus,39.208684,-85.919059,46.71,6047.01
+Lot's O' Nuts,103,Destination,United States,Indiana,Bloomington,39.1637,-86.524264,52.4,6099.41
+Lot's O' Nuts,104,Destination,United States,Indiana,Noblesville,40.036813,-86.005058,106.79,6206.2
+Lot's O' Nuts,105,Destination,United States,Indiana,Lafayette,40.39941,-86.862806,83.24,6289.45
+Lot's O' Nuts,106,Destination,United States,Illinois,Danville,40.142628,-87.610707,69.58,6359.03
+Lot's O' Nuts,107,Destination,United States,Illinois,Champaign,40.114099,-88.274619,56.53,6415.56
+Lot's O' Nuts,108,Destination,United States,Illinois,Decatur,39.855983,-88.933746,63.07,6478.63
+Lot's O' Nuts,109,Destination,United States,Illinois,Bloomington,40.475777,-88.969912,68.99,6547.62
+Lot's O' Nuts,110,Destination,United States,Illinois,Normal,40.52014,-88.992234,5.28,6552.9
+Lot's O' Nuts,111,Destination,United States,Illinois,Peoria,40.751641,-89.617198,58.68,6611.58
+Lot's O' Nuts,112,Destination,United States,Missouri,Saint Charles,38.795702,-90.515364,230.63,6842.22
+Lot's O' Nuts,113,Destination,United States,Missouri,Kirkwood,38.579356,-90.420881,25.42,6867.63
+Lot's O' Nuts,114,Destination,United States,Missouri,Saint Louis,38.635699,-90.244582,16.55,6884.18
+Lot's O' Nuts,115,Destination,United States,Kentucky,Henderson,37.838416,-87.580971,248.94,7133.13
+Lot's O' Nuts,116,Destination,United States,Kentucky,Owensboro,37.757172,-87.117398,41.72,7174.85
+Lot's O' Nuts,117,Destination,United States,Indiana,New Albany,38.312179,-85.823987,129.0,7303.84
+Lot's O' Nuts,118,Destination,United States,Kentucky,Louisville,38.224728,-85.740614,12.15,7315.99
+Lot's O' Nuts,119,Destination,United States,Kentucky,Georgetown,38.260181,-84.534921,105.37,7421.36
+Lot's O' Nuts,120,Destination,United States,Kentucky,Richmond,37.729145,-84.299364,62.55,7483.91
+Lot's O' Nuts,121,Destination,United States,Kentucky,Florence,38.993405,-84.648186,143.83,7627.74
+Lot's O' Nuts,122,Destination,United States,Ohio,Cincinnati,39.140183,-84.505829,20.43,7648.17
+Lot's O' Nuts,123,Destination,United States,Ohio,Fairfield,39.33142,-84.542716,21.5,7669.67
+Lot's O' Nuts,124,Destination,United States,Ohio,Hamilton,39.394328,-84.565522,7.26,7676.94
+Lot's O' Nuts,125,Destination,United States,Ohio,Mason,39.360722,-84.295867,23.48,7700.42
+Lot's O' Nuts,126,Destination,United States,Ohio,Medina,41.134636,-81.869513,285.13,7985.55
+Lot's O' Nuts,127,Destination,United States,Ohio,Cuyahoga Falls,41.182881,-81.553008,27.03,8012.58
+Lot's O' Nuts,128,Destination,United States,Ohio,Akron,41.080456,-81.521429,11.69,8024.27
+Lot's O' Nuts,129,Destination,United States,Ohio,Kent,41.147561,-81.361965,15.3,8039.58
+Lot's O' Nuts,130,Destination,United States,Ohio,Parma,41.383569,-81.728641,40.35,8079.92
+Lot's O' Nuts,131,Destination,United States,Ohio,Cleveland,41.478462,-81.679435,11.32,8091.24
+Lot's O' Nuts,132,Destination,United States,Ohio,Lakewood,41.483258,-81.801143,10.15,8101.4
+Lot's O' Nuts,133,Destination,United States,Ohio,Lorain,41.438805,-82.179722,31.93,8133.33
+Lot's O' Nuts,134,Destination,United States,Ohio,Mentor,41.690159,-81.33588,75.56,8208.89
+Lot's O' Nuts,135,Destination,United States,New York,Jamestown,42.097603,-79.236135,179.6,8388.49
+Lot's O' Nuts,136,Destination,United States,New York,Buffalo,42.892492,-78.859686,93.62,8482.12
+Lot's O' Nuts,137,Destination,United States,New York,Niagara Falls,43.092841,-79.014743,25.6,8507.72
+Lot's O' Nuts,138,Destination,Canada,Ontario,Toronto,43.7417,-79.3733,77.74,8585.46
+Lot's O' Nuts,139,Destination,United States,New York,Rochester,43.169927,-77.616891,155.37,8740.83
+Lot's O' Nuts,140,Destination,United States,New York,Auburn,42.9338,-76.567181,89.24,8830.07
+Lot's O' Nuts,141,Destination,United States,New York,Rome,43.226002,-75.489523,93.36,8923.43
+Lot's O' Nuts,142,Destination,United States,New York,Utica,43.096382,-75.225983,25.78,8949.21
+Lot's O' Nuts,143,Destination,United States,New York,Watertown,43.973292,-75.910039,112.02,9061.23
+Lot's O' Nuts,144,Destination,United States,Vermont,Burlington,44.491927,-73.238882,220.48,9281.71
+Lot's O' Nuts,145,Destination,Canada,Quebec,Montreal,45.508822,-73.554077,115.76,9397.47
+Lot's O' Nuts,146,Destination,Canada,Quebec,Quebec City,46.813819,-71.207997,231.72,9629.2
+Lot's O' Nuts,147,Destination,United States,Maine,Bangor,44.829625,-68.788767,289.49,9918.69
+Lot's O' Nuts,148,Destination,United States,Maine,Lewiston,44.089513,-70.172095,137.2,10055.89
+Lot's O' Nuts,149,Destination,United States,New Hampshire,Dover,43.18636,-70.883623,115.6,10171.49
+Lot's O' Nuts,150,Destination,United States,New Hampshire,Concord,43.232493,-71.561252,55.16,10226.65
+Lot's O' Nuts,151,Destination,United States,New Hampshire,Nashua,42.749074,-71.490544,54.06,10280.71
+Lot's O' Nuts,152,Destination,United States,Massachusetts,Lowell,42.638995,-71.32102,18.49,10299.2
+Lot's O' Nuts,153,Destination,United States,Massachusetts,Lawrence,42.700273,-71.161357,14.73,10313.93
+Lot's O' Nuts,154,Destination,United States,Massachusetts,Andover,42.655672,-71.142244,5.2,10319.12
+Lot's O' Nuts,155,Destination,United States,Massachusetts,Malden,42.42938,-71.058706,26.08,10345.2
+Lot's O' Nuts,156,Destination,United States,Massachusetts,Everett,42.405938,-71.054649,2.63,10347.83
+Lot's O' Nuts,157,Destination,United States,Massachusetts,Revere,42.421005,-70.99036,5.54,10353.37
+Lot's O' Nuts,158,Destination,United States,Massachusetts,Cambridge,42.376043,-71.11868,11.66,10365.03
+Lot's O' Nuts,159,Destination,United States,Massachusetts,Quincy,42.261006,-71.008988,15.65,10380.68
+Lot's O' Nuts,160,Destination,United States,Massachusetts,Beverly,42.556659,-70.84496,35.53,10416.21
+Lot's O' Nuts,161,Destination,United States,Massachusetts,Marlborough,42.349617,-71.547214,62.04,10478.25
+Lot's O' Nuts,162,Destination,United States,Massachusetts,Leominster,42.520876,-71.770611,26.43,10504.69
+Lot's O' Nuts,163,Destination,United States,Massachusetts,Franklin,42.084858,-71.410571,56.81,10561.49
+Lot's O' Nuts,164,Destination,United States,Rhode Island,Woonsocket,42.001708,-71.499947,11.83,10573.32
+Lot's O' Nuts,165,Destination,United States,Rhode Island,Providence,41.823056,-71.418784,20.97,10594.29
+Lot's O' Nuts,166,Destination,United States,Rhode Island,Cranston,41.769734,-71.485049,8.08,10602.38
+Lot's O' Nuts,167,Destination,United States,Rhode Island,Warwick,41.703085,-71.42031,9.15,10611.53
+Lot's O' Nuts,168,Destination,United States,Massachusetts,New Bedford,41.661303,-70.937913,40.33,10651.86
+Lot's O' Nuts,169,Destination,United States,Connecticut,Norwich,41.548006,-72.089454,96.57,10748.43
+Lot's O' Nuts,170,Destination,United States,Connecticut,Manchester,41.77963,-72.520157,44.08,10792.51
+Lot's O' Nuts,171,Destination,United States,Connecticut,Middletown,41.548611,-72.656784,28.08,10820.6
+Lot's O' Nuts,172,Destination,United States,Connecticut,Meriden,41.536777,-72.794543,11.54,10832.14
+Lot's O' Nuts,173,Destination,United States,Connecticut,Bristol,41.681578,-72.940749,20.17,10852.31
+Lot's O' Nuts,174,Destination,United States,Connecticut,Waterbury,41.5585,-73.036685,15.84,10868.15
+Lot's O' Nuts,175,Destination,United States,Connecticut,Shelton,41.304577,-73.139215,29.5,10897.65
+Lot's O' Nuts,176,Destination,United States,Connecticut,Milford,41.223644,-73.064556,10.95,10908.6
+Lot's O' Nuts,177,Destination,United States,Connecticut,Fairfield,41.1759399,-73.272046,18.15,10926.75
+Lot's O' Nuts,178,Destination,United States,New York,New Rochelle,40.923243,-73.779344,50.98,10977.74
+Lot's O' Nuts,179,Destination,United States,New York,Mount Vernon,40.913105,-73.829317,4.35,10982.08
+Lot's O' Nuts,180,Destination,United States,New York,Yonkers,40.945862,-73.867446,4.85,10986.94
+Lot's O' Nuts,181,Destination,United States,New Jersey,Hackensack,40.889398,-74.045698,16.24,11003.18
+Lot's O' Nuts,182,Destination,United States,New Jersey,Passaic,40.857552,-74.129089,7.86,11011.03
+Lot's O' Nuts,183,Destination,United States,New Jersey,Clifton,40.862137,-74.160393,2.68,11013.71
+Lot's O' Nuts,184,Destination,United States,New Jersey,Paterson,40.914766,-74.162829,5.86,11019.57
+Lot's O' Nuts,185,Destination,United States,New Jersey,Belleville,40.793481,-74.161159,13.49,11033.05
+Lot's O' Nuts,186,Destination,United States,New Jersey,East Orange,40.765055,-74.211655,5.3,11038.35
+Lot's O' Nuts,187,Destination,United States,New Jersey,Orange,40.76804,-74.235692,2.05,11040.4
+Lot's O' Nuts,188,Destination,United States,New Jersey,Linden,40.627337,-74.23631,15.65,11056.05
+Lot's O' Nuts,189,Destination,United States,New Jersey,Westfield,40.651644,-74.343447,9.44,11065.49
+Lot's O' Nuts,190,Destination,United States,New Jersey,Plainfield,40.615444,-74.415775,7.31,11072.8
+Lot's O' Nuts,191,Destination,United States,New Jersey,New Brunswick,40.486677,-74.444414,14.52,11087.32
+Lot's O' Nuts,192,Destination,United States,New Jersey,Perth Amboy,40.52016,-74.271331,15.1,11102.42
+Lot's O' Nuts,193,Destination,United States,New Jersey,Bayonne,40.662495,-74.110201,20.87,11123.29
+Lot's O' Nuts,194,Destination,United States,New York,New York City,40.662712,-73.938677,14.47,11137.76
+Lot's O' Nuts,195,Destination,United States,New York,Long Beach,40.585835,-73.665403,24.6,11162.35
+Lot's O' Nuts,196,Destination,United States,New York,Oceanside,40.63302,-73.637701,5.74,11168.1
+Lot's O' Nuts,197,Destination,United States,New York,Freeport,40.650851,-73.584575,4.9,11173.0
+Lot's O' Nuts,198,Destination,United States,New York,Hempstead,40.704374,-73.619445,6.64,11179.64
+Lot's O' Nuts,199,Destination,United States,New Jersey,Morristown,40.796562,-74.477318,72.99,11252.62
+Lot's O' Nuts,200,Destination,United States,Pennsylvania,Bethlehem,40.626424,-75.367898,77.41,11330.04
+Lot's O' Nuts,201,Destination,United States,Pennsylvania,Allentown,40.593648,-75.478393,10.01,11340.05
+Lot's O' Nuts,202,Destination,United States,Pennsylvania,Reading,40.33922,-75.926277,47.29,11387.34
+Lot's O' Nuts,203,Destination,United States,Pennsylvania,Lancaster,40.042061,-76.30099,45.88,11433.21
+Lot's O' Nuts,204,Destination,United States,Pennsylvania,York,39.964798,-76.73184,37.69,11470.9
+Lot's O' Nuts,205,Destination,United States,Maryland,Baltimore,39.300032,-76.610476,74.65,11545.55
+Lot's O' Nuts,206,Destination,United States,Maryland,Columbia,39.201146,-76.85905,24.06,11569.61
+Lot's O' Nuts,207,Destination,United States,Maryland,Laurel,39.095075,-76.861245,11.8,11581.41
+Lot's O' Nuts,208,Destination,United States,District of Columbia,Washington,38.904247,-77.016517,25.11,11606.51
+Lot's O' Nuts,209,Destination,United States,Virginia,Arlington,38.878337,-77.100703,7.84,11614.35
+Lot's O' Nuts,210,Destination,United States,Virginia,Alexandria,38.819251,-77.08367,6.73,11621.08
+Lot's O' Nuts,211,Destination,United States,Virginia,Springfield,38.781571,-77.183921,9.65,11630.73
+Lot's O' Nuts,212,Destination,United States,Maryland,Clinton,38.750917,-76.902669,24.62,11655.35
+Lot's O' Nuts,213,Destination,United States,Maryland,Rockville,39.083666,-77.155585,42.99,11698.34
+Lot's O' Nuts,214,Destination,United States,Maryland,Hagerstown,39.640182,-77.722691,78.78,11777.12
+Lot's O' Nuts,215,Destination,United States,Virginia,Harrisonburg,38.436255,-78.873303,166.72,11943.84
+Lot's O' Nuts,216,Destination,United States,Virginia,Waynesboro,38.067157,-78.90142,41.12,11984.95
+Lot's O' Nuts,217,Destination,United States,Virginia,Charlottesville,38.037658,-78.485381,36.58,12021.53
+Lot's O' Nuts,218,Destination,United States,Virginia,Richmond,37.531399,-77.476009,105.06,12126.58
+Lot's O' Nuts,219,Destination,United States,Virginia,Newport News,37.076136,-76.52198,98.4,12224.99
+Lot's O' Nuts,220,Destination,United States,Virginia,Hampton,37.047961,-76.297293,20.18,12245.17
+Lot's O' Nuts,221,Destination,United States,Virginia,Virginia Beach,36.779525,-76.029142,38.2,12283.37
+Lot's O' Nuts,222,Destination,United States,Virginia,Chesapeake,36.679376,-76.301788,26.73,12310.1
+Lot's O' Nuts,223,Destination,United States,Virginia,Suffolk,36.697157,-76.634781,29.76,12339.85
+Lot's O' Nuts,224,Destination,United States,North Carolina,Greenville,35.596431,-77.375256,139.29,12479.14
+Lot's O' Nuts,225,Destination,United States,North Carolina,Wilson,35.731488,-77.93075,52.38,12531.52
+Lot's O' Nuts,226,Destination,United States,North Carolina,Raleigh,35.831868,-78.641042,65.04,12596.56
+Lot's O' Nuts,227,Destination,United States,North Carolina,Cary,35.781302,-78.823444,17.38,12613.94
+Lot's O' Nuts,228,Destination,United States,North Carolina,Durham,35.977928,-78.898109,22.88,12636.82
+Lot's O' Nuts,229,Destination,United States,North Carolina,Chapel Hill,35.928328,-79.041375,14.03,12650.85
+Lot's O' Nuts,230,Destination,United States,North Carolina,Burlington,36.076128,-79.4683,41.77,12692.62
+Lot's O' Nuts,231,Destination,United States,North Carolina,Greensboro,36.09485,-79.823624,32.0,12724.62
+Lot's O' Nuts,232,Destination,United States,North Carolina,Thomasville,35.881308,-80.081549,33.2,12757.82
+Lot's O' Nuts,233,Destination,United States,North Carolina,Concord,35.392094,-80.63551,73.93,12831.75
+Lot's O' Nuts,234,Destination,United States,North Carolina,Charlotte,35.209045,-80.83099,27.0,12858.75
+Lot's O' Nuts,235,Destination,United States,North Carolina,Gastonia,35.248796,-81.186436,32.59,12891.33
+Lot's O' Nuts,236,Destination,United States,North Carolina,Hickory,35.739671,-81.320237,55.91,12947.24
+Lot's O' Nuts,237,Destination,United States,North Carolina,Monroe,35.001591,-80.561277,107.1,13054.35
+Lot's O' Nuts,238,Destination,United States,South Carolina,Columbia,34.040519,-80.906099,111.44,13165.78
+Lot's O' Nuts,239,Destination,United States,South Carolina,Florence,34.178923,-79.792217,103.7,13269.48
+Lot's O' Nuts,240,Destination,United States,North Carolina,Fayetteville,35.082766,-78.973515,125.35,13394.83
+Lot's O' Nuts,241,Destination,United States,North Carolina,Wilmington,34.209225,-77.885767,139.05,13533.88
+Lot's O' Nuts,242,Destination,United States,North Carolina,Jacksonville,34.72973,-77.393661,73.38,13607.26
+Lot's O' Nuts,243,Destination,United States,South Carolina,Mount Pleasant,32.808382,-79.865038,312.75,13920.01
+Lot's O' Nuts,244,Destination,United States,South Carolina,North Charleston,32.917881,-80.065,22.29,13942.31
+Lot's O' Nuts,245,Destination,United States,South Carolina,Summerville,33.005836,-80.179306,14.47,13956.78
+Lot's O' Nuts,246,Destination,United States,Georgia,Athens,33.949597,-83.370088,313.98,14270.75
+Lot's O' Nuts,247,Destination,United States,Georgia,Roswell,34.039453,-84.350946,90.98,14361.73
+Lot's O' Nuts,248,Destination,United States,Georgia,Sandy Springs,33.931501,-84.368886,12.12,14373.85
+Lot's O' Nuts,249,Destination,United States,Georgia,Smyrna,33.862559,-84.51612,15.6,14389.45
+Lot's O' Nuts,250,Destination,United States,Georgia,Marietta,33.953561,-84.542463,10.41,14399.86
+Lot's O' Nuts,251,Destination,United States,Georgia,Woodstock,34.10314,-84.512997,16.85,14416.71
+Lot's O' Nuts,252,Destination,United States,Georgia,Atlanta,33.762909,-84.422675,38.74,14455.45
+Lot's O' Nuts,253,Destination,United States,Georgia,East Point,33.67112,-84.473429,11.23,14466.68
+Lot's O' Nuts,254,Destination,United States,Georgia,Macon,32.80899,-83.69406,120.18,14586.86
+Lot's O' Nuts,255,Destination,United States,Georgia,Warner Robins,32.597096,-83.653936,23.86,14610.72
+Lot's O' Nuts,256,Destination,United States,Georgia,Columbus,32.510191,-84.874946,114.85,14725.57
+Lot's O' Nuts,257,Destination,United States,Alabama,Auburn,32.607806,-85.494746,59.09,14784.66
+Lot's O' Nuts,258,Destination,United States,Alabama,Montgomery,32.348503,-86.267307,77.99,14862.65
+Lot's O' Nuts,259,Destination,United States,Alabama,Hoover,33.375128,-86.809416,124.88,14987.53
+Lot's O' Nuts,260,Destination,United States,Alabama,Tuscaloosa,33.234404,-87.5283,68.62,15056.15
+Lot's O' Nuts,261,Destination,United States,Alabama,Decatur,34.572995,-86.989901,156.92,15213.07
+Lot's O' Nuts,262,Destination,United States,Alabama,Huntsville,34.69772,-86.67667,31.84,15244.91
+Lot's O' Nuts,263,Destination,United States,Alabama,Florence,34.82981,-87.662202,91.22,15336.12
+Lot's O' Nuts,264,Destination,United States,Tennessee,Columbia,35.625616,-87.044232,104.79,15440.91
+Lot's O' Nuts,265,Destination,United States,Tennessee,Franklin,35.914025,-86.852161,36.45,15477.36
+Lot's O' Nuts,266,Destination,United States,Tennessee,Nashville,36.1718,-86.785002,29.29,15506.66
+Lot's O' Nuts,267,Destination,United States,Tennessee,Hendersonville,36.307294,-86.598891,22.49,15529.14
+Lot's O' Nuts,268,Destination,United States,Tennessee,Lebanon,36.199381,-86.344634,25.76,15554.91
+Lot's O' Nuts,269,Destination,United States,Tennessee,Smyrna,35.969019,-86.528617,30.49,15585.39
+Lot's O' Nuts,270,Destination,United States,Tennessee,Murfreesboro,35.853915,-86.421224,16.04,15601.43
+Lot's O' Nuts,271,Destination,United States,Tennessee,Clarksville,36.56643,-87.345216,114.67,15716.1
+Lot's O' Nuts,272,Destination,United States,Kentucky,Murray,36.614202,-88.322075,87.38,15803.48
+Lot's O' Nuts,273,Destination,United States,Tennessee,Jackson,35.65417,-88.835335,116.28,15919.76
+Lot's O' Nuts,274,Destination,United States,Tennessee,Memphis,35.109164,-89.968511,119.27,16039.03
+Lot's O' Nuts,275,Destination,United States,Mississippi,Southaven,34.951005,-89.977669,17.61,16056.64
+Lot's O' Nuts,276,Destination,United States,Arkansas,Jonesboro,35.819755,-90.679033,115.65,16172.28
+Lot's O' Nuts,277,Destination,United States,Arkansas,Conway,35.074404,-92.467004,181.93,16354.22
+Lot's O' Nuts,278,Destination,United States,Arkansas,Little Rock,34.725393,-92.358556,40.05,16394.26
+Lot's O' Nuts,279,Destination,United States,Arkansas,Pine Bluff,34.211591,-92.017555,65.13,16459.39
+Lot's O' Nuts,280,Destination,United States,Arkansas,Hot Springs,34.489442,-93.050254,99.71,16559.1
+Lot's O' Nuts,281,Destination,United States,Arkansas,Texarkana,33.436339,-93.987118,145.52,16704.62
+Lot's O' Nuts,282,Destination,United States,Louisiana,Bossier City,32.523674,-93.655426,106.09,16810.72
+Lot's O' Nuts,283,Destination,United States,Louisiana,Monroe,32.518986,-92.07718,147.97,16958.69
+Lot's O' Nuts,284,Destination,United States,Mississippi,Jackson,32.315834,-90.21285,176.45,17135.14
+Lot's O' Nuts,285,Destination,United States,Mississippi,Hattiesburg,31.307305,-89.317434,140.48,17275.62
+Lot's O' Nuts,286,Destination,United States,Mississippi,Gulfport,30.419487,-89.069022,101.53,17377.15
+Lot's O' Nuts,287,Destination,United States,Alabama,Mobile,30.668246,-88.107853,96.11,17473.26
+Lot's O' Nuts,288,Destination,United States,Florida,Pensacola,30.440989,-87.191242,91.33,17564.6
+Lot's O' Nuts,289,Destination,United States,Florida,Tallahassee,30.453529,-84.252272,281.73,17846.32
+Lot's O' Nuts,290,Destination,United States,Florida,Jacksonville,30.336864,-81.661603,248.81,18095.13
+Lot's O' Nuts,291,Destination,United States,Florida,Palm Coast,29.536837,-81.242627,97.69,18192.82
+Lot's O' Nuts,292,Destination,United States,Florida,Daytona Beach,29.19071,-81.097083,40.99,18233.81
+Lot's O' Nuts,293,Destination,United States,Florida,Port Orange,29.113444,-81.013223,11.84,18245.65
+Lot's O' Nuts,294,Destination,United States,Florida,Deltona,28.905121,-81.210978,30.11,18275.76
+Lot's O' Nuts,295,Destination,United States,Florida,Sanford,28.789425,-81.275624,14.32,18290.08
+Lot's O' Nuts,296,Destination,United States,Florida,Apopka,28.701701,-81.531825,26.81,18316.9
+Lot's O' Nuts,297,Destination,United States,Florida,Orlando,28.40865,-81.254805,42.35,18359.25
+Lot's O' Nuts,298,Destination,United States,Florida,Lakeland,28.055496,-81.954772,79.02,18438.27
+Lot's O' Nuts,299,Destination,United States,Florida,Tampa,27.970086,-82.479673,52.4,18490.67
+Lot's O' Nuts,300,Destination,United States,Florida,Saint Petersburg,27.762727,-82.644131,28.16,18518.83
+Lot's O' Nuts,301,Destination,United States,Florida,Port Saint Lucie,27.280554,-80.388261,228.82,18747.65
+Lot's O' Nuts,302,Destination,United States,Florida,Jupiter,26.918551,-80.11694,48.39,18796.04
+Lot's O' Nuts,303,Destination,United States,Florida,West Palm Beach,26.745114,-80.127038,19.31,18815.35
+Lot's O' Nuts,304,Destination,United States,Florida,Boynton Beach,26.528334,-80.080722,24.54,18839.89
+Lot's O' Nuts,305,Destination,United States,Florida,Delray Beach,26.455903,-80.09042,8.11,18848.0
+Lot's O' Nuts,306,Destination,United States,Florida,Boca Raton,26.37269,-80.103711,9.35,18857.35
+Lot's O' Nuts,307,Destination,United States,Florida,Margate,26.248037,-80.211169,17.52,18874.87
+Lot's O' Nuts,308,Destination,United States,Florida,Coral Springs,26.270722,-80.259301,5.42,18880.29
+Lot's O' Nuts,309,Destination,United States,Florida,Tamarac,26.203298,-80.256032,7.5,18887.79
+Lot's O' Nuts,310,Destination,United States,Florida,Plantation,26.125573,-80.261818,8.66,18896.45
+Lot's O' Nuts,311,Destination,United States,Florida,Fort Lauderdale,26.141227,-80.146731,11.62,18908.07
+Lot's O' Nuts,312,Destination,United States,Florida,Hollywood,26.030967,-80.164609,12.39,18920.46
+Lot's O' Nuts,313,Destination,United States,Florida,North Miami,25.900829,-80.1686,14.48,18934.94
+Lot's O' Nuts,314,Destination,United States,Florida,Hialeah,25.869941,-80.302865,13.86,18948.8
+Lot's O' Nuts,315,Destination,United States,Florida,Miramar,25.972529,-80.338582,11.95,18960.76
+Lot's O' Nuts,316,Destination,United States,Florida,Pembroke Pines,26.014716,-80.340171,4.69,18965.45
+Lot's O' Nuts,317,Destination,United States,Florida,Miami,25.775163,-80.208615,29.71,18995.16
+Lot's O' Nuts,318,Destination,United States,Florida,Coral Gables,25.683061,-80.261659,11.54,19006.7
+Lot's O' Nuts,319,Destination,United States,Florida,Homestead,25.466694,-80.444342,30.24,19036.94
+Lot's O' Nuts,320,Destination,United States,Louisiana,Kenner,30.010227,-90.25482,1089.07,20126.01
+Lot's O' Nuts,321,Destination,United States,Louisiana,Lafayette,30.2056,-92.028058,171.95,20297.96
+Lot's O' Nuts,322,Destination,United States,Louisiana,Lake Charles,30.19902,-93.210835,113.67,20411.63
+Lot's O' Nuts,323,Destination,United States,Texas,Port Arthur,29.900008,-93.89442,73.72,20485.35
+Lot's O' Nuts,324,Destination,United States,Texas,Beaumont,30.084912,-94.14533,31.73,20517.07
+Lot's O' Nuts,325,Destination,United States,Texas,La Porte,29.667413,-95.049139,98.74,20615.81
+Lot's O' Nuts,326,Destination,United States,Texas,Deer Park,29.687279,-95.115897,6.82,20622.63
+Lot's O' Nuts,327,Destination,United States,Texas,Pasadena,29.654996,-95.151055,4.94,20627.57
+Lot's O' Nuts,328,Destination,United States,Texas,League City,29.490064,-95.109093,18.78,20646.35
+Lot's O' Nuts,329,Destination,United States,Texas,Texas City,29.433717,-94.892695,21.87,20668.22
+Lot's O' Nuts,330,Destination,United States,Texas,Pearland,29.555732,-95.323012,43.8,20712.02
+Lot's O' Nuts,331,Destination,United States,Texas,Missouri City,29.562944,-95.535999,20.62,20732.64
+Lot's O' Nuts,332,Destination,United States,Texas,Houston,29.785743,-95.388806,28.57,20761.2
+Lot's O' Nuts,333,Destination,United States,Texas,Conroe,30.328717,-95.4846,61.08,20822.28
+Lot's O' Nuts,334,Destination,United States,Texas,Huntsville,30.700542,-95.55489,41.89,20864.17
+Lot's O' Nuts,335,Destination,United States,Texas,College Station,30.58516,-96.29636,72.09,20936.25
+Lot's O' Nuts,336,Destination,United States,Texas,Bryan,30.666016,-96.381049,12.1,20948.36
+Lot's O' Nuts,337,Destination,United States,Texas,Round Rock,30.526146,-97.663532,123.73,21072.09
+Lot's O' Nuts,338,Destination,United States,Texas,Austin,30.298622,-97.754134,26.75,21098.84
+Lot's O' Nuts,339,Destination,United States,Texas,San Marcos,29.87361,-97.936725,50.42,21149.26
+Lot's O' Nuts,340,Destination,United States,Texas,San Antonio,29.462809,-98.524635,72.89,21222.15
+Lot's O' Nuts,341,Destination,United States,Texas,Corpus Christi,27.754252,-97.173385,231.28,21453.43
+Lot's O' Nuts,342,Destination,United States,Texas,Harlingen,26.191204,-97.697383,181.39,21634.82
+Lot's O' Nuts,343,Destination,United States,Texas,Brownsville,25.995689,-97.450848,32.84,21667.67
+Lot's O' Nuts,344,Destination,United States,Texas,Pharr,26.163436,-98.19389,76.52,21744.19
+Lot's O' Nuts,345,Destination,United States,Texas,Mcallen,26.224966,-98.246083,8.6,21752.78
+Lot's O' Nuts,346,Destination,United States,Texas,Edinburg,26.318285,-98.153449,13.89,21766.68
+Lot's O' Nuts,347,Destination,United States,Texas,Laredo,27.560379,-99.489181,191.33,21958.0
+Lot's O' Nuts,348,Destination,United States,Texas,Waco,31.557994,-97.18975,497.01,22455.01
+Lot's O' Nuts,349,Destination,United States,Texas,Mansfield,32.569188,-97.120532,112.63,22567.64
+Lot's O' Nuts,350,Destination,United States,Texas,Arlington,32.700708,-97.124691,14.63,22582.27
+Lot's O' Nuts,351,Destination,United States,Texas,Grand Prairie,32.686108,-97.020804,9.86,22592.13
+Lot's O' Nuts,352,Destination,United States,Texas,Cedar Hill,32.584326,-96.958898,12.72,22604.84
+Lot's O' Nuts,353,Destination,United States,Texas,Dallas,32.793333,-96.766513,29.4,22634.24
+Lot's O' Nuts,354,Destination,United States,Texas,Mesquite,32.75955,-96.584164,17.46,22651.7
+Lot's O' Nuts,355,Destination,United States,Texas,Garland,32.909826,-96.630334,17.26,22668.96
+Lot's O' Nuts,356,Destination,United States,Texas,Richardson,32.972291,-96.708069,10.04,22679.0
+Lot's O' Nuts,357,Destination,United States,Texas,Plano,33.050769,-96.747944,9.49,22688.48
+Lot's O' Nuts,358,Destination,United States,Texas,Allen,33.109736,-96.673032,9.58,22698.06
+Lot's O' Nuts,359,Destination,United States,Texas,Frisco,33.155427,-96.822596,14.82,22712.89
+Lot's O' Nuts,360,Destination,United States,Texas,The Colony,33.089598,-96.903368,10.5,22723.38
+Lot's O' Nuts,361,Destination,United States,Texas,Carrollton,32.989386,-96.89994,11.15,22734.53
+Lot's O' Nuts,362,Destination,United States,Texas,Coppell,32.963306,-96.990556,8.94,22743.47
+Lot's O' Nuts,363,Destination,United States,Texas,Grapevine,32.934969,-97.075912,8.57,22752.03
+Lot's O' Nuts,364,Destination,United States,Texas,Bedford,32.845838,-97.135076,11.35,22763.38
+Lot's O' Nuts,365,Destination,United States,Texas,Keller,32.932877,-97.224513,12.78,22776.16
+Lot's O' Nuts,366,Destination,United States,Texas,Haltom City,32.817698,-97.271152,13.53,22789.69
+Lot's O' Nuts,367,Destination,United States,Texas,Fort Worth,32.781954,-97.348573,8.26,22797.94
+Lot's O' Nuts,368,Destination,United States,Texas,Irving,32.857748,-96.970022,36.36,22834.31
+Lot's O' Nuts,369,Destination,United States,Texas,Tyler,32.317258,-95.305886,167.09,23001.4
+Lot's O' Nuts,370,Destination,United States,Kansas,Wichita,37.690638,-97.345836,625.66,23627.06
+Lot's O' Nuts,371,Destination,United States,Kansas,Manhattan,39.188307,-96.605864,178.57,23805.63
+Lot's O' Nuts,372,Destination,United States,Kansas,Olathe,38.882031,-94.820054,157.96,23963.59
+Lot's O' Nuts,373,Destination,United States,Kansas,Overland Park,38.889042,-94.690584,11.23,23974.82
+Lot's O' Nuts,374,Destination,United States,Missouri,Independence,39.085469,-94.352082,36.51,24011.33
+Lot's O' Nuts,375,Destination,United States,Nebraska,Omaha,41.262705,-96.053475,281.96,24293.29
+Lot's O' Nuts,376,Destination,United States,Nebraska,Fremont,41.439842,-96.487,41.2,24334.49
+Lot's O' Nuts,377,Destination,United States,Iowa,Urbandale,41.636656,-93.779889,226.37,24560.85
+Lot's O' Nuts,378,Destination,United States,Iowa,Des Moines,41.57259,-93.610243,15.8,24576.65
+Lot's O' Nuts,379,Destination,United States,Minnesota,Rochester,44.014299,-92.478592,286.77,24863.42
+Lot's O' Nuts,380,Destination,United States,Minnesota,Cottage Grove,44.813326,-92.914315,95.35,24958.77
+Lot's O' Nuts,381,Destination,United States,Minnesota,Woodbury,44.906283,-92.923703,10.36,24969.14
+Lot's O' Nuts,382,Destination,United States,Minnesota,Saint Paul,44.948901,-93.104063,14.97,24984.1
+Lot's O' Nuts,383,Destination,United States,Minnesota,Roseville,45.015625,-93.153807,8.39,24992.49
+Lot's O' Nuts,384,Destination,United States,Minnesota,Minneapolis,44.963324,-93.26832,10.72,25003.21
+Lot's O' Nuts,385,Destination,United States,Minnesota,Eagan,44.815217,-93.162816,18.45,25021.66
+Lot's O' Nuts,386,Destination,United States,Minnesota,Apple Valley,44.745301,-93.199413,8.29,25029.95
+Lot's O' Nuts,387,Destination,United States,Minnesota,Lakeville,44.676134,-93.251743,8.73,25038.69
+Lot's O' Nuts,388,Destination,United States,Minnesota,Maple Grove,45.112764,-93.462975,51.32,25090.01
+Lot's O' Nuts,389,Destination,United States,Minnesota,Coon Rapids,45.176411,-93.311454,13.83,25103.84
+Lot's O' Nuts,390,Destination,United States,Minnesota,Saint Cloud,45.526658,-94.171007,77.64,25181.48
+Lot's O' Nuts,391,Destination,United States,Wisconsin,Superior,46.692119,-92.080356,206.79,25388.28
+Lot's O' Nuts,392,Destination,United States,Wisconsin,Eau Claire,44.818343,-91.494769,213.25,25601.52
+Lot's O' Nuts,393,Destination,United States,Wisconsin,La Crosse,43.824685,-91.224616,112.56,25714.08
+Lot's O' Nuts,394,Destination,United States,Wisconsin,Madison,43.087815,-89.429856,166.43,25880.51
+Lot's O' Nuts,395,Destination,United States,Wisconsin,Waukesha,43.009084,-88.245062,96.67,25977.18
+Lot's O' Nuts,396,Destination,United States,Wisconsin,West Allis,43.007186,-88.028986,17.57,25994.75
+Lot's O' Nuts,397,Destination,United States,Wisconsin,Milwaukee,43.063348,-87.966695,8.04,26002.79
+Lot's O' Nuts,398,Destination,United States,Wisconsin,Franklin,42.883879,-88.011548,20.29,26023.08
+Lot's O' Nuts,399,Destination,United States,Wisconsin,Kenosha,42.587526,-87.879996,34.66,26057.74
+Lot's O' Nuts,400,Destination,United States,Wisconsin,Sheboygan,43.738713,-87.731531,128.57,26186.31
+Lot's O' Nuts,401,Destination,United States,Wisconsin,Green Bay,44.521542,-87.986568,89.39,26275.71
+Lot's O' Nuts,402,Destination,United States,Wisconsin,Wausau,44.961766,-89.646538,139.94,26415.65
+Lot's O' Nuts,403,Destination,United States,South Dakota,Sioux Falls,43.540696,-96.731962,585.82,27001.47
+Lot's O' Nuts,404,Destination,United States,South Dakota,Aberdeen,45.464678,-98.468104,254.4,27255.87
+Lot's O' Nuts,405,Destination,United States,North Dakota,Fargo,46.8647,-96.82908,200.41,27456.28
+Lot's O' Nuts,406,Destination,Canada,Manitoba,Winnipeg,49.884444,-97.146389,336.6,27792.87
+Lot's O' Nuts,407,Destination,United States,Montana,Great Falls,47.502518,-111.29997,1070.28,28863.15
+Lot's O' Nuts,408,Destination,United States,Montana,Helena,46.596556,-112.021765,114.62,28977.77
+Lot's O' Nuts,409,Destination,United States,Montana,Bozeman,45.683155,-111.053782,126.0,29103.78
+Lot's O' Nuts,410,Destination,United States,Montana,Missoula,46.874359,-114.026136,264.03,29367.81
+Lot's O' Nuts,411,Destination,United States,Idaho,Lewiston,46.39313,-116.993472,232.78,29600.59
+Lot's O' Nuts,412,Destination,United States,Washington,Spokane,47.666935,-117.433322,145.51,29746.1
+Lot's O' Nuts,413,Destination,United States,Washington,Pasco,46.266113,-119.121426,201.66,29947.76
+Lot's O' Nuts,414,Destination,United States,Washington,Covington,47.364793,-122.104561,257.77,30205.53
+Lot's O' Nuts,415,Destination,United States,Washington,Kent,47.38797,-122.212727,8.54,30214.07
+Lot's O' Nuts,416,Destination,United States,Washington,Des Moines,47.388708,-122.317581,7.89,30221.97
+Lot's O' Nuts,417,Destination,United States,Washington,Auburn,47.303773,-122.21,12.45,30234.41
+Lot's O' Nuts,418,Destination,United States,Washington,Renton,47.47919,-122.194613,19.54,30253.95
+Lot's O' Nuts,419,Destination,United States,Washington,Bellevue,47.597837,-122.15648,13.5,30267.45
+Lot's O' Nuts,420,Destination,United States,Washington,Redmond,47.677924,-122.115336,9.42,30276.87
+Lot's O' Nuts,421,Destination,United States,Washington,Seattle,47.619335,-122.351538,18.85,30295.73
+Lot's O' Nuts,422,Destination,United States,Washington,Edmonds,47.813604,-122.35333,21.6,30317.33
+Lot's O' Nuts,423,Destination,United States,Washington,Everett,47.965413,-122.189895,20.82,30338.15
+Lot's O' Nuts,424,Destination,United States,Washington,Marysville,48.080214,-122.154312,13.04,30351.19
+Lot's O' Nuts,425,Destination,United States,Washington,Bellingham,48.753442,-122.470179,78.4,30429.59
+Lot's O' Nuts,426,Destination,Canada,British Columbia,Vancouver,49.261111,-123.113889,73.42,30503.02
+Lot's O' Nuts,427,Destination,United States,Washington,Olympia,47.040604,-122.895,247.44,30750.46
+Lot's O' Nuts,428,Destination,United States,Washington,Longview,46.145707,-122.964299,99.65,30850.11
+Lot's O' Nuts,429,Destination,United States,Washington,Vancouver,45.637156,-122.596567,63.31,30913.41
+Lot's O' Nuts,430,Destination,United States,Oregon,Portland,45.536951,-122.649971,11.89,30925.31
+Lot's O' Nuts,431,Destination,United States,Oregon,Tigard,45.422921,-122.784388,16.45,30941.76
+Lot's O' Nuts,432,Destination,United States,Oregon,Hillsboro,45.526798,-122.935395,16.49,30958.25
+Lot's O' Nuts,433,Destination,United States,Oregon,Gresham,45.502319,-122.441609,38.57,30996.82
+Lot's O' Nuts,434,Destination,United States,Oregon,Salem,44.9239,-123.023007,78.81,31075.63
+Lot's O' Nuts,435,Destination,United States,Oregon,Eugene,44.056848,-123.119019,96.71,31172.34
+Lot's O' Nuts,436,Destination,United States,Oregon,Springfield,44.053694,-122.980936,11.04,31183.38
+Lot's O' Nuts,437,Destination,United States,Oregon,Redmond,44.260694,-121.182425,145.31,31328.69
+Lot's O' Nuts,438,Destination,United States,Oregon,Medford,42.336006,-122.851762,253.07,31581.76
+Lot's O' Nuts,439,Destination,United States,California,Chico,39.758951,-121.81772,299.38,31881.14
+Lot's O' Nuts,440,Destination,United States,California,Roseville,38.770296,-121.319634,118.0,31999.14
+Lot's O' Nuts,441,Destination,United States,California,Citrus Heights,38.69481,-121.287953,8.83,32007.97
+Lot's O' Nuts,442,Destination,United States,California,Sacramento,38.567694,-121.468161,21.09,32029.07
+Lot's O' Nuts,443,Destination,United States,California,Woodland,38.67116,-121.750043,27.06,32056.12
+Lot's O' Nuts,444,Destination,United States,California,Fairfield,38.26206,-122.032386,51.71,32107.83
+Lot's O' Nuts,445,Destination,United States,California,Vallejo,38.106909,-122.262339,26.49,32134.32
+Lot's O' Nuts,446,Destination,United States,California,Concord,37.972184,-122.001587,27.31,32161.63
+Lot's O' Nuts,447,Destination,United States,California,Danville,37.812142,-121.969824,18.01,32179.64
+Lot's O' Nuts,448,Destination,United States,California,Oakland,37.769846,-122.22569,22.97,32202.61
+Lot's O' Nuts,449,Destination,United States,California,San Mateo,37.56031,-122.3106,24.47,32227.08
+Lot's O' Nuts,450,Destination,United States,California,Sunnyvale,37.385797,-122.026316,31.72,32258.8
+Lot's O' Nuts,451,Destination,United States,California,Santa Clara,37.364621,-121.967973,5.67,32264.46
+Lot's O' Nuts,452,Destination,United States,California,San Jose,37.296011,-121.814552,15.56,32280.03
+Lot's O' Nuts,453,Destination,United States,California,Morgan Hill,37.132495,-121.641891,23.76,32303.78
+Lot's O' Nuts,454,Destination,United States,California,Salinas,36.690217,-121.633793,49.18,32352.97
+Lot's O' Nuts,455,Destination,United States,California,Modesto,37.637533,-121.003049,119.25,32472.21
+Lot's O' Nuts,456,Destination,United States,California,Manteca,37.790498,-121.230626,26.27,32498.48
+Lot's O' Nuts,457,Destination,United States,California,Stockton,37.976553,-121.308598,21.79,32520.27
+Lot's O' Nuts,458,Destination,United States,California,Lodi,38.12161,-121.290765,16.21,32536.48
+Lot's O' Nuts,459,Destination,United States,California,Brentwood,37.935578,-121.71897,42.83,32579.31
+Lot's O' Nuts,460,Destination,United States,California,Antioch,37.978336,-121.796064,8.26,32587.57
+Lot's O' Nuts,461,Destination,United States,California,San Francisco,37.727239,-123.032229,112.07,32699.64
+Lot's O' Nuts,462,Destination,United States,California,Fresno,36.782684,-119.793359,305.27,33004.91
+Lot's O' Nuts,463,Destination,United States,California,Visalia,36.32803,-119.328519,65.42,33070.33
+Lot's O' Nuts,464,Destination,United States,California,Bakersfield,35.353171,-119.037919,111.52,33181.85
+Lot's O' Nuts,465,Destination,United States,California,Lancaster,34.693558,-118.175305,107.47,33289.32
+Lot's O' Nuts,466,Destination,United States,California,Burbank,34.190079,-118.326405,57.67,33346.99
+Lot's O' Nuts,467,Destination,United States,California,Pasadena,34.160602,-118.137954,17.64,33364.63
+Lot's O' Nuts,468,Destination,United States,California,San Gabriel,34.094636,-118.098469,8.19,33372.82
+Lot's O' Nuts,469,Destination,United States,California,Whittier,33.966827,-118.020122,15.94,33388.76
+Lot's O' Nuts,470,Destination,United States,California,Lakewood,33.847135,-118.121894,16.29,33405.05
+Lot's O' Nuts,471,Destination,United States,California,Long Beach,33.780791,-118.16818,8.53,33413.58
+Lot's O' Nuts,472,Destination,United States,California,Westminster,33.752292,-117.993868,16.42,33430.0
+Lot's O' Nuts,473,Destination,United States,California,Huntington Beach,33.698007,-118.003834,6.11,33436.11
+Lot's O' Nuts,474,Destination,United States,California,Costa Mesa,33.665905,-117.912336,9.19,33445.29
+Lot's O' Nuts,475,Destination,United States,California,Santa Ana,33.736332,-117.8829,8.29,33453.58
+Lot's O' Nuts,476,Destination,United States,California,Anaheim,33.855502,-117.758657,17.53,33471.12
+Lot's O' Nuts,477,Destination,United States,California,Pomona,34.058494,-117.761091,22.57,33493.69
+Lot's O' Nuts,478,Destination,United States,California,Riverside,33.938143,-117.393168,36.46,33530.15
+Lot's O' Nuts,479,Destination,United States,California,Moreno Valley,33.923253,-117.205685,17.38,33547.53
+Lot's O' Nuts,480,Destination,United States,California,Redlands,34.053506,-117.170476,14.84,33562.37
+Lot's O' Nuts,481,Destination,United States,California,Yucaipa,34.033582,-117.042898,11.96,33574.33
+Lot's O' Nuts,482,Destination,United States,California,San Bernardino,34.14114,-117.294635,26.09,33600.42
+Lot's O' Nuts,483,Destination,United States,California,Hesperia,34.397038,-117.315198,28.52,33628.94
+Lot's O' Nuts,484,Destination,United States,California,Apple Valley,34.533376,-117.210358,17.95,33646.89
+Lot's O' Nuts,485,Destination,United States,California,Lake Elsinore,33.685956,-117.335404,94.93,33741.82
+Lot's O' Nuts,486,Destination,United States,California,Temecula,33.493073,-117.131734,28.56,33770.38
+Lot's O' Nuts,487,Destination,United States,California,Oceanside,33.224601,-117.306291,33.97,33804.35
+Lot's O' Nuts,488,Destination,United States,California,Encinitas,33.050632,-117.263616,19.75,33824.1
+Lot's O' Nuts,489,Destination,United States,California,Escondido,33.133053,-117.074043,19.9,33843.99
+Lot's O' Nuts,490,Destination,United States,California,San Diego,32.814977,-117.135562,35.83,33879.83
+Lot's O' Nuts,491,Destination,United States,California,La Mesa,32.769495,-117.021923,11.76,33891.59
+Lot's O' Nuts,492,Destination,United States,California,El Cajon,32.801673,-116.960468,6.77,33898.36
+Lot's O' Nuts,493,Destination,United States,California,Chula Vista,32.62767,-117.01517,20.01,33918.37
+Lot's O' Nuts,494,Destination,United States,California,San Clemente,33.449143,-117.61312,107.01,34025.38
+Lot's O' Nuts,495,Destination,United States,California,Laguna Niguel,33.528654,-117.701253,12.04,34037.42
+Lot's O' Nuts,496,Destination,United States,California,Mission Viejo,33.609335,-117.656471,9.88,34047.3
+Lot's O' Nuts,497,Destination,United States,California,Lake Forest,33.654946,-117.675848,5.38,34052.68
+Lot's O' Nuts,498,Destination,United States,California,Torrance,33.830453,-118.356618,65.9,34118.58
+Lot's O' Nuts,499,Destination,United States,California,Redondo Beach,33.849538,-118.400755,4.6,34123.18
+Lot's O' Nuts,500,Destination,United States,California,Inglewood,33.956068,-118.344274,12.94,34136.12
+Lot's O' Nuts,501,Destination,United States,California,Los Angeles,34.019394,-118.410825,9.34,34145.46
+Lot's O' Nuts,502,Destination,United States,California,Thousand Oaks,34.19329,-118.874235,46.84,34192.3
+Lot's O' Nuts,503,Destination,United States,California,Camarillo,34.221823,-119.032154,14.86,34207.17
+Lot's O' Nuts,504,Destination,United States,California,Oxnard,34.199436,-119.207515,16.32,34223.49
+Lot's O' Nuts,505,Destination,United States,California,Santa Barbara,34.403592,-119.713714,51.74,34275.23
+Lot's O' Nuts,506,Destination,United States,California,La Quinta,33.646083,-116.275297,327.86,34603.09
+Lot's O' Nuts,507,Destination,United States,California,Coachella,33.69038,-116.143128,13.19,34616.28
+Lot's O' Nuts,508,Destination,United States,Arizona,Yuma,32.516286,-114.521782,199.62,34815.9
+Lot's O' Nuts,509,Destination,United States,Arizona,Bullhead City,35.127371,-114.55599,290.36,35106.26
+Lot's O' Nuts,510,Destination,United States,Nevada,Henderson,36.008958,-115.0268,106.88,35213.13
+Lot's O' Nuts,511,Destination,United States,Nevada,North Las Vegas,36.289865,-115.089181,31.73,35244.87
+Lot's O' Nuts,512,Destination,United States,Nevada,Las Vegas,36.233499,-115.264037,16.88,35261.75
+Lot's O' Nuts,513,Destination,United States,Nevada,Sparks,39.574341,-119.715154,538.85,35800.61
+Lot's O' Nuts,514,Destination,United States,Nevada,Reno,39.549097,-119.849907,11.89,35812.49
+Lot's O' Nuts,515,Destination,United States,Idaho,Caldwell,43.64588,-116.659336,527.07,36339.56
+Lot's O' Nuts,516,Destination,United States,Idaho,Meridian,43.61149,-116.400662,21.17,36360.73
+Lot's O' Nuts,517,Destination,United States,Idaho,Boise,43.599335,-116.229817,13.82,36374.55
+Lot's O' Nuts,518,Destination,United States,Idaho,Twin Falls,42.563807,-114.460597,184.12,36558.67
+Lot's O' Nuts,519,Destination,United States,Idaho,Pocatello,42.872748,-112.463836,166.7,36725.37
+Lot's O' Nuts,520,Destination,United States,Utah,Logan,41.740256,-111.841764,135.92,36861.29
+Lot's O' Nuts,521,Destination,United States,Utah,Salt Lake City,40.776928,-111.930991,107.38,36968.67
+Lot's O' Nuts,522,Destination,United States,Utah,Murray,40.650654,-111.886568,14.53,36983.2
+Lot's O' Nuts,523,Destination,United States,Utah,West Jordan,40.602666,-112.001255,11.05,36994.25
+Lot's O' Nuts,524,Destination,United States,Utah,Draper,40.49715,-111.864636,16.46,37010.71
+Lot's O' Nuts,525,Destination,United States,Utah,Pleasant Grove,40.371497,-111.741281,17.44,37028.15
+Lot's O' Nuts,526,Destination,United States,Utah,Orem,40.298065,-111.699445,8.9,37037.06
+Lot's O' Nuts,527,Destination,United States,Utah,Provo,40.245312,-111.645057,7.46,37044.52
+Lot's O' Nuts,528,Destination,United States,New Mexico,Farmington,36.753833,-108.18053,491.46,37535.98
+Lot's O' Nuts,529,Destination,United States,New Mexico,Albuquerque,35.10478,-106.646809,229.54,37765.52
+Lot's O' Nuts,530,Destination,United States,New Mexico,Santa Fe,35.661981,-105.981815,86.45,37851.97
+Lot's O' Nuts,531,Destination,United States,Colorado,Pueblo,38.269228,-104.610816,314.45,38166.42
+Lot's O' Nuts,532,Destination,United States,Colorado,Colorado Springs,38.867255,-104.760749,67.76,38234.18
+Lot's O' Nuts,533,Destination,United States,Colorado,Parker,39.505946,-104.775828,71.03,38305.21
+Lot's O' Nuts,534,Destination,United States,Colorado,Littleton,39.590375,-105.020084,22.95,38328.16
+Lot's O' Nuts,535,Destination,United States,Colorado,Denver,39.76185,-104.881105,22.47,38350.63
+Lot's O' Nuts,536,Destination,United States,Colorado,Aurora,39.709537,-104.720509,14.91,38365.55
+Lot's O' Nuts,537,Destination,United States,Colorado,Commerce City,39.882792,-104.794908,20.29,38385.83
+Lot's O' Nuts,538,Destination,United States,Colorado,Thornton,39.920433,-104.941413,13.18,38399.01
+Lot's O' Nuts,539,Destination,United States,Colorado,Louisville,39.969576,-105.143271,18.05,38417.07
+Lot's O' Nuts,540,Destination,United States,Colorado,Arvada,39.833728,-105.150306,15.12,38432.19
+Lot's O' Nuts,541,Destination,United States,Colorado,Longmont,40.168199,-105.100522,37.43,38469.62
+Lot's O' Nuts,542,Destination,United States,Colorado,Loveland,40.416905,-105.063111,27.84,38497.46
+Lot's O' Nuts,543,Destination,United States,Colorado,Fort Collins,40.548216,-105.064833,14.6,38512.06
+Lot's O' Nuts,544,Destination,United States,Colorado,Greeley,40.416576,-104.77328,28.68,38540.73
+Lot's O' Nuts,545,Destination,United States,Wyoming,Cheyenne,41.128702,-104.790778,79.2,38619.93
+Lot's O' Nuts,546,Destination,United States,Kansas,Garden City,37.975876,-100.850884,486.73,39106.66
+Lot's O' Nuts,547,Destination,United States,Tennessee,Chattanooga,35.065958,-85.248386,1429.42,40536.08
+Lot's O' Nuts,548,Destination,United States,Tennessee,Knoxville,35.97068,-83.94927,154.74,40690.82
+Lot's O' Nuts,549,Destination,United States,North Carolina,Asheville,35.570972,-82.552725,133.6,40824.42
+Lot's O' Nuts,550,Destination,United States,Tennessee,Johnson City,36.342325,-82.380915,87.15,40911.57
+Lot's O' Nuts,551,Destination,United States,Tennessee,Bristol,36.558549,-82.217001,28.16,40939.73
+Lot's O' Nuts,552,Destination,United States,Virginia,Salem,37.285333,-80.055241,208.46,41148.2
+Lot's O' Nuts,553,Destination,United States,West Virginia,Wheeling,40.073753,-80.696027,315.01,41463.2
+Lot's O' Nuts,554,Destination,United States,Delaware,Newark,39.677649,-75.757479,423.67,41886.88
+Lot's O' Nuts,555,Destination,United States,Delaware,Wilmington,39.735651,-75.532104,20.33,41907.21
+Lot's O' Nuts,556,Destination,United States,Pennsylvania,Chester,39.845558,-75.371882,18.35,41925.56
+Lot's O' Nuts,557,Destination,United States,Pennsylvania,Philadelphia,40.009376,-75.133346,27.3,41952.86
+Lot's O' Nuts,558,Destination,United States,New Jersey,Vineland,39.465007,-74.997115,61.64,42014.5
+Lot's O' Nuts,559,Destination,United States,New Jersey,Atlantic City,39.377337,-74.45107,47.91,42062.41
+Lot's O' Nuts,560,Destination,United States,New Jersey,Lakewood,40.093975,-74.211478,82.28,42144.69
+Lot's O' Nuts,561,Destination,United States,Delaware,Dover,39.160602,-75.521659,152.84,42297.53
+Lot's O' Nuts,562,Destination,United States,Massachusetts,Holyoke,42.211658,-72.642448,417.12,42714.65
+Lot's O' Nuts,563,Destination,United States,New York,Troy,42.735812,-73.675321,102.82,42817.47
+Lot's O' Nuts,564,Destination,Canada,New Brunswick,Moncton,46.099479,-64.799802,797.34,43614.81
+Lot's O' Nuts,565,Destination,Canada,Prince Edward Island,Charlottetown,46.240278,-63.134722,129.17,43743.98
+Lot's O' Nuts,566,Destination,Canada,Newfoundland and Labrador,St. John's,47.482197,-52.797069,797.4,44541.38
+Lot's O' Nuts,567,Destination,Canada,Alberta,Edmonton,53.5344445,-113.4902778,4211.32,48752.7
+Lot's O' Nuts,568,Destination,Canada,Alberta,Calgary,51.0458333,-114.0574999,279.39,49032.1
+Lot's O' Nuts,569,Return to Factory,,,Lot's O' Nuts,32.881893,-111.768036,2028.33,51060.43
+Secret Factory,1,Destination,United States,Illinois,Rockford,42.2593,-89.063478,153.77,153.77
+Secret Factory,2,Destination,United States,Illinois,Saint Charles,41.919447,-88.310743,72.71,226.48
+Secret Factory,3,Destination,United States,Illinois,Elmhurst,41.897014,-87.943657,30.48,256.96
+Secret Factory,4,Destination,United States,Illinois,Chicago,41.837045,-87.684939,22.44,279.4
+Secret Factory,5,Destination,United States,Wisconsin,Milwaukee,43.063348,-87.966695,138.3,417.7
+Secret Factory,6,Destination,United States,Wisconsin,Sheboygan,43.738713,-87.731531,77.46,495.17
+Secret Factory,7,Destination,United States,Wisconsin,La Crosse,43.824685,-91.224616,280.57,775.73
+Secret Factory,8,Destination,United States,Minnesota,Lakeville,44.676134,-93.251743,187.16,962.9
+Secret Factory,9,Destination,United States,Nebraska,Omaha,41.262705,-96.053475,442.68,1405.58
+Secret Factory,10,Destination,United States,Arkansas,Fayetteville,36.071455,-94.166564,599.99,2005.57
+Secret Factory,11,Destination,United States,Arkansas,Little Rock,34.725393,-92.358556,221.93,2227.5
+Secret Factory,12,Destination,United States,Louisiana,Monroe,32.518986,-92.07718,246.72,2474.22
+Secret Factory,13,Destination,United States,Mississippi,Jackson,32.315834,-90.21285,176.45,2650.67
+Secret Factory,14,Destination,United States,Alabama,Mobile,30.668246,-88.107853,270.91,2921.58
+Secret Factory,15,Destination,United States,Alabama,Montgomery,32.348503,-86.267307,255.63,3177.21
+Secret Factory,16,Destination,United States,Georgia,Columbus,32.510191,-84.874946,131.91,3309.12
+Secret Factory,17,Destination,United States,Georgia,Atlanta,33.762909,-84.422675,145.52,3454.64
+Secret Factory,18,Destination,United States,Tennessee,Murfreesboro,35.853915,-86.421224,295.54,3750.18
+Secret Factory,19,Destination,United States,Tennessee,Columbia,35.625616,-87.044232,61.69,3811.88
+Secret Factory,20,Destination,United States,Tennessee,Jackson,35.65417,-88.835335,161.89,3973.76
+Secret Factory,21,Destination,United States,Kentucky,Henderson,37.838416,-87.580971,267.35,4241.11
+Secret Factory,22,Destination,United States,Indiana,Columbus,39.208684,-85.919059,210.03,4451.15
+Secret Factory,23,Destination,United States,Indiana,Greenwood,39.603372,-86.105227,46.71,4497.86
+Secret Factory,24,Destination,United States,Indiana,Lawrence,39.865956,-85.989646,30.83,4528.69
+Secret Factory,25,Destination,United States,Indiana,Noblesville,40.036813,-86.005058,19.04,4547.73
+Secret Factory,26,Destination,United States,Ohio,Cincinnati,39.140183,-84.505829,162.61,4710.34
+Secret Factory,27,Destination,United States,Ohio,Mason,39.360722,-84.295867,30.47,4740.81
+Secret Factory,28,Destination,United States,Ohio,Springfield,39.928908,-83.794241,76.4,4817.21
+Secret Factory,29,Destination,United States,Ohio,Columbus,39.983938,-82.984882,69.26,4886.46
+Secret Factory,30,Destination,United States,Ohio,Marion,40.596746,-83.123185,69.14,4955.61
+Secret Factory,31,Destination,United States,Ohio,Toledo,41.664071,-83.581861,124.74,5080.35
+Secret Factory,32,Destination,United States,Michigan,Trenton,42.140058,-83.192914,61.95,5142.3
+Secret Factory,33,Destination,United States,Michigan,Detroit,42.383037,-83.102237,28.03,5170.33
+Secret Factory,34,Destination,United States,Michigan,Jackson,42.243441,-84.404858,108.23,5278.55
+Secret Factory,35,Destination,United States,Ohio,Lakewood,41.483258,-81.801143,231.58,5510.13
+Secret Factory,36,Destination,United States,Ohio,Akron,41.080456,-81.521429,50.52,5560.65
+Secret Factory,37,Destination,United States,New York,Rochester,43.169927,-77.616891,397.01,5957.66
+Secret Factory,38,Destination,United States,New York,Auburn,42.9338,-76.567181,89.24,6046.9
+Secret Factory,39,Destination,United States,New Jersey,Paterson,40.914766,-74.162829,299.92,6346.83
+Secret Factory,40,Destination,United States,New York,Yonkers,40.945862,-73.867446,25.05,6371.88
+Secret Factory,41,Destination,United States,New York,New York City,40.662712,-73.938677,32.05,6403.93
+Secret Factory,42,Destination,United States,New York,Long Beach,40.585835,-73.665403,24.6,6428.53
+Secret Factory,43,Destination,United States,New York,Hempstead,40.704374,-73.619445,13.74,6442.27
+Secret Factory,44,Destination,United States,New Jersey,Westfield,40.651644,-74.343447,61.33,6503.6
+Secret Factory,45,Destination,United States,Pennsylvania,Philadelphia,40.009376,-75.133346,97.9,6601.5
+Secret Factory,46,Destination,United States,Pennsylvania,Chester,39.845558,-75.371882,27.3,6628.8
+Secret Factory,47,Destination,United States,Delaware,Newark,39.677649,-75.757479,37.88,6666.68
+Secret Factory,48,Destination,United States,Maryland,Columbia,39.201146,-76.85905,108.42,6775.11
+Secret Factory,49,Destination,United States,Maryland,Gaithersburg,39.148601,-77.195131,29.55,6804.66
+Secret Factory,50,Destination,United States,Virginia,Arlington,38.878337,-77.100703,31.14,6835.8
+Secret Factory,51,Destination,United States,Virginia,Springfield,38.781571,-77.183921,12.95,6848.75
+Secret Factory,52,Destination,United States,Virginia,Richmond,37.531399,-77.476009,141.34,6990.09
+Secret Factory,53,Destination,United States,North Carolina,Burlington,36.076128,-79.4683,240.09,7230.18
+Secret Factory,54,Destination,United States,North Carolina,Greensboro,36.09485,-79.823624,32.0,7262.18
+Secret Factory,55,Destination,United States,North Carolina,Fayetteville,35.082766,-78.973515,136.29,7398.47
+Secret Factory,56,Destination,United States,North Carolina,Jacksonville,34.72973,-77.393661,149.32,7547.78
+Secret Factory,57,Destination,United States,South Carolina,Columbia,34.040519,-80.906099,331.28,7879.07
+Secret Factory,58,Destination,United States,Florida,Jacksonville,30.336864,-81.661603,417.91,8296.98
+Secret Factory,59,Destination,United States,Florida,Tallahassee,30.453529,-84.252272,248.81,8545.79
+Secret Factory,60,Destination,United States,Florida,Saint Petersburg,27.762727,-82.644131,337.52,8883.31
+Secret Factory,61,Destination,United States,Florida,Melbourne,28.110438,-80.662717,198.45,9081.76
+Secret Factory,62,Destination,United States,Florida,Hollywood,26.030967,-80.164609,236.43,9318.19
+Secret Factory,63,Destination,United States,Florida,Miramar,25.972529,-80.338582,18.56,9336.75
+Secret Factory,64,Destination,United States,Louisiana,Lafayette,30.2056,-92.028058,1238.7,10575.45
+Secret Factory,65,Destination,United States,Texas,Pasadena,29.654996,-95.151055,307.1,10882.55
+Secret Factory,66,Destination,United States,Texas,Houston,29.785743,-95.388806,27.18,10909.73
+Secret Factory,67,Destination,United States,Texas,Austin,30.298622,-97.754134,234.71,11144.44
+Secret Factory,68,Destination,United States,Texas,Arlington,32.700708,-97.124691,273.68,11418.12
+Secret Factory,69,Destination,United States,Texas,Dallas,32.793333,-96.766513,35.05,11453.17
+Secret Factory,70,Destination,United States,Texas,Mcallen,26.224966,-98.246083,744.24,12197.41
+Secret Factory,71,Destination,United States,Texas,El Paso,31.84778,-106.431106,1011.38,13208.78
+Secret Factory,72,Destination,United States,New Mexico,Albuquerque,35.10478,-106.646809,362.71,13571.5
+Secret Factory,73,Destination,United States,Colorado,Pueblo,38.269228,-104.610816,395.91,13967.41
+Secret Factory,74,Destination,United States,Colorado,Denver,39.76185,-104.881105,167.61,14135.02
+Secret Factory,75,Destination,United States,Colorado,Louisville,39.969576,-105.143271,32.16,14167.17
+Secret Factory,76,Destination,United States,Colorado,Loveland,40.416905,-105.063111,50.2,14217.38
+Secret Factory,77,Destination,United States,Utah,Provo,40.245312,-111.645057,558.12,14775.5
+Secret Factory,78,Destination,United States,Nevada,North Las Vegas,36.289865,-115.089181,532.67,15308.17
+Secret Factory,79,Destination,United States,California,Apple Valley,34.533376,-117.210358,274.03,15582.2
+Secret Factory,80,Destination,United States,California,Anaheim,33.855502,-117.758657,90.69,15672.89
+Secret Factory,81,Destination,United States,California,Costa Mesa,33.665905,-117.912336,25.42,15698.31
+Secret Factory,82,Destination,United States,California,Los Angeles,34.019394,-118.410825,60.53,15758.85
+Secret Factory,83,Destination,United States,California,Thousand Oaks,34.19329,-118.874235,46.84,15805.69
+Secret Factory,84,Destination,United States,California,Santa Barbara,34.403592,-119.713714,80.58,15886.27
+Secret Factory,85,Destination,United States,California,San Diego,32.814977,-117.135562,296.98,16183.25
+Secret Factory,86,Destination,United States,Arizona,Tempe,33.388414,-111.931782,488.85,16672.1
+Secret Factory,87,Destination,United States,Arizona,Gilbert,33.310345,-111.743121,19.56,16691.65
+Secret Factory,88,Destination,United States,Arizona,Tucson,32.153036,-110.870773,152.37,16844.03
+Secret Factory,89,Destination,United States,Nevada,Sparks,39.574341,-119.715154,1146.07,17990.09
+Secret Factory,90,Destination,United States,California,Chico,39.758951,-121.81772,181.13,18171.22
+Secret Factory,91,Destination,United States,California,Danville,37.812142,-121.969824,216.88,18388.1
+Secret Factory,92,Destination,United States,California,Sunnyvale,37.385797,-122.026316,47.67,18435.77
+Secret Factory,93,Destination,United States,California,San Francisco,37.727239,-123.032229,96.46,18532.22
+Secret Factory,94,Destination,United States,Oregon,Eugene,44.056848,-123.119019,703.86,19236.08
+Secret Factory,95,Destination,United States,Oregon,Salem,44.9239,-123.023007,96.71,19332.79
+Secret Factory,96,Destination,United States,Washington,Vancouver,45.637156,-122.596567,86.04,19418.84
+Secret Factory,97,Destination,United States,Washington,Seattle,47.619335,-122.351538,221.2,19640.04
+Secret Factory,98,Destination,Canada,Alberta,Calgary,51.0458333,-114.0574999,710.96,20351.0
+Secret Factory,99,Destination,United States,Kentucky,Richmond,37.729145,-84.299364,2761.25,23112.25
+Secret Factory,100,Destination,United States,Connecticut,Milford,41.223644,-73.064556,1038.63,24150.88
+Secret Factory,101,Destination,United States,Rhode Island,Warwick,41.703085,-71.42031,147.01,24297.89
+Secret Factory,102,Destination,United States,Rhode Island,Providence,41.823056,-71.418784,13.34,24311.23
+Secret Factory,103,Destination,United States,Massachusetts,Franklin,42.084858,-71.410571,29.12,24340.35
+Secret Factory,104,Destination,United States,Massachusetts,Lawrence,42.700273,-71.161357,71.43,24411.77
+Secret Factory,105,Destination,United States,New Hampshire,Concord,43.232493,-71.561252,67.54,24479.31
+Secret Factory,106,Destination,United States,Vermont,Burlington,44.491927,-73.238882,194.16,24673.47
+Secret Factory,107,Destination,Canada,Quebec,Montreal,45.508822,-73.554077,115.76,24789.23
+Secret Factory,108,Return to Factory,,,Secret Factory,41.446333,-90.565487,1441.75,26230.98
+Sugar Shack,1,Destination,United States,Illinois,Chicago,41.837045,-87.684939,965.59,965.59
+Sugar Shack,2,Destination,United States,Michigan,Jackson,42.243441,-84.404858,274.6,1240.19
+Sugar Shack,3,Destination,United States,Ohio,Toledo,41.664071,-83.581861,93.71,1333.9
+Sugar Shack,4,Destination,United States,Ohio,Cleveland,41.478462,-81.679435,159.6,1493.5
+Sugar Shack,5,Destination,United States,New York,Niagara Falls,43.092841,-79.014743,283.3,1776.8
+Sugar Shack,6,Destination,United States,Michigan,Midland,43.624796,-84.231984,425.85,2202.64
+Sugar Shack,7,Destination,United States,Delaware,Newark,39.677649,-75.757479,829.06,3031.7
+Sugar Shack,8,Destination,United States,Pennsylvania,Philadelphia,40.009376,-75.133346,64.81,3096.51
+Sugar Shack,9,Destination,United States,New Jersey,Westfield,40.651644,-74.343447,97.9,3194.41
+Sugar Shack,10,Destination,United States,New York,New York City,40.662712,-73.938677,34.17,3228.57
+Sugar Shack,11,Destination,United States,Connecticut,Waterbury,41.5585,-73.036685,125.03,3353.6
+Sugar Shack,12,Destination,United States,Rhode Island,Providence,41.823056,-71.418784,137.52,3491.12
+Sugar Shack,13,Destination,United States,Tennessee,Chattanooga,35.065958,-85.248386,1416.88,4908.0
+Sugar Shack,14,Destination,United States,Florida,Jacksonville,30.336864,-81.661603,623.7,5531.7
+Sugar Shack,15,Destination,United States,Florida,Hialeah,25.869941,-80.302865,514.25,6045.95
+Sugar Shack,16,Destination,United States,Texas,Houston,29.785743,-95.388806,1544.66,7590.61
+Sugar Shack,17,Destination,United States,Texas,Plano,33.050769,-96.747944,385.27,7975.87
+Sugar Shack,18,Destination,United States,Texas,Frisco,33.155427,-96.822596,13.56,7989.43
+Sugar Shack,19,Destination,United States,Arizona,Peoria,33.786186,-112.308042,1436.71,9426.15
+Sugar Shack,20,Destination,United States,California,San Francisco,37.727239,-123.032229,1061.42,10487.56
+Sugar Shack,21,Destination,United States,Washington,Seattle,47.619335,-122.351538,1101.35,11588.91
+Sugar Shack,22,Return to Factory,,,Sugar Shack,48.11914,-96.18115,1943.47,13532.38
+The Other Factory,1,Destination,United States,Tennessee,Memphis,35.109164,-89.968511,0.96,0.96
+The Other Factory,2,Destination,United States,Alabama,Huntsville,34.69772,-86.67667,303.64,304.6
+The Other Factory,3,Destination,United States,Tennessee,Nashville,36.1718,-86.785002,164.2,468.8
+The Other Factory,4,Destination,United States,Kentucky,Henderson,37.838416,-87.580971,198.34,667.14
+The Other Factory,5,Destination,United States,Kentucky,Louisville,38.224728,-85.740614,166.81,833.95
+The Other Factory,6,Destination,United States,Indiana,Richmond,39.832086,-84.890917,193.21,1027.16
+The Other Factory,7,Destination,United States,Ohio,Springfield,39.928908,-83.794241,94.2,1121.36
+The Other Factory,8,Destination,United States,Ohio,Toledo,41.664071,-83.581861,193.77,1315.13
+The Other Factory,9,Destination,United States,Ohio,Cleveland,41.478462,-81.679435,159.6,1474.72
+The Other Factory,10,Destination,United States,Virginia,Springfield,38.781571,-77.183921,485.68,1960.41
+The Other Factory,11,Destination,United States,Maryland,Clinton,38.750917,-76.902669,24.62,1985.03
+The Other Factory,12,Destination,United States,Delaware,Newark,39.677649,-75.757479,142.66,2127.69
+The Other Factory,13,Destination,United States,Pennsylvania,Philadelphia,40.009376,-75.133346,64.81,2192.49
+The Other Factory,14,Destination,United States,New Jersey,Lakewood,40.093975,-74.211478,79.03,2271.52
+The Other Factory,15,Destination,United States,New Jersey,Plainfield,40.615444,-74.415775,60.51,2332.04
+The Other Factory,16,Destination,United States,New York,New York City,40.662712,-73.938677,40.6,2372.63
+The Other Factory,17,Destination,United States,Connecticut,Meriden,41.536777,-72.794543,136.52,2509.15
+The Other Factory,18,Destination,United States,Connecticut,Bristol,41.681578,-72.940749,20.17,2529.32
+The Other Factory,19,Destination,United States,Rhode Island,Providence,41.823056,-71.418784,127.23,2656.55
+The Other Factory,20,Destination,United States,Massachusetts,Franklin,42.084858,-71.410571,29.12,2685.67
+The Other Factory,21,Destination,United States,Massachusetts,Leominster,42.520876,-71.770611,56.81,2742.48
+The Other Factory,22,Destination,United States,Massachusetts,Lowell,42.638995,-71.32102,39.08,2781.56
+The Other Factory,23,Destination,United States,New Hampshire,Concord,43.232493,-71.561252,68.83,2850.4
+The Other Factory,24,Destination,United States,New Hampshire,Dover,43.18636,-70.883623,55.16,2905.55
+The Other Factory,25,Destination,United States,New York,Troy,42.735812,-73.675321,232.62,3138.17
+The Other Factory,26,Destination,United States,Virginia,Newport News,37.076136,-76.52198,674.43,3812.6
+The Other Factory,27,Destination,United States,North Carolina,Monroe,35.001591,-80.561277,430.19,4242.79
+The Other Factory,28,Destination,United States,South Carolina,Columbia,34.040519,-80.906099,111.44,4354.23
+The Other Factory,29,Destination,United States,Tennessee,Bristol,36.558549,-82.217001,304.21,4658.44
+The Other Factory,30,Destination,United States,Georgia,Smyrna,33.862559,-84.51612,365.34,5023.78
+The Other Factory,31,Destination,United States,Georgia,Columbus,32.510191,-84.874946,154.04,5177.82
+The Other Factory,32,Destination,United States,Florida,Palm Coast,29.536837,-81.242627,478.58,5656.41
+The Other Factory,33,Destination,United States,Florida,Lakeland,28.055496,-81.954772,178.74,5835.14
+The Other Factory,34,Destination,United States,Florida,Hollywood,26.030967,-80.164609,286.54,6121.68
+The Other Factory,35,Destination,United States,Louisiana,Bossier City,32.523674,-93.655426,1492.62,7614.3
+The Other Factory,36,Destination,United States,Texas,Dallas,32.793333,-96.766513,292.77,7907.07
+The Other Factory,37,Destination,United States,Texas,Austin,30.298622,-97.754134,292.76,8199.83
+The Other Factory,38,Destination,United States,Texas,San Marcos,29.87361,-97.936725,50.42,8250.25
+The Other Factory,39,Destination,United States,Texas,Houston,29.785743,-95.388806,245.97,8496.21
+The Other Factory,40,Destination,United States,Missouri,Springfield,37.194157,-93.292642,846.33,9342.54
+The Other Factory,41,Destination,United States,Colorado,Denver,39.76185,-104.881105,1047.51,10390.05
+The Other Factory,42,Destination,United States,Texas,El Paso,31.84778,-106.431106,890.99,11281.04
+The Other Factory,43,Destination,United States,Arizona,Scottsdale,33.684272,-111.861448,547.18,11828.22
+The Other Factory,44,Destination,United States,Arizona,Phoenix,33.572154,-112.090132,24.57,11852.79
+The Other Factory,45,Destination,United States,Nevada,Henderson,36.008958,-115.0268,381.19,12233.98
+The Other Factory,46,Destination,United States,California,Moreno Valley,33.923253,-117.205685,305.28,12539.26
+The Other Factory,47,Destination,United States,California,Rancho Cucamonga,34.130306,-117.566067,40.41,12579.67
+The Other Factory,48,Destination,United States,California,Los Angeles,34.019394,-118.410825,78.78,12658.45
+The Other Factory,49,Destination,United States,California,Oxnard,34.199436,-119.207515,76.03,12734.48
+The Other Factory,50,Destination,United States,California,San Diego,32.814977,-117.135562,246.17,12980.64
+The Other Factory,51,Destination,United States,California,San Jose,37.296011,-121.814552,655.29,13635.93
+The Other Factory,52,Destination,United States,California,Sunnyvale,37.385797,-122.026316,21.22,13657.15
+The Other Factory,53,Destination,United States,California,Danville,37.812142,-121.969824,47.67,13704.81
+The Other Factory,54,Destination,United States,California,San Francisco,37.727239,-123.032229,93.86,13798.67
+The Other Factory,55,Destination,United States,California,Woodland,38.67116,-121.750043,153.52,13952.19
+The Other Factory,56,Destination,United States,Oregon,Springfield,44.053694,-122.980936,607.24,14559.44
+The Other Factory,57,Destination,United States,Oregon,Salem,44.9239,-123.023007,96.82,14656.26
+The Other Factory,58,Destination,United States,Washington,Seattle,47.619335,-122.351538,304.13,14960.38
+The Other Factory,59,Return to Factory,,,The Other Factory,35.1175,-89.971107,3008.54,17968.92
+Wicked Choccy's,1,Destination,United States,South Carolina,Summerville,33.005836,-80.179306,133.97,133.97
+Wicked Choccy's,2,Destination,United States,South Carolina,North Charleston,32.917881,-80.065,14.47,148.44
+Wicked Choccy's,3,Destination,United States,South Carolina,Florence,34.178923,-79.792217,142.48,290.92
+Wicked Choccy's,4,Destination,United States,South Carolina,Columbia,34.040519,-80.906099,103.7,394.62
+Wicked Choccy's,5,Destination,United States,South Carolina,Rock Hill,34.938216,-81.019177,100.36,494.97
+Wicked Choccy's,6,Destination,United States,North Carolina,Charlotte,35.209045,-80.83099,34.64,529.62
+Wicked Choccy's,7,Destination,United States,North Carolina,Concord,35.392094,-80.63551,27.0,556.62
+Wicked Choccy's,8,Destination,United States,North Carolina,Monroe,35.001591,-80.561277,43.94,600.56
+Wicked Choccy's,9,Destination,United States,North Carolina,Gastonia,35.248796,-81.186436,63.15,663.71
+Wicked Choccy's,10,Destination,United States,North Carolina,Hickory,35.739671,-81.320237,55.91,719.62
+Wicked Choccy's,11,Destination,United States,North Carolina,Asheville,35.570972,-82.552725,112.92,832.54
+Wicked Choccy's,12,Destination,United States,Tennessee,Johnson City,36.342325,-82.380915,87.15,919.7
+Wicked Choccy's,13,Destination,United States,Tennessee,Bristol,36.558549,-82.217001,28.16,947.86
+Wicked Choccy's,14,Destination,United States,Tennessee,Knoxville,35.97068,-83.94927,168.5,1116.36
+Wicked Choccy's,15,Destination,United States,Tennessee,Chattanooga,35.065958,-85.248386,154.74,1271.1
+Wicked Choccy's,16,Destination,United States,Georgia,Woodstock,34.10314,-84.512997,126.47,1397.56
+Wicked Choccy's,17,Destination,United States,Georgia,Roswell,34.039453,-84.350946,16.52,1414.08
+Wicked Choccy's,18,Destination,United States,Georgia,Sandy Springs,33.931501,-84.368886,12.12,1426.2
+Wicked Choccy's,19,Destination,United States,Georgia,Smyrna,33.862559,-84.51612,15.6,1441.8
+Wicked Choccy's,20,Destination,United States,Georgia,Marietta,33.953561,-84.542463,10.41,1452.21
+Wicked Choccy's,21,Destination,United States,Georgia,Atlanta,33.762909,-84.422675,23.91,1476.12
+Wicked Choccy's,22,Destination,United States,Georgia,East Point,33.67112,-84.473429,11.23,1487.36
+Wicked Choccy's,23,Destination,United States,Georgia,Athens,33.949597,-83.370088,106.54,1593.89
+Wicked Choccy's,24,Destination,United States,Georgia,Macon,32.80899,-83.69406,130.35,1724.24
+Wicked Choccy's,25,Destination,United States,Georgia,Columbus,32.510191,-84.874946,115.43,1839.67
+Wicked Choccy's,26,Destination,United States,Alabama,Auburn,32.607806,-85.494746,59.09,1898.76
+Wicked Choccy's,27,Destination,United States,Alabama,Montgomery,32.348503,-86.267307,77.99,1976.76
+Wicked Choccy's,28,Destination,United States,Alabama,Mobile,30.668246,-88.107853,255.63,2232.39
+Wicked Choccy's,29,Destination,United States,Mississippi,Gulfport,30.419487,-89.069022,96.11,2328.5
+Wicked Choccy's,30,Destination,United States,Mississippi,Hattiesburg,31.307305,-89.317434,101.53,2430.03
+Wicked Choccy's,31,Destination,United States,Mississippi,Jackson,32.315834,-90.21285,140.48,2570.51
+Wicked Choccy's,32,Destination,United States,Louisiana,Monroe,32.518986,-92.07718,176.45,2746.96
+Wicked Choccy's,33,Destination,United States,Louisiana,Bossier City,32.523674,-93.655426,147.97,2894.93
+Wicked Choccy's,34,Destination,United States,Arkansas,Texarkana,33.436339,-93.987118,106.09,3001.03
+Wicked Choccy's,35,Destination,United States,Arkansas,Hot Springs,34.489442,-93.050254,145.52,3146.55
+Wicked Choccy's,36,Destination,United States,Arkansas,Little Rock,34.725393,-92.358556,68.53,3215.08
+Wicked Choccy's,37,Destination,United States,Arkansas,Pine Bluff,34.211591,-92.017555,65.13,3280.2
+Wicked Choccy's,38,Destination,United States,Mississippi,Southaven,34.951005,-89.977669,204.04,3484.24
+Wicked Choccy's,39,Destination,United States,Tennessee,Memphis,35.109164,-89.968511,17.61,3501.85
+Wicked Choccy's,40,Destination,United States,Tennessee,Bartlett,35.234169,-89.820266,19.36,3521.21
+Wicked Choccy's,41,Destination,United States,Tennessee,Jackson,35.65417,-88.835335,100.71,3621.92
+Wicked Choccy's,42,Destination,United States,Kentucky,Murray,36.614202,-88.322075,116.28,3738.19
+Wicked Choccy's,43,Destination,United States,Tennessee,Clarksville,36.56643,-87.345216,87.38,3825.57
+Wicked Choccy's,44,Destination,United States,Tennessee,Nashville,36.1718,-86.785002,66.64,3892.21
+Wicked Choccy's,45,Destination,United States,Tennessee,Hendersonville,36.307294,-86.598891,22.49,3914.7
+Wicked Choccy's,46,Destination,United States,Tennessee,Lebanon,36.199381,-86.344634,25.76,3940.46
+Wicked Choccy's,47,Destination,United States,Tennessee,Smyrna,35.969019,-86.528617,30.49,3970.95
+Wicked Choccy's,48,Destination,United States,Tennessee,Murfreesboro,35.853915,-86.421224,16.04,3986.99
+Wicked Choccy's,49,Destination,United States,Tennessee,Franklin,35.914025,-86.852161,39.39,4026.39
+Wicked Choccy's,50,Destination,United States,Tennessee,Columbia,35.625616,-87.044232,36.45,4062.84
+Wicked Choccy's,51,Destination,United States,Alabama,Florence,34.82981,-87.662202,104.79,4167.63
+Wicked Choccy's,52,Destination,United States,Alabama,Decatur,34.572995,-86.989901,67.77,4235.4
+Wicked Choccy's,53,Destination,United States,Alabama,Huntsville,34.69772,-86.67667,31.84,4267.23
+Wicked Choccy's,54,Destination,United States,Kentucky,Bowling Green,36.976832,-86.433661,254.37,4521.6
+Wicked Choccy's,55,Destination,United States,Kentucky,Henderson,37.838416,-87.580971,139.45,4661.06
+Wicked Choccy's,56,Destination,United States,Kentucky,Louisville,38.224728,-85.740614,166.81,4827.87
+Wicked Choccy's,57,Destination,United States,Kentucky,Georgetown,38.260181,-84.534921,105.37,4933.24
+Wicked Choccy's,58,Destination,United States,Kentucky,Richmond,37.729145,-84.299364,62.55,4995.79
+Wicked Choccy's,59,Destination,United States,Kentucky,Florence,38.993405,-84.648186,143.83,5139.62
+Wicked Choccy's,60,Destination,United States,Ohio,Cincinnati,39.140183,-84.505829,20.43,5160.05
+Wicked Choccy's,61,Destination,United States,Ohio,Fairfield,39.33142,-84.542716,21.5,5181.55
+Wicked Choccy's,62,Destination,United States,Ohio,Hamilton,39.394328,-84.565522,7.26,5188.82
+Wicked Choccy's,63,Destination,United States,Ohio,Mason,39.360722,-84.295867,23.48,5212.29
+Wicked Choccy's,64,Destination,United States,Indiana,Richmond,39.832086,-84.890917,73.12,5285.41
+Wicked Choccy's,65,Destination,United States,Indiana,New Castle,39.919835,-85.370064,42.04,5327.45
+Wicked Choccy's,66,Destination,United States,Indiana,Lawrence,39.865956,-85.989646,53.2,5380.64
+Wicked Choccy's,67,Destination,United States,Indiana,Indianapolis,39.776664,-86.145935,16.64,5397.28
+Wicked Choccy's,68,Destination,United States,Indiana,Greenwood,39.603372,-86.105227,19.58,5416.86
+Wicked Choccy's,69,Destination,United States,Indiana,Columbus,39.208684,-85.919059,46.71,5463.57
+Wicked Choccy's,70,Destination,United States,Indiana,Bloomington,39.1637,-86.524264,52.4,5515.97
+Wicked Choccy's,71,Destination,United States,Indiana,Noblesville,40.036813,-86.005058,106.79,5622.76
+Wicked Choccy's,72,Destination,United States,Indiana,Lafayette,40.39941,-86.862806,83.24,5706.01
+Wicked Choccy's,73,Destination,United States,Indiana,La Porte,41.606072,-86.713679,134.76,5840.77
+Wicked Choccy's,74,Destination,United States,Indiana,South Bend,41.676643,-86.268809,37.79,5878.56
+Wicked Choccy's,75,Destination,United States,Indiana,Mishawaka,41.676606,-86.165356,8.59,5887.15
+Wicked Choccy's,76,Destination,United States,Indiana,Portage,41.591612,-87.178939,84.76,5971.91
+Wicked Choccy's,77,Destination,United States,Illinois,Chicago,41.837045,-87.684939,50.09,6022.0
+Wicked Choccy's,78,Destination,United States,Illinois,Elmhurst,41.897014,-87.943657,22.44,6044.44
+Wicked Choccy's,79,Destination,United States,Illinois,Des Plaines,42.034398,-87.901136,15.68,6060.11
+Wicked Choccy's,80,Destination,United States,Illinois,Wheeling,42.129614,-87.921503,10.72,6070.83
+Wicked Choccy's,81,Destination,United States,Illinois,Buffalo Grove,42.165981,-87.961826,5.23,6076.07
+Wicked Choccy's,82,Destination,United States,Illinois,Palatine,42.116467,-88.044361,8.75,6084.82
+Wicked Choccy's,83,Destination,United States,Illinois,Highland Park,42.182372,-87.810845,20.6,6105.42
+Wicked Choccy's,84,Destination,United States,Illinois,Skokie,42.03597,-87.739994,17.3,6122.72
+Wicked Choccy's,85,Destination,United States,Illinois,Evanston,42.046391,-87.694352,3.94,6126.66
+Wicked Choccy's,86,Destination,United States,Illinois,Carol Stream,41.920346,-88.133223,38.89,6165.55
+Wicked Choccy's,87,Destination,United States,Illinois,Saint Charles,41.919447,-88.310743,14.69,6180.24
+Wicked Choccy's,88,Destination,United States,Illinois,Aurora,41.763455,-88.290099,17.43,6197.67
+Wicked Choccy's,89,Destination,United States,Illinois,Naperville,41.749173,-88.162019,10.74,6208.41
+Wicked Choccy's,90,Destination,United States,Illinois,Bolingbrook,41.687466,-88.106215,8.28,6216.69
+Wicked Choccy's,91,Destination,United States,Illinois,Orland Park,41.608145,-87.85929,22.33,6239.02
+Wicked Choccy's,92,Destination,United States,Illinois,Woodstock,42.309542,-88.435342,91.39,6330.41
+Wicked Choccy's,93,Destination,United States,Illinois,Rockford,42.2593,-89.063478,51.97,6382.38
+Wicked Choccy's,94,Destination,United States,Illinois,Freeport,42.289011,-89.634265,47.08,6429.46
+Wicked Choccy's,95,Destination,United States,Wisconsin,Madison,43.087815,-89.429856,90.38,6519.84
+Wicked Choccy's,96,Destination,United States,Wisconsin,West Allis,43.007186,-88.028986,114.19,6634.02
+Wicked Choccy's,97,Destination,United States,Wisconsin,Milwaukee,43.063348,-87.966695,8.04,6642.06
+Wicked Choccy's,98,Destination,United States,Wisconsin,Franklin,42.883879,-88.011548,20.29,6662.35
+Wicked Choccy's,99,Destination,United States,Wisconsin,Kenosha,42.587526,-87.879996,34.66,6697.01
+Wicked Choccy's,100,Destination,United States,Wisconsin,Sheboygan,43.738713,-87.731531,128.57,6825.58
+Wicked Choccy's,101,Destination,United States,Wisconsin,Appleton,44.278873,-88.388284,79.79,6905.37
+Wicked Choccy's,102,Destination,United States,Wisconsin,Green Bay,44.521542,-87.986568,41.79,6947.16
+Wicked Choccy's,103,Destination,United States,Wisconsin,Wausau,44.961766,-89.646538,139.94,7087.11
+Wicked Choccy's,104,Destination,United States,Wisconsin,Eau Claire,44.818343,-91.494769,146.47,7233.57
+Wicked Choccy's,105,Destination,United States,Minnesota,Cottage Grove,44.813326,-92.914315,111.97,7345.54
+Wicked Choccy's,106,Destination,United States,Minnesota,Woodbury,44.906283,-92.923703,10.36,7355.91
+Wicked Choccy's,107,Destination,United States,Minnesota,Eagan,44.815217,-93.162816,21.39,7377.3
+Wicked Choccy's,108,Destination,United States,Minnesota,Apple Valley,44.745301,-93.199413,8.29,7385.6
+Wicked Choccy's,109,Destination,United States,Minnesota,Lakeville,44.676134,-93.251743,8.73,7394.33
+Wicked Choccy's,110,Destination,United States,Minnesota,Minneapolis,44.963324,-93.26832,31.96,7426.29
+Wicked Choccy's,111,Destination,United States,Minnesota,Roseville,45.015625,-93.153807,10.72,7437.01
+Wicked Choccy's,112,Destination,United States,Minnesota,Coon Rapids,45.176411,-93.311454,21.74,7458.75
+Wicked Choccy's,113,Destination,United States,Minnesota,Maple Grove,45.112764,-93.462975,13.83,7472.58
+Wicked Choccy's,114,Destination,United States,Minnesota,Rochester,44.014299,-92.478592,144.91,7617.5
+Wicked Choccy's,115,Destination,United States,Wisconsin,La Crosse,43.824685,-91.224616,102.63,7720.12
+Wicked Choccy's,116,Destination,United States,Iowa,Dubuque,42.498901,-90.707258,153.28,7873.4
+Wicked Choccy's,117,Destination,United States,Iowa,Marion,42.044596,-91.58616,88.21,7961.61
+Wicked Choccy's,118,Destination,United States,Iowa,Waterloo,42.492327,-92.351947,80.31,8041.92
+Wicked Choccy's,119,Destination,United States,Iowa,Des Moines,41.57259,-93.610243,145.8,8187.72
+Wicked Choccy's,120,Destination,United States,Iowa,Urbandale,41.636656,-93.779889,15.8,8203.52
+Wicked Choccy's,121,Destination,United States,Nebraska,Omaha,41.262705,-96.053475,193.99,8397.52
+Wicked Choccy's,122,Destination,United States,Nebraska,Fremont,41.439842,-96.487,41.2,8438.72
+Wicked Choccy's,123,Destination,United States,Nebraska,Norfolk,42.028216,-97.427807,101.86,8540.57
+Wicked Choccy's,124,Destination,United States,Nebraska,Grand Island,40.921352,-98.358559,145.47,8686.04
+Wicked Choccy's,125,Destination,United States,South Dakota,Sioux Falls,43.540696,-96.731962,320.55,9006.59
+Wicked Choccy's,126,Destination,United States,Minnesota,Moorhead,46.864704,-96.744552,369.61,9376.2
+Wicked Choccy's,127,Destination,United States,North Dakota,Fargo,46.8647,-96.82908,6.43,9382.63
+Wicked Choccy's,128,Destination,Canada,Manitoba,Winnipeg,49.884444,-97.146389,336.6,9719.23
+Wicked Choccy's,129,Destination,United States,Wisconsin,Superior,46.692119,-92.080356,516.01,10235.24
+Wicked Choccy's,130,Destination,United States,Michigan,Holland,42.767049,-86.098572,642.91,10878.16
+Wicked Choccy's,131,Destination,United States,Michigan,Grand Rapids,42.961156,-85.65557,42.07,10920.22
+Wicked Choccy's,132,Destination,United States,Michigan,Lansing,42.714341,-84.560889,93.38,11013.6
+Wicked Choccy's,133,Destination,United States,Michigan,Jackson,42.243441,-84.404858,53.9,11067.5
+Wicked Choccy's,134,Destination,United States,Michigan,Ann Arbor,42.276147,-83.73086,55.59,11123.09
+Wicked Choccy's,135,Destination,United States,Michigan,Canton,42.307541,-83.485775,20.46,11143.55
+Wicked Choccy's,136,Destination,United States,Michigan,Westland,42.319173,-83.380778,8.73,11152.28
+Wicked Choccy's,137,Destination,United States,Michigan,Dearborn Heights,42.335671,-83.288832,7.78,11160.06
+Wicked Choccy's,138,Destination,United States,Michigan,Dearborn,42.313057,-83.211488,6.84,11166.89
+Wicked Choccy's,139,Destination,United States,Michigan,Lincoln Park,42.243291,-83.181258,8.15,11175.04
+Wicked Choccy's,140,Destination,United States,Michigan,Trenton,42.140058,-83.192914,11.52,11186.56
+Wicked Choccy's,141,Destination,United States,Michigan,Detroit,42.383037,-83.102237,28.03,11214.59
+Wicked Choccy's,142,Destination,United States,Michigan,Oak Park,42.464943,-83.18241,11.24,11225.83
+Wicked Choccy's,143,Destination,United States,Michigan,Royal Oak,42.507816,-83.15389,5.31,11231.14
+Wicked Choccy's,144,Destination,United States,Michigan,Sterling Heights,42.581206,-83.030316,13.0,11244.14
+Wicked Choccy's,145,Destination,United States,Michigan,Roseville,42.507586,-82.936582,11.22,11255.36
+Wicked Choccy's,146,Destination,United States,Ohio,Toledo,41.664071,-83.581861,107.86,11363.22
+Wicked Choccy's,147,Destination,United States,Ohio,Bowling Green,41.377677,-83.649584,32.34,11395.56
+Wicked Choccy's,148,Destination,United States,Ohio,Marion,40.596746,-83.123185,97.43,11492.99
+Wicked Choccy's,149,Destination,United States,Ohio,Dublin,40.113304,-83.145774,53.79,11546.78
+Wicked Choccy's,150,Destination,United States,Ohio,Columbus,39.983938,-82.984882,19.86,11566.64
+Wicked Choccy's,151,Destination,United States,Ohio,Grove City,39.885822,-83.096959,14.5,11581.14
+Wicked Choccy's,152,Destination,United States,Ohio,Lancaster,39.725228,-82.605246,45.64,11626.79
+Wicked Choccy's,153,Destination,United States,Ohio,Newark,40.071503,-82.424221,41.49,11668.27
+Wicked Choccy's,154,Destination,United States,Ohio,Springfield,39.928908,-83.794241,117.77,11786.04
+Wicked Choccy's,155,Destination,United States,Ohio,Troy,40.041012,-84.222355,38.55,11824.59
+Wicked Choccy's,156,Destination,United States,Ohio,Elyria,41.372778,-82.108009,231.7,12056.29
+Wicked Choccy's,157,Destination,United States,Ohio,Lorain,41.438805,-82.179722,9.47,12065.76
+Wicked Choccy's,158,Destination,United States,Ohio,Lakewood,41.483258,-81.801143,31.93,12097.69
+Wicked Choccy's,159,Destination,United States,Ohio,Cleveland,41.478462,-81.679435,10.15,12107.84
+Wicked Choccy's,160,Destination,United States,Ohio,Parma,41.383569,-81.728641,11.32,12119.17
+Wicked Choccy's,161,Destination,United States,Ohio,Medina,41.134636,-81.869513,30.08,12149.25
+Wicked Choccy's,162,Destination,United States,Ohio,Akron,41.080456,-81.521429,29.78,12179.02
+Wicked Choccy's,163,Destination,United States,Ohio,Kent,41.147561,-81.361965,15.3,12194.33
+Wicked Choccy's,164,Destination,United States,Ohio,Mentor,41.690159,-81.33588,60.37,12254.7
+Wicked Choccy's,165,Destination,United States,West Virginia,Wheeling,40.073753,-80.696027,187.61,12442.31
+Wicked Choccy's,166,Destination,United States,Pennsylvania,Altoona,40.508052,-78.401114,200.54,12642.85
+Wicked Choccy's,167,Destination,United States,Pennsylvania,York,39.964798,-76.73184,154.03,12796.88
+Wicked Choccy's,168,Destination,United States,Pennsylvania,Lancaster,40.042061,-76.30099,37.69,12834.57
+Wicked Choccy's,169,Destination,United States,Pennsylvania,Reading,40.33922,-75.926277,45.88,12880.45
+Wicked Choccy's,170,Destination,United States,Pennsylvania,Allentown,40.593648,-75.478393,47.29,12927.74
+Wicked Choccy's,171,Destination,United States,Pennsylvania,Bethlehem,40.626424,-75.367898,10.01,12937.75
+Wicked Choccy's,172,Destination,United States,Pennsylvania,Philadelphia,40.009376,-75.133346,71.44,13009.19
+Wicked Choccy's,173,Destination,United States,Pennsylvania,Chester,39.845558,-75.371882,27.3,13036.49
+Wicked Choccy's,174,Destination,United States,Delaware,Wilmington,39.735651,-75.532104,18.35,13054.84
+Wicked Choccy's,175,Destination,United States,Delaware,Newark,39.677649,-75.757479,20.33,13075.17
+Wicked Choccy's,176,Destination,United States,New Jersey,Bridgeton,39.429192,-75.228595,53.1,13128.27
+Wicked Choccy's,177,Destination,United States,New Jersey,Vineland,39.465007,-74.997115,20.27,13148.54
+Wicked Choccy's,178,Destination,United States,Delaware,Dover,39.160602,-75.521659,56.41,13204.95
+Wicked Choccy's,179,Destination,United States,Maryland,Baltimore,39.300032,-76.610476,95.06,13300.01
+Wicked Choccy's,180,Destination,United States,Maryland,Columbia,39.201146,-76.85905,24.06,13324.07
+Wicked Choccy's,181,Destination,United States,Maryland,Laurel,39.095075,-76.861245,11.8,13335.87
+Wicked Choccy's,182,Destination,United States,District of Columbia,Washington,38.904247,-77.016517,25.11,13360.97
+Wicked Choccy's,183,Destination,United States,Virginia,Arlington,38.878337,-77.100703,7.84,13368.81
+Wicked Choccy's,184,Destination,United States,Virginia,Alexandria,38.819251,-77.08367,6.73,13375.54
+Wicked Choccy's,185,Destination,United States,Virginia,Springfield,38.781571,-77.183921,9.65,13385.19
+Wicked Choccy's,186,Destination,United States,Maryland,Clinton,38.750917,-76.902669,24.62,13409.81
+Wicked Choccy's,187,Destination,United States,Maryland,Rockville,39.083666,-77.155585,42.99,13452.79
+Wicked Choccy's,188,Destination,United States,Maryland,Gaithersburg,39.148601,-77.195131,7.99,13460.78
+Wicked Choccy's,189,Destination,United States,Virginia,Harrisonburg,38.436255,-78.873303,165.61,13626.39
+Wicked Choccy's,190,Destination,United States,Virginia,Waynesboro,38.067157,-78.90142,41.12,13667.5
+Wicked Choccy's,191,Destination,United States,Virginia,Charlottesville,38.037658,-78.485381,36.58,13704.08
+Wicked Choccy's,192,Destination,United States,Virginia,Richmond,37.531399,-77.476009,105.06,13809.14
+Wicked Choccy's,193,Destination,United States,Virginia,Newport News,37.076136,-76.52198,98.4,13907.54
+Wicked Choccy's,194,Destination,United States,Virginia,Hampton,37.047961,-76.297293,20.18,13927.72
+Wicked Choccy's,195,Destination,United States,Virginia,Virginia Beach,36.779525,-76.029142,38.2,13965.92
+Wicked Choccy's,196,Destination,United States,Virginia,Chesapeake,36.679376,-76.301788,26.73,13992.65
+Wicked Choccy's,197,Destination,United States,Virginia,Suffolk,36.697157,-76.634781,29.76,14022.41
+Wicked Choccy's,198,Destination,United States,North Carolina,Greenville,35.596431,-77.375256,139.29,14161.69
+Wicked Choccy's,199,Destination,United States,North Carolina,Wilson,35.731488,-77.93075,52.38,14214.08
+Wicked Choccy's,200,Destination,United States,North Carolina,Goldsboro,35.378226,-77.971869,39.46,14253.53
+Wicked Choccy's,201,Destination,United States,North Carolina,Raleigh,35.831868,-78.641042,78.77,14332.3
+Wicked Choccy's,202,Destination,United States,North Carolina,Cary,35.781302,-78.823444,17.38,14349.68
+Wicked Choccy's,203,Destination,United States,North Carolina,Durham,35.977928,-78.898109,22.88,14372.56
+Wicked Choccy's,204,Destination,United States,North Carolina,Burlington,36.076128,-79.4683,52.43,14424.98
+Wicked Choccy's,205,Destination,United States,North Carolina,Greensboro,36.09485,-79.823624,32.0,14456.98
+Wicked Choccy's,206,Destination,United States,Virginia,Salem,37.285333,-80.055241,133.98,14590.96
+Wicked Choccy's,207,Destination,United States,North Carolina,Fayetteville,35.082766,-78.973515,263.45,14854.41
+Wicked Choccy's,208,Destination,United States,North Carolina,Wilmington,34.209225,-77.885767,139.05,14993.46
+Wicked Choccy's,209,Destination,United States,North Carolina,Jacksonville,34.72973,-77.393661,73.38,15066.84
+Wicked Choccy's,210,Destination,United States,Florida,Jacksonville,30.336864,-81.661603,631.26,15698.1
+Wicked Choccy's,211,Destination,United States,Florida,Palm Coast,29.536837,-81.242627,97.69,15795.79
+Wicked Choccy's,212,Destination,United States,Florida,Ormond Beach,29.293276,-81.101447,30.34,15826.13
+Wicked Choccy's,213,Destination,United States,Florida,Daytona Beach,29.19071,-81.097083,11.41,15837.54
+Wicked Choccy's,214,Destination,United States,Florida,Deltona,28.905121,-81.210978,33.63,15871.17
+Wicked Choccy's,215,Destination,United States,Florida,Apopka,28.701701,-81.531825,38.59,15909.76
+Wicked Choccy's,216,Destination,United States,Florida,Orlando,28.40865,-81.254805,42.35,15952.11
+Wicked Choccy's,217,Destination,United States,Florida,Kissimmee,28.30278,-81.417831,19.83,15971.94
+Wicked Choccy's,218,Destination,United States,Florida,Lakeland,28.055496,-81.954772,59.38,16031.32
+Wicked Choccy's,219,Destination,United States,Florida,Tampa,27.970086,-82.479673,52.4,16083.71
+Wicked Choccy's,220,Destination,United States,Florida,Saint Petersburg,27.762727,-82.644131,28.16,16111.87
+Wicked Choccy's,221,Destination,United States,Florida,Port Saint Lucie,27.280554,-80.388261,228.82,16340.69
+Wicked Choccy's,222,Destination,United States,Florida,West Palm Beach,26.745114,-80.127038,64.92,16405.61
+Wicked Choccy's,223,Destination,United States,Florida,Boynton Beach,26.528334,-80.080722,24.54,16430.15
+Wicked Choccy's,224,Destination,United States,Florida,Delray Beach,26.455903,-80.09042,8.11,16438.27
+Wicked Choccy's,225,Destination,United States,Florida,Boca Raton,26.37269,-80.103711,9.35,16447.61
+Wicked Choccy's,226,Destination,United States,Florida,Pompano Beach,26.241622,-80.133851,14.88,16462.49
+Wicked Choccy's,227,Destination,United States,Florida,Fort Lauderdale,26.141227,-80.146731,11.24,16473.73
+Wicked Choccy's,228,Destination,United States,Florida,Plantation,26.125573,-80.261818,11.62,16485.35
+Wicked Choccy's,229,Destination,United States,Florida,Hollywood,26.030967,-80.164609,14.32,16499.66
+Wicked Choccy's,230,Destination,United States,Florida,North Miami,25.900829,-80.1686,14.48,16514.14
+Wicked Choccy's,231,Destination,United States,Florida,Hialeah,25.869941,-80.302865,13.86,16528.01
+Wicked Choccy's,232,Destination,United States,Florida,Miramar,25.972529,-80.338582,11.95,16539.96
+Wicked Choccy's,233,Destination,United States,Florida,Pembroke Pines,26.014716,-80.340171,4.69,16544.65
+Wicked Choccy's,234,Destination,United States,Florida,Coral Springs,26.270722,-80.259301,29.59,16574.24
+Wicked Choccy's,235,Destination,United States,Florida,Miami,25.775163,-80.208615,55.34,16629.58
+Wicked Choccy's,236,Destination,United States,Florida,Coral Gables,25.683061,-80.261659,11.54,16641.11
+Wicked Choccy's,237,Destination,United States,Florida,Homestead,25.466694,-80.444342,30.24,16671.36
+Wicked Choccy's,238,Destination,United States,Florida,Tallahassee,30.453529,-84.252272,668.72,17340.07
+Wicked Choccy's,239,Destination,United States,Louisiana,Lafayette,30.2056,-92.028058,746.65,18086.73
+Wicked Choccy's,240,Destination,United States,Louisiana,Lake Charles,30.19902,-93.210835,113.67,18200.39
+Wicked Choccy's,241,Destination,United States,Texas,Beaumont,30.084912,-94.14533,90.75,18291.15
+Wicked Choccy's,242,Destination,United States,Texas,Baytown,29.76478,-94.967457,86.86,18378.0
+Wicked Choccy's,243,Destination,United States,Texas,La Porte,29.667413,-95.049139,13.4,18391.4
+Wicked Choccy's,244,Destination,United States,Texas,Pasadena,29.654996,-95.151055,9.94,18401.34
+Wicked Choccy's,245,Destination,United States,Texas,Pearland,29.555732,-95.323012,19.96,18421.3
+Wicked Choccy's,246,Destination,United States,Texas,Houston,29.785743,-95.388806,26.35,18447.65
+Wicked Choccy's,247,Destination,United States,Texas,Texas City,29.433717,-94.892695,61.91,18509.56
+Wicked Choccy's,248,Destination,United States,Texas,Huntsville,30.700542,-95.55489,154.61,18664.17
+Wicked Choccy's,249,Destination,United States,Texas,College Station,30.58516,-96.29636,72.09,18736.25
+Wicked Choccy's,250,Destination,United States,Texas,Bryan,30.666016,-96.381049,12.1,18748.35
+Wicked Choccy's,251,Destination,United States,Texas,Round Rock,30.526146,-97.663532,123.73,18872.09
+Wicked Choccy's,252,Destination,United States,Texas,Austin,30.298622,-97.754134,26.75,18898.84
+Wicked Choccy's,253,Destination,United States,Texas,San Antonio,29.462809,-98.524635,118.98,19017.81
+Wicked Choccy's,254,Destination,United States,Texas,Corpus Christi,27.754252,-97.173385,231.28,19249.1
+Wicked Choccy's,255,Destination,United States,Texas,Harlingen,26.191204,-97.697383,181.39,19430.49
+Wicked Choccy's,256,Destination,United States,Texas,Brownsville,25.995689,-97.450848,32.84,19463.33
+Wicked Choccy's,257,Destination,United States,Texas,Edinburg,26.318285,-98.153449,78.77,19542.1
+Wicked Choccy's,258,Destination,United States,Texas,Mcallen,26.224966,-98.246083,13.89,19555.99
+Wicked Choccy's,259,Destination,United States,Texas,Laredo,27.560379,-99.489181,192.99,19748.98
+Wicked Choccy's,260,Destination,United States,Texas,San Angelo,31.441078,-100.450499,441.42,20190.41
+Wicked Choccy's,261,Destination,United States,Texas,Abilene,32.454514,-99.738147,131.21,20321.62
+Wicked Choccy's,262,Destination,United States,Texas,Fort Worth,32.781954,-97.348573,226.74,20548.35
+Wicked Choccy's,263,Destination,United States,Texas,Bedford,32.845838,-97.135076,21.18,20569.53
+Wicked Choccy's,264,Destination,United States,Texas,Irving,32.857748,-96.970022,15.47,20585.01
+Wicked Choccy's,265,Destination,United States,Texas,Coppell,32.963306,-96.990556,11.89,20596.9
+Wicked Choccy's,266,Destination,United States,Texas,Carrollton,32.989386,-96.89994,8.94,20605.84
+Wicked Choccy's,267,Destination,United States,Texas,The Colony,33.089598,-96.903368,11.15,20616.98
+Wicked Choccy's,268,Destination,United States,Texas,Plano,33.050769,-96.747944,15.11,20632.1
+Wicked Choccy's,269,Destination,United States,Texas,Richardson,32.972291,-96.708069,9.49,20641.58
+Wicked Choccy's,270,Destination,United States,Texas,Garland,32.909826,-96.630334,10.04,20651.62
+Wicked Choccy's,271,Destination,United States,Texas,Mesquite,32.75955,-96.584164,17.26,20668.88
+Wicked Choccy's,272,Destination,United States,Texas,Dallas,32.793333,-96.766513,17.46,20686.34
+Wicked Choccy's,273,Destination,United States,Texas,Grand Prairie,32.686108,-97.020804,26.6,20712.94
+Wicked Choccy's,274,Destination,United States,Texas,Arlington,32.700708,-97.124691,9.86,20722.8
+Wicked Choccy's,275,Destination,United States,Texas,Allen,33.109736,-96.673032,62.02,20784.82
+Wicked Choccy's,276,Destination,United States,Texas,Tyler,32.317258,-95.305886,155.32,20940.14
+Wicked Choccy's,277,Destination,United States,Texas,Waco,31.557994,-97.18975,196.79,21136.93
+Wicked Choccy's,278,Destination,United States,Oklahoma,Lawton,34.617172,-98.4214,358.99,21495.92
+Wicked Choccy's,279,Destination,United States,Oklahoma,Norman,35.240569,-97.345299,120.12,21616.04
+Wicked Choccy's,280,Destination,United States,Oklahoma,Oklahoma City,35.467079,-97.513657,29.45,21645.49
+Wicked Choccy's,281,Destination,United States,Oklahoma,Tulsa,36.127949,-95.902316,162.84,21808.34
+Wicked Choccy's,282,Destination,United States,Oklahoma,Broken Arrow,36.036529,-95.780996,14.91,21823.24
+Wicked Choccy's,283,Destination,United States,Oklahoma,Muskogee,35.743797,-95.356405,50.22,21873.47
+Wicked Choccy's,284,Destination,United States,Arkansas,Fayetteville,36.071455,-94.166564,113.18,21986.65
+Wicked Choccy's,285,Destination,United States,Arkansas,Springdale,36.191438,-94.155062,13.38,22000.03
+Wicked Choccy's,286,Destination,United States,Missouri,Springfield,37.194157,-93.292642,135.44,22135.47
+Wicked Choccy's,287,Destination,United States,Missouri,Columbia,38.94729,-92.326387,212.5,22347.97
+Wicked Choccy's,288,Destination,United States,Illinois,Quincy,39.933675,-91.379304,136.54,22484.51
+Wicked Choccy's,289,Destination,United States,Iowa,Burlington,40.807102,-91.123676,99.51,22584.02
+Wicked Choccy's,290,Destination,United States,Illinois,Peoria,40.751641,-89.617198,126.99,22711.01
+Wicked Choccy's,291,Destination,United States,Illinois,Bloomington,40.475777,-88.969912,62.66,22773.67
+Wicked Choccy's,292,Destination,United States,Illinois,Decatur,39.855983,-88.933746,68.99,22842.66
+Wicked Choccy's,293,Destination,United States,Missouri,Saint Louis,38.635699,-90.244582,176.5,23019.16
+Wicked Choccy's,294,Destination,United States,Missouri,Kirkwood,38.579356,-90.420881,16.55,23035.71
+Wicked Choccy's,295,Destination,United States,Missouri,Saint Charles,38.795702,-90.515364,25.42,23061.12
+Wicked Choccy's,296,Destination,United States,Missouri,Saint Peters,38.78352,-90.605075,7.89,23069.02
+Wicked Choccy's,297,Destination,United States,Missouri,Independence,39.085469,-94.352082,325.81,23394.82
+Wicked Choccy's,298,Destination,United States,Missouri,Gladstone,39.21298,-94.558956,22.79,23417.61
+Wicked Choccy's,299,Destination,United States,Kansas,Overland Park,38.889042,-94.690584,37.77,23455.38
+Wicked Choccy's,300,Destination,United States,Kansas,Olathe,38.882031,-94.820054,11.23,23466.61
+Wicked Choccy's,301,Destination,United States,Kansas,Wichita,37.690638,-97.345836,257.18,23723.79
+Wicked Choccy's,302,Destination,United States,Kansas,Garden City,37.975876,-100.850884,309.43,24033.22
+Wicked Choccy's,303,Destination,United States,Texas,Amarillo,35.198064,-101.833107,321.08,24354.3
+Wicked Choccy's,304,Destination,United States,New Mexico,Clovis,34.438569,-103.194194,150.23,24504.53
+Wicked Choccy's,305,Destination,United States,Texas,Lubbock,33.561901,-101.888883,154.86,24659.39
+Wicked Choccy's,306,Destination,United States,Texas,Odessa,31.880461,-102.345314,191.78,24851.17
+Wicked Choccy's,307,Destination,United States,New Mexico,Carlsbad,32.40079,-104.241012,187.63,25038.8
+Wicked Choccy's,308,Destination,United States,Texas,El Paso,31.84778,-106.431106,215.21,25254.01
+Wicked Choccy's,309,Destination,United States,New Mexico,Las Cruces,32.326444,-106.789695,63.04,25317.05
+Wicked Choccy's,310,Destination,United States,New Mexico,Albuquerque,35.10478,-106.646809,309.22,25626.27
+Wicked Choccy's,311,Destination,United States,New Mexico,Rio Rancho,35.28507,-106.698867,20.6,25646.87
+Wicked Choccy's,312,Destination,United States,New Mexico,Farmington,36.753833,-108.18053,210.78,25857.64
+Wicked Choccy's,313,Destination,United States,Colorado,Pueblo,38.269228,-104.610816,357.08,26214.72
+Wicked Choccy's,314,Destination,United States,Colorado,Colorado Springs,38.867255,-104.760749,67.76,26282.48
+Wicked Choccy's,315,Destination,United States,Colorado,Parker,39.505946,-104.775828,71.03,26353.51
+Wicked Choccy's,316,Destination,United States,Colorado,Aurora,39.709537,-104.720509,23.13,26376.64
+Wicked Choccy's,317,Destination,United States,Colorado,Denver,39.76185,-104.881105,14.91,26391.55
+Wicked Choccy's,318,Destination,United States,Colorado,Englewood,39.646979,-104.994465,16.04,26407.59
+Wicked Choccy's,319,Destination,United States,Colorado,Arvada,39.833728,-105.150306,24.67,26432.27
+Wicked Choccy's,320,Destination,United States,Colorado,Louisville,39.969576,-105.143271,15.12,26447.38
+Wicked Choccy's,321,Destination,United States,Colorado,Broomfield,39.953593,-105.050787,8.08,26455.46
+Wicked Choccy's,322,Destination,United States,Colorado,Thornton,39.920433,-104.941413,10.03,26465.49
+Wicked Choccy's,323,Destination,United States,Colorado,Longmont,40.168199,-105.100522,30.7,26496.19
+Wicked Choccy's,324,Destination,United States,Colorado,Loveland,40.416905,-105.063111,27.84,26524.03
+Wicked Choccy's,325,Destination,United States,Colorado,Fort Collins,40.548216,-105.064833,14.6,26538.63
+Wicked Choccy's,326,Destination,United States,South Dakota,Rapid City,44.071071,-103.217924,420.1,26958.73
+Wicked Choccy's,327,Destination,United States,Montana,Billings,45.788538,-108.552475,461.21,27419.94
+Wicked Choccy's,328,Destination,United States,Montana,Helena,46.596556,-112.021765,281.72,27701.66
+Wicked Choccy's,329,Destination,United States,Montana,Great Falls,47.502518,-111.29997,114.62,27816.29
+Wicked Choccy's,330,Destination,Canada,Alberta,Calgary,51.0458333,-114.0574999,441.8,28258.09
+Wicked Choccy's,331,Destination,Canada,Alberta,Edmonton,53.5344445,-113.4902778,279.39,28537.48
+Wicked Choccy's,332,Destination,Canada,Saskatchewan,Regina,50.4548389,-104.6066083,697.3,29234.78
+Wicked Choccy's,333,Destination,United States,Washington,Spokane,47.666935,-117.433322,983.15,30217.93
+Wicked Choccy's,334,Destination,United States,Washington,Pasco,46.266113,-119.121426,201.66,30419.59
+Wicked Choccy's,335,Destination,United States,Washington,Covington,47.364793,-122.104561,257.77,30677.36
+Wicked Choccy's,336,Destination,United States,Washington,Kent,47.38797,-122.212727,8.54,30685.9
+Wicked Choccy's,337,Destination,United States,Washington,Des Moines,47.388708,-122.317581,7.89,30693.79
+Wicked Choccy's,338,Destination,United States,Washington,Renton,47.47919,-122.194613,13.67,30707.46
+Wicked Choccy's,339,Destination,United States,Washington,Bellevue,47.597837,-122.15648,13.5,30720.96
+Wicked Choccy's,340,Destination,United States,Washington,Redmond,47.677924,-122.115336,9.42,30730.38
+Wicked Choccy's,341,Destination,United States,Washington,Seattle,47.619335,-122.351538,18.85,30749.24
+Wicked Choccy's,342,Destination,United States,Washington,Edmonds,47.813604,-122.35333,21.6,30770.84
+Wicked Choccy's,343,Destination,United States,Washington,Marysville,48.080214,-122.154312,33.14,30803.98
+Wicked Choccy's,344,Destination,United States,Washington,Bellingham,48.753442,-122.470179,78.4,30882.39
+Wicked Choccy's,345,Destination,Canada,British Columbia,Vancouver,49.261111,-123.113889,73.42,30955.81
+Wicked Choccy's,346,Destination,United States,Washington,Olympia,47.040604,-122.895,247.44,31203.25
+Wicked Choccy's,347,Destination,United States,Washington,Longview,46.145707,-122.964299,99.65,31302.9
+Wicked Choccy's,348,Destination,United States,Washington,Vancouver,45.637156,-122.596567,63.31,31366.21
+Wicked Choccy's,349,Destination,United States,Oregon,Portland,45.536951,-122.649971,11.89,31378.1
+Wicked Choccy's,350,Destination,United States,Oregon,Tigard,45.422921,-122.784388,16.45,31394.55
+Wicked Choccy's,351,Destination,United States,Oregon,Hillsboro,45.526798,-122.935395,16.49,31411.05
+Wicked Choccy's,352,Destination,United States,Oregon,Gresham,45.502319,-122.441609,38.57,31449.62
+Wicked Choccy's,353,Destination,United States,Oregon,Salem,44.9239,-123.023007,78.81,31528.43
+Wicked Choccy's,354,Destination,United States,Oregon,Eugene,44.056848,-123.119019,96.71,31625.14
+Wicked Choccy's,355,Destination,United States,Oregon,Springfield,44.053694,-122.980936,11.04,31636.18
+Wicked Choccy's,356,Destination,United States,Oregon,Redmond,44.260694,-121.182425,145.31,31781.48
+Wicked Choccy's,357,Destination,United States,Oregon,Medford,42.336006,-122.851762,253.07,32034.56
+Wicked Choccy's,358,Destination,United States,California,Redding,40.570277,-122.366766,200.46,32235.01
+Wicked Choccy's,359,Destination,United States,California,Chico,39.758951,-121.81772,101.56,32336.58
+Wicked Choccy's,360,Destination,United States,California,Roseville,38.770296,-121.319634,118.0,32454.58
+Wicked Choccy's,361,Destination,United States,California,Sacramento,38.567694,-121.468161,25.96,32480.54
+Wicked Choccy's,362,Destination,United States,California,Davis,38.556147,-121.737793,23.48,32504.02
+Wicked Choccy's,363,Destination,United States,California,Woodland,38.67116,-121.750043,12.83,32516.85
+Wicked Choccy's,364,Destination,United States,California,Vacaville,38.358621,-121.968601,39.61,32556.46
+Wicked Choccy's,365,Destination,United States,California,Fairfield,38.26206,-122.032386,12.09,32568.56
+Wicked Choccy's,366,Destination,United States,California,Vallejo,38.106909,-122.262339,26.49,32595.04
+Wicked Choccy's,367,Destination,United States,California,Concord,37.972184,-122.001587,27.31,32622.35
+Wicked Choccy's,368,Destination,United States,California,Danville,37.812142,-121.969824,18.01,32640.37
+Wicked Choccy's,369,Destination,United States,California,Dublin,37.716137,-121.896229,12.48,32652.85
+Wicked Choccy's,370,Destination,United States,California,Brentwood,37.935578,-121.71897,28.94,32681.79
+Wicked Choccy's,371,Destination,United States,California,Stockton,37.976553,-121.308598,36.27,32718.06
+Wicked Choccy's,372,Destination,United States,California,Lodi,38.12161,-121.290765,16.21,32734.27
+Wicked Choccy's,373,Destination,United States,California,Manteca,37.790498,-121.230626,37.19,32771.46
+Wicked Choccy's,374,Destination,United States,California,Modesto,37.637533,-121.003049,26.27,32797.73
+Wicked Choccy's,375,Destination,United States,California,Morgan Hill,37.132495,-121.641891,79.62,32877.35
+Wicked Choccy's,376,Destination,United States,California,San Jose,37.296011,-121.814552,23.76,32901.11
+Wicked Choccy's,377,Destination,United States,California,Santa Clara,37.364621,-121.967973,15.56,32916.67
+Wicked Choccy's,378,Destination,United States,California,Sunnyvale,37.385797,-122.026316,5.67,32922.34
+Wicked Choccy's,379,Destination,United States,California,Redwood City,37.515274,-122.213672,21.93,32944.26
+Wicked Choccy's,380,Destination,United States,California,Oakland,37.769846,-122.22569,28.33,32972.59
+Wicked Choccy's,381,Destination,United States,California,San Francisco,37.727239,-123.032229,71.07,33043.66
+Wicked Choccy's,382,Destination,United States,California,Salinas,36.690217,-121.633793,169.21,33212.87
+Wicked Choccy's,383,Destination,United States,California,Fresno,36.782684,-119.793359,164.32,33377.2
+Wicked Choccy's,384,Destination,United States,California,Visalia,36.32803,-119.328519,65.42,33442.62
+Wicked Choccy's,385,Destination,United States,California,Bakersfield,35.353171,-119.037919,111.52,33554.14
+Wicked Choccy's,386,Destination,United States,California,Lancaster,34.693558,-118.175305,107.47,33661.6
+Wicked Choccy's,387,Destination,United States,California,Pasadena,34.160602,-118.137954,59.36,33720.96
+Wicked Choccy's,388,Destination,United States,California,San Gabriel,34.094636,-118.098469,8.19,33729.15
+Wicked Choccy's,389,Destination,United States,California,Montebello,34.015444,-118.111012,8.88,33738.03
+Wicked Choccy's,390,Destination,United States,California,Pico Rivera,33.989524,-118.089295,3.51,33741.54
+Wicked Choccy's,391,Destination,United States,California,Lakewood,33.847135,-118.121894,16.12,33757.66
+Wicked Choccy's,392,Destination,United States,California,Long Beach,33.780791,-118.16818,8.53,33766.18
+Wicked Choccy's,393,Destination,United States,California,Westminster,33.752292,-117.993868,16.42,33782.61
+Wicked Choccy's,394,Destination,United States,California,Huntington Beach,33.698007,-118.003834,6.11,33788.71
+Wicked Choccy's,395,Destination,United States,California,Costa Mesa,33.665905,-117.912336,9.19,33797.9
+Wicked Choccy's,396,Destination,United States,California,Santa Ana,33.736332,-117.8829,8.29,33806.19
+Wicked Choccy's,397,Destination,United States,California,Anaheim,33.855502,-117.758657,17.53,33823.72
+Wicked Choccy's,398,Destination,United States,California,Pomona,34.058494,-117.761091,22.57,33846.3
+Wicked Choccy's,399,Destination,United States,California,Ontario,34.037648,-117.604433,14.62,33860.91
+Wicked Choccy's,400,Destination,United States,California,Rancho Cucamonga,34.130306,-117.566067,10.89,33871.81
+Wicked Choccy's,401,Destination,United States,California,San Bernardino,34.14114,-117.294635,25.01,33896.82
+Wicked Choccy's,402,Destination,United States,California,Redlands,34.053506,-117.170476,15.02,33911.84
+Wicked Choccy's,403,Destination,United States,California,Moreno Valley,33.923253,-117.205685,14.84,33926.68
+Wicked Choccy's,404,Destination,United States,California,Riverside,33.938143,-117.393168,17.38,33944.06
+Wicked Choccy's,405,Destination,United States,California,Lake Forest,33.654946,-117.675848,40.91,33984.97
+Wicked Choccy's,406,Destination,United States,California,Mission Viejo,33.609335,-117.656471,5.38,33990.35
+Wicked Choccy's,407,Destination,United States,California,Laguna Niguel,33.528654,-117.701253,9.88,34000.24
+Wicked Choccy's,408,Destination,United States,California,Murrieta,33.573214,-117.191007,47.54,34047.78
+Wicked Choccy's,409,Destination,United States,California,Temecula,33.493073,-117.131734,10.47,34058.25
+Wicked Choccy's,410,Destination,United States,California,Oceanside,33.224601,-117.306291,33.97,34092.22
+Wicked Choccy's,411,Destination,United States,California,Encinitas,33.050632,-117.263616,19.75,34111.97
+Wicked Choccy's,412,Destination,United States,California,San Diego,32.814977,-117.135562,28.8,34140.77
+Wicked Choccy's,413,Destination,United States,California,Chula Vista,32.62767,-117.01517,23.68,34164.44
+Wicked Choccy's,414,Destination,United States,California,Torrance,33.830453,-118.356618,182.9,34347.35
+Wicked Choccy's,415,Destination,United States,California,Redondo Beach,33.849538,-118.400755,4.6,34351.94
+Wicked Choccy's,416,Destination,United States,California,Inglewood,33.956068,-118.344274,12.94,34364.89
+Wicked Choccy's,417,Destination,United States,California,Los Angeles,34.019394,-118.410825,9.34,34374.23
+Wicked Choccy's,418,Destination,United States,California,Thousand Oaks,34.19329,-118.874235,46.84,34421.07
+Wicked Choccy's,419,Destination,United States,California,Camarillo,34.221823,-119.032154,14.86,34435.93
+Wicked Choccy's,420,Destination,United States,California,Oxnard,34.199436,-119.207515,16.32,34452.25
+Wicked Choccy's,421,Destination,United States,California,Santa Barbara,34.403592,-119.713714,51.74,34503.99
+Wicked Choccy's,422,Destination,United States,California,Santa Maria,34.933076,-120.443559,89.0,34593.0
+Wicked Choccy's,423,Destination,United States,California,San Luis Obispo,35.266195,-120.668438,42.32,34635.31
+Wicked Choccy's,424,Destination,United States,California,Hesperia,34.397038,-117.315198,320.94,34956.25
+Wicked Choccy's,425,Destination,United States,California,Apple Valley,34.533376,-117.210358,17.95,34974.2
+Wicked Choccy's,426,Destination,United States,Nevada,Henderson,36.008958,-115.0268,257.31,35231.51
+Wicked Choccy's,427,Destination,United States,Nevada,North Las Vegas,36.289865,-115.089181,31.73,35263.24
+Wicked Choccy's,428,Destination,United States,Nevada,Las Vegas,36.233499,-115.264037,16.88,35280.13
+Wicked Choccy's,429,Destination,United States,Arizona,Peoria,33.786186,-112.308042,382.75,35662.88
+Wicked Choccy's,430,Destination,United States,Arizona,Glendale,33.533111,-112.189901,30.19,35693.07
+Wicked Choccy's,431,Destination,United States,Arizona,Phoenix,33.572154,-112.090132,10.21,35703.28
+Wicked Choccy's,432,Destination,United States,Arizona,Scottsdale,33.684272,-111.861448,24.57,35727.85
+Wicked Choccy's,433,Destination,United States,Arizona,Tempe,33.388414,-111.931782,33.54,35761.39
+Wicked Choccy's,434,Destination,United States,Arizona,Chandler,33.282765,-111.851819,13.9,35775.29
+Wicked Choccy's,435,Destination,United States,Arizona,Gilbert,33.310345,-111.743121,10.56,35785.85
+Wicked Choccy's,436,Destination,United States,Arizona,Mesa,33.400626,-111.716487,10.34,35796.19
+Wicked Choccy's,437,Destination,United States,Arizona,Avondale,33.313236,-112.328928,57.71,35853.89
+Wicked Choccy's,438,Destination,United States,Arizona,Tucson,32.153036,-110.870773,187.73,36041.62
+Wicked Choccy's,439,Destination,United States,Arizona,Yuma,32.516286,-114.521782,345.37,36387.0
+Wicked Choccy's,440,Destination,United States,Utah,Provo,40.245312,-111.645057,897.03,37284.03
+Wicked Choccy's,441,Destination,United States,Utah,Orem,40.298065,-111.699445,7.46,37291.5
+Wicked Choccy's,442,Destination,United States,Utah,Pleasant Grove,40.371497,-111.741281,8.9,37300.4
+Wicked Choccy's,443,Destination,United States,Utah,Lehi,40.41708,-111.871147,12.11,37312.51
+Wicked Choccy's,444,Destination,United States,Utah,Draper,40.49715,-111.864636,8.92,37321.43
+Wicked Choccy's,445,Destination,United States,Utah,West Jordan,40.602666,-112.001255,16.46,37337.89
+Wicked Choccy's,446,Destination,United States,Utah,Murray,40.650654,-111.886568,11.05,37348.94
+Wicked Choccy's,447,Destination,United States,Utah,Salt Lake City,40.776928,-111.930991,14.53,37363.47
+Wicked Choccy's,448,Destination,United States,Utah,Layton,41.077423,-111.960727,33.51,37396.98
+Wicked Choccy's,449,Destination,United States,Utah,Logan,41.740256,-111.841764,74.37,37471.35
+Wicked Choccy's,450,Destination,United States,Idaho,Pocatello,42.872748,-112.463836,135.92,37607.27
+Wicked Choccy's,451,Destination,United States,Idaho,Twin Falls,42.563807,-114.460597,166.7,37773.97
+Wicked Choccy's,452,Destination,United States,Idaho,Meridian,43.61149,-116.400662,195.93,37969.9
+Wicked Choccy's,453,Destination,United States,Idaho,Caldwell,43.64588,-116.659336,21.17,37991.06
+Wicked Choccy's,454,Destination,United States,Nevada,Reno,39.549097,-119.849907,527.07,38518.13
+Wicked Choccy's,455,Destination,United States,Arkansas,Jonesboro,35.819755,-90.679033,2588.63,41106.76
+Wicked Choccy's,456,Destination,United States,Michigan,Saginaw,43.419945,-83.950172,1022.12,42128.88
+Wicked Choccy's,457,Destination,United States,Michigan,Midland,43.624796,-84.231984,32.17,42161.06
+Wicked Choccy's,458,Destination,Canada,Ontario,Toronto,43.7417,-79.3733,390.86,42551.92
+Wicked Choccy's,459,Destination,United States,New York,Niagara Falls,43.092841,-79.014743,77.74,42629.66
+Wicked Choccy's,460,Destination,United States,New York,Buffalo,42.892492,-78.859686,25.6,42655.26
+Wicked Choccy's,461,Destination,United States,New York,Rochester,43.169927,-77.616891,105.62,42760.88
+Wicked Choccy's,462,Destination,United States,New York,Auburn,42.9338,-76.567181,89.24,42850.12
+Wicked Choccy's,463,Destination,United States,New York,Rome,43.226002,-75.489523,93.36,42943.48
+Wicked Choccy's,464,Destination,United States,New York,Utica,43.096382,-75.225983,25.78,42969.26
+Wicked Choccy's,465,Destination,United States,New York,Watertown,43.973292,-75.910039,112.02,43081.28
+Wicked Choccy's,466,Destination,United States,Vermont,Burlington,44.491927,-73.238882,220.48,43301.77
+Wicked Choccy's,467,Destination,Canada,Quebec,Montreal,45.508822,-73.554077,115.76,43417.52
+Wicked Choccy's,468,Destination,Canada,Quebec,Quebec City,46.813819,-71.207997,231.72,43649.25
+Wicked Choccy's,469,Destination,United States,Maine,Bangor,44.829625,-68.788767,289.49,43938.74
+Wicked Choccy's,470,Destination,United States,New Hampshire,Dover,43.18636,-70.883623,247.89,44186.63
+Wicked Choccy's,471,Destination,United States,New Hampshire,Concord,43.232493,-71.561252,55.16,44241.78
+Wicked Choccy's,472,Destination,United States,New Hampshire,Nashua,42.749074,-71.490544,54.06,44295.84
+Wicked Choccy's,473,Destination,United States,Massachusetts,Lowell,42.638995,-71.32102,18.49,44314.33
+Wicked Choccy's,474,Destination,United States,Massachusetts,Lawrence,42.700273,-71.161357,14.73,44329.06
+Wicked Choccy's,475,Destination,United States,Massachusetts,Andover,42.655672,-71.142244,5.2,44334.26
+Wicked Choccy's,476,Destination,United States,Massachusetts,Malden,42.42938,-71.058706,26.08,44360.33
+Wicked Choccy's,477,Destination,United States,Massachusetts,Everett,42.405938,-71.054649,2.63,44362.96
+Wicked Choccy's,478,Destination,United States,Massachusetts,Revere,42.421005,-70.99036,5.54,44368.5
+Wicked Choccy's,479,Destination,United States,Massachusetts,Cambridge,42.376043,-71.11868,11.66,44380.16
+Wicked Choccy's,480,Destination,United States,Massachusetts,Quincy,42.261006,-71.008988,15.65,44395.81
+Wicked Choccy's,481,Destination,United States,Massachusetts,Beverly,42.556659,-70.84496,35.53,44431.34
+Wicked Choccy's,482,Destination,United States,Massachusetts,Marlborough,42.349617,-71.547214,62.04,44493.38
+Wicked Choccy's,483,Destination,United States,Massachusetts,Leominster,42.520876,-71.770611,26.43,44519.82
+Wicked Choccy's,484,Destination,United States,Massachusetts,Franklin,42.084858,-71.410571,56.81,44576.63
+Wicked Choccy's,485,Destination,United States,Rhode Island,Woonsocket,42.001708,-71.499947,11.83,44588.46
+Wicked Choccy's,486,Destination,United States,Rhode Island,Providence,41.823056,-71.418784,20.97,44609.43
+Wicked Choccy's,487,Destination,United States,Rhode Island,Cranston,41.769734,-71.485049,8.08,44617.51
+Wicked Choccy's,488,Destination,United States,Rhode Island,Warwick,41.703085,-71.42031,9.15,44626.66
+Wicked Choccy's,489,Destination,United States,Massachusetts,New Bedford,41.661303,-70.937913,40.33,44666.99
+Wicked Choccy's,490,Destination,United States,Connecticut,Norwich,41.548006,-72.089454,96.57,44763.56
+Wicked Choccy's,491,Destination,United States,Connecticut,Manchester,41.77963,-72.520157,44.08,44807.65
+Wicked Choccy's,492,Destination,United States,Connecticut,Middletown,41.548611,-72.656784,28.08,44835.73
+Wicked Choccy's,493,Destination,United States,Connecticut,Meriden,41.536777,-72.794543,11.54,44847.27
+Wicked Choccy's,494,Destination,United States,Connecticut,Bristol,41.681578,-72.940749,20.17,44867.44
+Wicked Choccy's,495,Destination,United States,Connecticut,Waterbury,41.5585,-73.036685,15.84,44883.28
+Wicked Choccy's,496,Destination,United States,Connecticut,Shelton,41.304577,-73.139215,29.5,44912.78
+Wicked Choccy's,497,Destination,United States,Connecticut,Milford,41.223644,-73.064556,10.95,44923.73
+Wicked Choccy's,498,Destination,United States,Connecticut,Fairfield,41.1759399,-73.272046,18.15,44941.89
+Wicked Choccy's,499,Destination,United States,Connecticut,Danbury,41.398741,-73.478103,30.17,44972.06
+Wicked Choccy's,500,Destination,United States,New York,New Rochelle,40.923243,-73.779344,58.58,45030.63
+Wicked Choccy's,501,Destination,United States,New York,Mount Vernon,40.913105,-73.829317,4.35,45034.98
+Wicked Choccy's,502,Destination,United States,New York,Yonkers,40.945862,-73.867446,4.85,45039.83
+Wicked Choccy's,503,Destination,United States,New Jersey,Hackensack,40.889398,-74.045698,16.24,45056.07
+Wicked Choccy's,504,Destination,United States,New Jersey,Passaic,40.857552,-74.129089,7.86,45063.93
+Wicked Choccy's,505,Destination,United States,New Jersey,Paterson,40.914766,-74.162829,6.97,45070.89
+Wicked Choccy's,506,Destination,United States,New Jersey,Belleville,40.793481,-74.161159,13.49,45084.38
+Wicked Choccy's,507,Destination,United States,New Jersey,East Orange,40.765055,-74.211655,5.3,45089.68
+Wicked Choccy's,508,Destination,United States,New Jersey,Orange,40.76804,-74.235692,2.05,45091.73
+Wicked Choccy's,509,Destination,United States,New Jersey,Bayonne,40.662495,-74.110201,15.8,45107.53
+Wicked Choccy's,510,Destination,United States,New York,New York City,40.662712,-73.938677,14.47,45122.0
+Wicked Choccy's,511,Destination,United States,New York,Long Beach,40.585835,-73.665403,24.6,45146.59
+Wicked Choccy's,512,Destination,United States,New York,Oceanside,40.63302,-73.637701,5.74,45152.34
+Wicked Choccy's,513,Destination,United States,New York,Freeport,40.650851,-73.584575,4.9,45157.24
+Wicked Choccy's,514,Destination,United States,New York,Hempstead,40.704374,-73.619445,6.64,45163.88
+Wicked Choccy's,515,Destination,United States,New York,Lindenhurst,40.685751,-73.371594,21.0,45184.88
+Wicked Choccy's,516,Destination,United States,New Jersey,Perth Amboy,40.52016,-74.271331,78.16,45263.03
+Wicked Choccy's,517,Destination,United States,New Jersey,Westfield,40.651644,-74.343447,15.84,45278.87
+Wicked Choccy's,518,Destination,United States,New Jersey,Plainfield,40.615444,-74.415775,7.31,45286.18
+Wicked Choccy's,519,Destination,United States,New Jersey,Morristown,40.796562,-74.477318,20.8,45306.98
+Wicked Choccy's,520,Destination,United States,New Jersey,Lakewood,40.093975,-74.211478,81.3,45388.28
+Wicked Choccy's,521,Destination,United States,New York,Troy,42.735812,-73.675321,297.14,45685.42
+Wicked Choccy's,522,Destination,Canada,New Brunswick,Moncton,46.099479,-64.799802,797.34,46482.76
+Wicked Choccy's,523,Destination,Canada,Prince Edward Island,Charlottetown,46.240278,-63.134722,129.17,46611.93
+Wicked Choccy's,524,Destination,Canada,Nova Scotia,Halifax,44.647401,-63.590651,180.66,46792.58
+Wicked Choccy's,525,Return to Factory,,,Wicked Choccy's,32.076176,-81.088371,2060.95,48853.53

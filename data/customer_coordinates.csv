@@ -1,0 +1,617 @@
+Country,State_Province,City,Latitude,Longitude,Coordinate_Source,Geocoding_Status
+United States,Alabama,Auburn,32.607806,-85.494746,US Census 2024 Gazetteer,MATCHED
+United States,Alabama,Decatur,34.572995,-86.989901,US Census 2024 Gazetteer,MATCHED
+United States,Alabama,Florence,34.82981,-87.662202,US Census 2024 Gazetteer,MATCHED
+United States,Alabama,Hoover,33.375128,-86.809416,US Census 2024 Gazetteer,MATCHED
+United States,Alabama,Huntsville,34.69772,-86.67667,US Census 2024 Gazetteer,MATCHED
+United States,Alabama,Mobile,30.668246,-88.107853,US Census 2024 Gazetteer,MATCHED
+United States,Alabama,Montgomery,32.348503,-86.267307,US Census 2024 Gazetteer,MATCHED
+United States,Alabama,Tuscaloosa,33.234404,-87.5283,US Census 2024 Gazetteer,MATCHED
+United States,Arizona,Avondale,33.313236,-112.328928,US Census 2024 Gazetteer,MATCHED
+United States,Arizona,Bullhead City,35.127371,-114.55599,US Census 2024 Gazetteer,MATCHED
+United States,Arizona,Chandler,33.282765,-111.851819,US Census 2024 Gazetteer,MATCHED
+United States,Arizona,Gilbert,33.310345,-111.743121,US Census 2024 Gazetteer,MATCHED
+United States,Arizona,Glendale,33.533111,-112.189901,US Census 2024 Gazetteer,MATCHED
+United States,Arizona,Mesa,33.400626,-111.716487,US Census 2024 Gazetteer,MATCHED
+United States,Arizona,Peoria,33.786186,-112.308042,US Census 2024 Gazetteer,MATCHED
+United States,Arizona,Phoenix,33.572154,-112.090132,US Census 2024 Gazetteer,MATCHED
+United States,Arizona,Scottsdale,33.684272,-111.861448,US Census 2024 Gazetteer,MATCHED
+United States,Arizona,Sierra Vista,31.56541,-110.314508,US Census 2024 Gazetteer,MATCHED
+United States,Arizona,Tempe,33.388414,-111.931782,US Census 2024 Gazetteer,MATCHED
+United States,Arizona,Tucson,32.153036,-110.870773,US Census 2024 Gazetteer,MATCHED
+United States,Arizona,Yuma,32.516286,-114.521782,US Census 2024 Gazetteer,MATCHED
+United States,Arkansas,Conway,35.074404,-92.467004,US Census 2024 Gazetteer,MATCHED
+United States,Arkansas,Fayetteville,36.071455,-94.166564,US Census 2024 Gazetteer,MATCHED
+United States,Arkansas,Hot Springs,34.489442,-93.050254,US Census 2024 Gazetteer,MATCHED
+United States,Arkansas,Jonesboro,35.819755,-90.679033,US Census 2024 Gazetteer,MATCHED
+United States,Arkansas,Little Rock,34.725393,-92.358556,US Census 2024 Gazetteer,MATCHED
+United States,Arkansas,Pine Bluff,34.211591,-92.017555,US Census 2024 Gazetteer,MATCHED
+United States,Arkansas,Rogers,36.318085,-94.152287,US Census 2024 Gazetteer,MATCHED
+United States,Arkansas,Springdale,36.191438,-94.155062,US Census 2024 Gazetteer,MATCHED
+United States,Arkansas,Texarkana,33.436339,-93.987118,US Census 2024 Gazetteer,MATCHED
+United States,California,Anaheim,33.855502,-117.758657,US Census 2024 Gazetteer,MATCHED
+United States,California,Antioch,37.978336,-121.796064,US Census 2024 Gazetteer,MATCHED
+United States,California,Apple Valley,34.533376,-117.210358,US Census 2024 Gazetteer,MATCHED
+United States,California,Bakersfield,35.353171,-119.037919,US Census 2024 Gazetteer,MATCHED
+United States,California,Brentwood,37.935578,-121.71897,US Census 2024 Gazetteer,MATCHED
+United States,California,Burbank,34.190079,-118.326405,US Census 2024 Gazetteer,MATCHED
+United States,California,Camarillo,34.221823,-119.032154,US Census 2024 Gazetteer,MATCHED
+United States,California,Chico,39.758951,-121.81772,US Census 2024 Gazetteer,MATCHED
+United States,California,Chula Vista,32.62767,-117.01517,US Census 2024 Gazetteer,MATCHED
+United States,California,Citrus Heights,38.69481,-121.287953,US Census 2024 Gazetteer,MATCHED
+United States,California,Coachella,33.69038,-116.143128,US Census 2024 Gazetteer,MATCHED
+United States,California,Concord,37.972184,-122.001587,US Census 2024 Gazetteer,MATCHED
+United States,California,Costa Mesa,33.665905,-117.912336,US Census 2024 Gazetteer,MATCHED
+United States,California,Danville,37.812142,-121.969824,US Census 2024 Gazetteer,MATCHED
+United States,California,Davis,38.556147,-121.737793,US Census 2024 Gazetteer,MATCHED
+United States,California,Dublin,37.716137,-121.896229,US Census 2024 Gazetteer,MATCHED
+United States,California,El Cajon,32.801673,-116.960468,US Census 2024 Gazetteer,MATCHED
+United States,California,Encinitas,33.050632,-117.263616,US Census 2024 Gazetteer,MATCHED
+United States,California,Escondido,33.133053,-117.074043,US Census 2024 Gazetteer,MATCHED
+United States,California,Fairfield,38.26206,-122.032386,US Census 2024 Gazetteer,MATCHED
+United States,California,Fresno,36.782684,-119.793359,US Census 2024 Gazetteer,MATCHED
+United States,California,Hesperia,34.397038,-117.315198,US Census 2024 Gazetteer,MATCHED
+United States,California,Huntington Beach,33.698007,-118.003834,US Census 2024 Gazetteer,MATCHED
+United States,California,Inglewood,33.956068,-118.344274,US Census 2024 Gazetteer,MATCHED
+United States,California,La Mesa,32.769495,-117.021923,US Census 2024 Gazetteer,MATCHED
+United States,California,La Quinta,33.646083,-116.275297,US Census 2024 Gazetteer,MATCHED
+United States,California,Laguna Niguel,33.528654,-117.701253,US Census 2024 Gazetteer,MATCHED
+United States,California,Lake Elsinore,33.685956,-117.335404,US Census 2024 Gazetteer,MATCHED
+United States,California,Lake Forest,33.654946,-117.675848,US Census 2024 Gazetteer,MATCHED
+United States,California,Lakewood,33.847135,-118.121894,US Census 2024 Gazetteer,MATCHED
+United States,California,Lancaster,34.693558,-118.175305,US Census 2024 Gazetteer,MATCHED
+United States,California,Lodi,38.12161,-121.290765,US Census 2024 Gazetteer,MATCHED
+United States,California,Long Beach,33.780791,-118.16818,US Census 2024 Gazetteer,MATCHED
+United States,California,Los Angeles,34.019394,-118.410825,US Census 2024 Gazetteer,MATCHED
+United States,California,Manteca,37.790498,-121.230626,US Census 2024 Gazetteer,MATCHED
+United States,California,Mission Viejo,33.609335,-117.656471,US Census 2024 Gazetteer,MATCHED
+United States,California,Modesto,37.637533,-121.003049,US Census 2024 Gazetteer,MATCHED
+United States,California,Montebello,34.015444,-118.111012,US Census 2024 Gazetteer,MATCHED
+United States,California,Moreno Valley,33.923253,-117.205685,US Census 2024 Gazetteer,MATCHED
+United States,California,Morgan Hill,37.132495,-121.641891,US Census 2024 Gazetteer,MATCHED
+United States,California,Murrieta,33.573214,-117.191007,US Census 2024 Gazetteer,MATCHED
+United States,California,Oakland,37.769846,-122.22569,US Census 2024 Gazetteer,MATCHED
+United States,California,Oceanside,33.224601,-117.306291,US Census 2024 Gazetteer,MATCHED
+United States,California,Ontario,34.037648,-117.604433,US Census 2024 Gazetteer,MATCHED
+United States,California,Oxnard,34.199436,-119.207515,US Census 2024 Gazetteer,MATCHED
+United States,California,Pasadena,34.160602,-118.137954,US Census 2024 Gazetteer,MATCHED
+United States,California,Pico Rivera,33.989524,-118.089295,US Census 2024 Gazetteer,MATCHED
+United States,California,Pomona,34.058494,-117.761091,US Census 2024 Gazetteer,MATCHED
+United States,California,Rancho Cucamonga,34.130306,-117.566067,US Census 2024 Gazetteer,MATCHED
+United States,California,Redding,40.570277,-122.366766,US Census 2024 Gazetteer,MATCHED
+United States,California,Redlands,34.053506,-117.170476,US Census 2024 Gazetteer,MATCHED
+United States,California,Redondo Beach,33.849538,-118.400755,US Census 2024 Gazetteer,MATCHED
+United States,California,Redwood City,37.515274,-122.213672,US Census 2024 Gazetteer,MATCHED
+United States,California,Riverside,33.938143,-117.393168,US Census 2024 Gazetteer,MATCHED
+United States,California,Roseville,38.770296,-121.319634,US Census 2024 Gazetteer,MATCHED
+United States,California,Sacramento,38.567694,-121.468161,US Census 2024 Gazetteer,MATCHED
+United States,California,Salinas,36.690217,-121.633793,US Census 2024 Gazetteer,MATCHED
+United States,California,San Bernardino,34.14114,-117.294635,US Census 2024 Gazetteer,MATCHED
+United States,California,San Clemente,33.449143,-117.61312,US Census 2024 Gazetteer,MATCHED
+United States,California,San Diego,32.814977,-117.135562,US Census 2024 Gazetteer,MATCHED
+United States,California,San Francisco,37.727239,-123.032229,US Census 2024 Gazetteer,MATCHED
+United States,California,San Gabriel,34.094636,-118.098469,US Census 2024 Gazetteer,MATCHED
+United States,California,San Jose,37.296011,-121.814552,US Census 2024 Gazetteer,MATCHED
+United States,California,San Luis Obispo,35.266195,-120.668438,US Census 2024 Gazetteer,MATCHED
+United States,California,San Mateo,37.56031,-122.3106,US Census 2024 Gazetteer,MATCHED
+United States,California,Santa Ana,33.736332,-117.8829,US Census 2024 Gazetteer,MATCHED
+United States,California,Santa Barbara,34.403592,-119.713714,US Census 2024 Gazetteer,MATCHED
+United States,California,Santa Clara,37.364621,-121.967973,US Census 2024 Gazetteer,MATCHED
+United States,California,Santa Maria,34.933076,-120.443559,US Census 2024 Gazetteer,MATCHED
+United States,California,Stockton,37.976553,-121.308598,US Census 2024 Gazetteer,MATCHED
+United States,California,Sunnyvale,37.385797,-122.026316,US Census 2024 Gazetteer,MATCHED
+United States,California,Temecula,33.493073,-117.131734,US Census 2024 Gazetteer,MATCHED
+United States,California,Thousand Oaks,34.19329,-118.874235,US Census 2024 Gazetteer,MATCHED
+United States,California,Torrance,33.830453,-118.356618,US Census 2024 Gazetteer,MATCHED
+United States,California,Vacaville,38.358621,-121.968601,US Census 2024 Gazetteer,MATCHED
+United States,California,Vallejo,38.106909,-122.262339,US Census 2024 Gazetteer,MATCHED
+United States,California,Visalia,36.32803,-119.328519,US Census 2024 Gazetteer,MATCHED
+United States,California,Westminster,33.752292,-117.993868,US Census 2024 Gazetteer,MATCHED
+United States,California,Whittier,33.966827,-118.020122,US Census 2024 Gazetteer,MATCHED
+United States,California,Woodland,38.67116,-121.750043,US Census 2024 Gazetteer,MATCHED
+United States,California,Yucaipa,34.033582,-117.042898,US Census 2024 Gazetteer,MATCHED
+United States,Colorado,Arvada,39.833728,-105.150306,US Census 2024 Gazetteer,MATCHED
+United States,Colorado,Aurora,39.709537,-104.720509,US Census 2024 Gazetteer,MATCHED
+United States,Colorado,Broomfield,39.953593,-105.050787,US Census 2024 Gazetteer,MATCHED
+United States,Colorado,Colorado Springs,38.867255,-104.760749,US Census 2024 Gazetteer,MATCHED
+United States,Colorado,Commerce City,39.882792,-104.794908,US Census 2024 Gazetteer,MATCHED
+United States,Colorado,Denver,39.76185,-104.881105,US Census 2024 Gazetteer,MATCHED
+United States,Colorado,Englewood,39.646979,-104.994465,US Census 2024 Gazetteer,MATCHED
+United States,Colorado,Fort Collins,40.548216,-105.064833,US Census 2024 Gazetteer,MATCHED
+United States,Colorado,Greeley,40.416576,-104.77328,US Census 2024 Gazetteer,MATCHED
+United States,Colorado,Littleton,39.590375,-105.020084,US Census 2024 Gazetteer,MATCHED
+United States,Colorado,Longmont,40.168199,-105.100522,US Census 2024 Gazetteer,MATCHED
+United States,Colorado,Louisville,39.969576,-105.143271,US Census 2024 Gazetteer,MATCHED
+United States,Colorado,Loveland,40.416905,-105.063111,US Census 2024 Gazetteer,MATCHED
+United States,Colorado,Parker,39.505946,-104.775828,US Census 2024 Gazetteer,MATCHED
+United States,Colorado,Pueblo,38.269228,-104.610816,US Census 2024 Gazetteer,MATCHED
+United States,Colorado,Thornton,39.920433,-104.941413,US Census 2024 Gazetteer,MATCHED
+United States,Connecticut,Bristol,41.681578,-72.940749,US Census 2024 Gazetteer,MATCHED
+United States,Connecticut,Danbury,41.398741,-73.478103,US Census 2024 Gazetteer,MATCHED
+United States,Connecticut,Fairfield,41.1759399,-73.272046,US Census TIGERweb: Fairfield town,MATCHED
+United States,Connecticut,Manchester,41.77963,-72.520157,US Census 2024 Gazetteer,MATCHED
+United States,Connecticut,Meriden,41.536777,-72.794543,US Census 2024 Gazetteer,MATCHED
+United States,Connecticut,Middletown,41.548611,-72.656784,US Census 2024 Gazetteer,MATCHED
+United States,Connecticut,Milford,41.223644,-73.064556,2024 Census Places Gazetteer: Milford city (balance),MATCHED
+United States,Connecticut,Norwich,41.548006,-72.089454,US Census 2024 Gazetteer,MATCHED
+United States,Connecticut,Shelton,41.304577,-73.139215,US Census 2024 Gazetteer,MATCHED
+United States,Connecticut,Waterbury,41.5585,-73.036685,US Census 2024 Gazetteer,MATCHED
+United States,Delaware,Dover,39.160602,-75.521659,US Census 2024 Gazetteer,MATCHED
+United States,Delaware,Newark,39.677649,-75.757479,US Census 2024 Gazetteer,MATCHED
+United States,Delaware,Wilmington,39.735651,-75.532104,US Census 2024 Gazetteer,MATCHED
+United States,District of Columbia,Washington,38.904247,-77.016517,US Census 2024 Gazetteer,MATCHED
+United States,Florida,Apopka,28.701701,-81.531825,US Census 2024 Gazetteer,MATCHED
+United States,Florida,Boca Raton,26.37269,-80.103711,US Census 2024 Gazetteer,MATCHED
+United States,Florida,Boynton Beach,26.528334,-80.080722,US Census 2024 Gazetteer,MATCHED
+United States,Florida,Coral Gables,25.683061,-80.261659,US Census 2024 Gazetteer,MATCHED
+United States,Florida,Coral Springs,26.270722,-80.259301,US Census 2024 Gazetteer,MATCHED
+United States,Florida,Daytona Beach,29.19071,-81.097083,US Census 2024 Gazetteer,MATCHED
+United States,Florida,Delray Beach,26.455903,-80.09042,US Census 2024 Gazetteer,MATCHED
+United States,Florida,Deltona,28.905121,-81.210978,US Census 2024 Gazetteer,MATCHED
+United States,Florida,Fort Lauderdale,26.141227,-80.146731,US Census 2024 Gazetteer,MATCHED
+United States,Florida,Hialeah,25.869941,-80.302865,US Census 2024 Gazetteer,MATCHED
+United States,Florida,Hollywood,26.030967,-80.164609,US Census 2024 Gazetteer,MATCHED
+United States,Florida,Homestead,25.466694,-80.444342,US Census 2024 Gazetteer,MATCHED
+United States,Florida,Jacksonville,30.336864,-81.661603,US Census 2024 Gazetteer,MATCHED
+United States,Florida,Jupiter,26.918551,-80.11694,US Census 2024 Gazetteer,MATCHED
+United States,Florida,Kissimmee,28.30278,-81.417831,US Census 2024 Gazetteer,MATCHED
+United States,Florida,Lakeland,28.055496,-81.954772,US Census 2024 Gazetteer,MATCHED
+United States,Florida,Margate,26.248037,-80.211169,US Census 2024 Gazetteer,MATCHED
+United States,Florida,Melbourne,28.110438,-80.662717,US Census 2024 Gazetteer,MATCHED
+United States,Florida,Miami,25.775163,-80.208615,US Census 2024 Gazetteer,MATCHED
+United States,Florida,Miramar,25.972529,-80.338582,US Census 2024 Gazetteer,MATCHED
+United States,Florida,North Miami,25.900829,-80.1686,US Census 2024 Gazetteer,MATCHED
+United States,Florida,Orlando,28.40865,-81.254805,US Census 2024 Gazetteer,MATCHED
+United States,Florida,Ormond Beach,29.293276,-81.101447,US Census 2024 Gazetteer,MATCHED
+United States,Florida,Palm Coast,29.536837,-81.242627,US Census 2024 Gazetteer,MATCHED
+United States,Florida,Pembroke Pines,26.014716,-80.340171,US Census 2024 Gazetteer,MATCHED
+United States,Florida,Pensacola,30.440989,-87.191242,US Census 2024 Gazetteer,MATCHED
+United States,Florida,Plantation,26.125573,-80.261818,US Census 2024 Gazetteer,MATCHED
+United States,Florida,Pompano Beach,26.241622,-80.133851,US Census 2024 Gazetteer,MATCHED
+United States,Florida,Port Orange,29.113444,-81.013223,US Census 2024 Gazetteer,MATCHED
+United States,Florida,Port Saint Lucie,27.280554,-80.388261,US Census 2024 Gazetteer,MATCHED
+United States,Florida,Saint Petersburg,27.762727,-82.644131,US Census 2024 Gazetteer,MATCHED
+United States,Florida,Sanford,28.789425,-81.275624,US Census 2024 Gazetteer,MATCHED
+United States,Florida,Tallahassee,30.453529,-84.252272,US Census 2024 Gazetteer,MATCHED
+United States,Florida,Tamarac,26.203298,-80.256032,US Census 2024 Gazetteer,MATCHED
+United States,Florida,Tampa,27.970086,-82.479673,US Census 2024 Gazetteer,MATCHED
+United States,Florida,West Palm Beach,26.745114,-80.127038,US Census 2024 Gazetteer,MATCHED
+United States,Georgia,Athens,33.949597,-83.370088,2024 Census Places Gazetteer: Athens-Clarke County,MATCHED
+United States,Georgia,Atlanta,33.762909,-84.422675,US Census 2024 Gazetteer,MATCHED
+United States,Georgia,Columbus,32.510191,-84.874946,US Census 2024 Gazetteer,MATCHED
+United States,Georgia,East Point,33.67112,-84.473429,US Census 2024 Gazetteer,MATCHED
+United States,Georgia,Macon,32.80899,-83.69406,2024 Census Places Gazetteer: Macon-Bibb County,MATCHED
+United States,Georgia,Marietta,33.953561,-84.542463,US Census 2024 Gazetteer,MATCHED
+United States,Georgia,Roswell,34.039453,-84.350946,US Census 2024 Gazetteer,MATCHED
+United States,Georgia,Sandy Springs,33.931501,-84.368886,US Census 2024 Gazetteer,MATCHED
+United States,Georgia,Smyrna,33.862559,-84.51612,US Census 2024 Gazetteer,MATCHED
+United States,Georgia,Warner Robins,32.597096,-83.653936,US Census 2024 Gazetteer,MATCHED
+United States,Georgia,Woodstock,34.10314,-84.512997,US Census 2024 Gazetteer,MATCHED
+United States,Idaho,Boise,43.599335,-116.229817,US Census 2024 Gazetteer,MATCHED
+United States,Idaho,Caldwell,43.64588,-116.659336,US Census 2024 Gazetteer,MATCHED
+United States,Idaho,Lewiston,46.39313,-116.993472,US Census 2024 Gazetteer,MATCHED
+United States,Idaho,Meridian,43.61149,-116.400662,US Census 2024 Gazetteer,MATCHED
+United States,Idaho,Pocatello,42.872748,-112.463836,US Census 2024 Gazetteer,MATCHED
+United States,Idaho,Twin Falls,42.563807,-114.460597,US Census 2024 Gazetteer,MATCHED
+United States,Illinois,Arlington Heights,42.097362,-87.981671,US Census 2024 Gazetteer,MATCHED
+United States,Illinois,Aurora,41.763455,-88.290099,US Census 2024 Gazetteer,MATCHED
+United States,Illinois,Bloomington,40.475777,-88.969912,US Census 2024 Gazetteer,MATCHED
+United States,Illinois,Bolingbrook,41.687466,-88.106215,US Census 2024 Gazetteer,MATCHED
+United States,Illinois,Buffalo Grove,42.165981,-87.961826,US Census 2024 Gazetteer,MATCHED
+United States,Illinois,Carol Stream,41.920346,-88.133223,US Census 2024 Gazetteer,MATCHED
+United States,Illinois,Champaign,40.114099,-88.274619,US Census 2024 Gazetteer,MATCHED
+United States,Illinois,Chicago,41.837045,-87.684939,US Census 2024 Gazetteer,MATCHED
+United States,Illinois,Danville,40.142628,-87.610707,US Census 2024 Gazetteer,MATCHED
+United States,Illinois,Decatur,39.855983,-88.933746,US Census 2024 Gazetteer,MATCHED
+United States,Illinois,Des Plaines,42.034398,-87.901136,US Census 2024 Gazetteer,MATCHED
+United States,Illinois,Elmhurst,41.897014,-87.943657,US Census 2024 Gazetteer,MATCHED
+United States,Illinois,Evanston,42.046391,-87.694352,US Census 2024 Gazetteer,MATCHED
+United States,Illinois,Frankfort,41.507025,-87.870966,US Census 2024 Gazetteer,MATCHED
+United States,Illinois,Freeport,42.289011,-89.634265,US Census 2024 Gazetteer,MATCHED
+United States,Illinois,Glenview,42.085162,-87.827388,US Census 2024 Gazetteer,MATCHED
+United States,Illinois,Highland Park,42.182372,-87.810845,US Census 2024 Gazetteer,MATCHED
+United States,Illinois,Naperville,41.749173,-88.162019,US Census 2024 Gazetteer,MATCHED
+United States,Illinois,Normal,40.52014,-88.992234,US Census 2024 Gazetteer,MATCHED
+United States,Illinois,Oak Park,41.887164,-87.78994,US Census 2024 Gazetteer,MATCHED
+United States,Illinois,Orland Park,41.608145,-87.85929,US Census 2024 Gazetteer,MATCHED
+United States,Illinois,Oswego,41.68322,-88.338849,US Census 2024 Gazetteer,MATCHED
+United States,Illinois,Palatine,42.116467,-88.044361,US Census 2024 Gazetteer,MATCHED
+United States,Illinois,Park Ridge,42.011762,-87.843434,US Census 2024 Gazetteer,MATCHED
+United States,Illinois,Peoria,40.751641,-89.617198,US Census 2024 Gazetteer,MATCHED
+United States,Illinois,Quincy,39.933675,-91.379304,US Census 2024 Gazetteer,MATCHED
+United States,Illinois,Rockford,42.2593,-89.063478,US Census 2024 Gazetteer,MATCHED
+United States,Illinois,Romeoville,41.627924,-88.101182,US Census 2024 Gazetteer,MATCHED
+United States,Illinois,Saint Charles,41.919447,-88.310743,US Census 2024 Gazetteer,MATCHED
+United States,Illinois,Skokie,42.03597,-87.739994,US Census 2024 Gazetteer,MATCHED
+United States,Illinois,Tinley Park,41.568579,-87.804217,US Census 2024 Gazetteer,MATCHED
+United States,Illinois,Wheeling,42.129614,-87.921503,US Census 2024 Gazetteer,MATCHED
+United States,Illinois,Woodstock,42.309542,-88.435342,US Census 2024 Gazetteer,MATCHED
+United States,Indiana,Bloomington,39.1637,-86.524264,US Census 2024 Gazetteer,MATCHED
+United States,Indiana,Columbus,39.208684,-85.919059,US Census 2024 Gazetteer,MATCHED
+United States,Indiana,Elkhart,41.691543,-85.962248,US Census 2024 Gazetteer,MATCHED
+United States,Indiana,Greenwood,39.603372,-86.105227,US Census 2024 Gazetteer,MATCHED
+United States,Indiana,Indianapolis,39.776664,-86.145935,2024 Census Places Gazetteer: Indianapolis city (balance),MATCHED
+United States,Indiana,La Porte,41.606072,-86.713679,US Census 2024 Gazetteer,MATCHED
+United States,Indiana,Lafayette,40.39941,-86.862806,US Census 2024 Gazetteer,MATCHED
+United States,Indiana,Lawrence,39.865956,-85.989646,US Census 2024 Gazetteer,MATCHED
+United States,Indiana,Mishawaka,41.676606,-86.165356,US Census 2024 Gazetteer,MATCHED
+United States,Indiana,New Albany,38.312179,-85.823987,US Census 2024 Gazetteer,MATCHED
+United States,Indiana,New Castle,39.919835,-85.370064,US Census 2024 Gazetteer,MATCHED
+United States,Indiana,Noblesville,40.036813,-86.005058,US Census 2024 Gazetteer,MATCHED
+United States,Indiana,Portage,41.591612,-87.178939,US Census 2024 Gazetteer,MATCHED
+United States,Indiana,Richmond,39.832086,-84.890917,US Census 2024 Gazetteer,MATCHED
+United States,Indiana,South Bend,41.676643,-86.268809,US Census 2024 Gazetteer,MATCHED
+United States,Iowa,Burlington,40.807102,-91.123676,US Census 2024 Gazetteer,MATCHED
+United States,Iowa,Cedar Rapids,41.96419,-91.67917,US Census 2024 Gazetteer,MATCHED
+United States,Iowa,Des Moines,41.57259,-93.610243,US Census 2024 Gazetteer,MATCHED
+United States,Iowa,Dubuque,42.498901,-90.707258,US Census 2024 Gazetteer,MATCHED
+United States,Iowa,Iowa City,41.655661,-91.530859,US Census 2024 Gazetteer,MATCHED
+United States,Iowa,Marion,42.044596,-91.58616,US Census 2024 Gazetteer,MATCHED
+United States,Iowa,Urbandale,41.636656,-93.779889,US Census 2024 Gazetteer,MATCHED
+United States,Iowa,Waterloo,42.492327,-92.351947,US Census 2024 Gazetteer,MATCHED
+United States,Kansas,Garden City,37.975876,-100.850884,US Census 2024 Gazetteer,MATCHED
+United States,Kansas,Manhattan,39.188307,-96.605864,US Census 2024 Gazetteer,MATCHED
+United States,Kansas,Olathe,38.882031,-94.820054,US Census 2024 Gazetteer,MATCHED
+United States,Kansas,Overland Park,38.889042,-94.690584,US Census 2024 Gazetteer,MATCHED
+United States,Kansas,Wichita,37.690638,-97.345836,US Census 2024 Gazetteer,MATCHED
+United States,Kentucky,Bowling Green,36.976832,-86.433661,US Census 2024 Gazetteer,MATCHED
+United States,Kentucky,Florence,38.993405,-84.648186,US Census 2024 Gazetteer,MATCHED
+United States,Kentucky,Georgetown,38.260181,-84.534921,US Census 2024 Gazetteer,MATCHED
+United States,Kentucky,Henderson,37.838416,-87.580971,US Census 2024 Gazetteer,MATCHED
+United States,Kentucky,Louisville,38.224728,-85.740614,US Census 2024 Gazetteer,MATCHED
+United States,Kentucky,Murray,36.614202,-88.322075,US Census 2024 Gazetteer,MATCHED
+United States,Kentucky,Owensboro,37.757172,-87.117398,US Census 2024 Gazetteer,MATCHED
+United States,Kentucky,Richmond,37.729145,-84.299364,US Census 2024 Gazetteer,MATCHED
+United States,Louisiana,Bossier City,32.523674,-93.655426,US Census 2024 Gazetteer,MATCHED
+United States,Louisiana,Kenner,30.010227,-90.25482,US Census 2024 Gazetteer,MATCHED
+United States,Louisiana,Lafayette,30.2056,-92.028058,US Census 2024 Gazetteer,MATCHED
+United States,Louisiana,Lake Charles,30.19902,-93.210835,US Census 2024 Gazetteer,MATCHED
+United States,Louisiana,Monroe,32.518986,-92.07718,US Census 2024 Gazetteer,MATCHED
+United States,Maine,Bangor,44.829625,-68.788767,US Census 2024 Gazetteer,MATCHED
+United States,Maine,Lewiston,44.089513,-70.172095,US Census 2024 Gazetteer,MATCHED
+United States,Maryland,Baltimore,39.300032,-76.610476,US Census 2024 Gazetteer,MATCHED
+United States,Maryland,Clinton,38.750917,-76.902669,US Census 2024 Gazetteer,MATCHED
+United States,Maryland,Columbia,39.201146,-76.85905,US Census 2024 Gazetteer,MATCHED
+United States,Maryland,Gaithersburg,39.148601,-77.195131,US Census 2024 Gazetteer,MATCHED
+United States,Maryland,Hagerstown,39.640182,-77.722691,US Census 2024 Gazetteer,MATCHED
+United States,Maryland,Laurel,39.095075,-76.861245,US Census 2024 Gazetteer,MATCHED
+United States,Maryland,Rockville,39.083666,-77.155585,US Census 2024 Gazetteer,MATCHED
+United States,Massachusetts,Andover,42.655672,-71.142244,US Census 2024 Gazetteer,MATCHED
+United States,Massachusetts,Beverly,42.556659,-70.84496,US Census 2024 Gazetteer,MATCHED
+United States,Massachusetts,Cambridge,42.376043,-71.11868,US Census 2024 Gazetteer,MATCHED
+United States,Massachusetts,Everett,42.405938,-71.054649,US Census 2024 Gazetteer,MATCHED
+United States,Massachusetts,Franklin,42.084858,-71.410571,US Census 2024 Gazetteer,MATCHED
+United States,Massachusetts,Holyoke,42.211658,-72.642448,US Census 2024 Gazetteer,MATCHED
+United States,Massachusetts,Lawrence,42.700273,-71.161357,US Census 2024 Gazetteer,MATCHED
+United States,Massachusetts,Leominster,42.520876,-71.770611,US Census 2024 Gazetteer,MATCHED
+United States,Massachusetts,Lowell,42.638995,-71.32102,US Census 2024 Gazetteer,MATCHED
+United States,Massachusetts,Malden,42.42938,-71.058706,US Census 2024 Gazetteer,MATCHED
+United States,Massachusetts,Marlborough,42.349617,-71.547214,US Census 2024 Gazetteer,MATCHED
+United States,Massachusetts,New Bedford,41.661303,-70.937913,US Census 2024 Gazetteer,MATCHED
+United States,Massachusetts,Quincy,42.261006,-71.008988,US Census 2024 Gazetteer,MATCHED
+United States,Massachusetts,Revere,42.421005,-70.99036,US Census 2024 Gazetteer,MATCHED
+United States,Michigan,Ann Arbor,42.276147,-83.73086,US Census 2024 Gazetteer,MATCHED
+United States,Michigan,Canton,42.307541,-83.485775,2024 Census County Subdivisions Gazetteer: Canton charter township,MATCHED
+United States,Michigan,Dearborn,42.313057,-83.211488,US Census 2024 Gazetteer,MATCHED
+United States,Michigan,Dearborn Heights,42.335671,-83.288832,US Census 2024 Gazetteer,MATCHED
+United States,Michigan,Detroit,42.383037,-83.102237,US Census 2024 Gazetteer,MATCHED
+United States,Michigan,Grand Rapids,42.961156,-85.65557,US Census 2024 Gazetteer,MATCHED
+United States,Michigan,Holland,42.767049,-86.098572,US Census 2024 Gazetteer,MATCHED
+United States,Michigan,Jackson,42.243441,-84.404858,US Census 2024 Gazetteer,MATCHED
+United States,Michigan,Lansing,42.714341,-84.560889,US Census 2024 Gazetteer,MATCHED
+United States,Michigan,Lincoln Park,42.243291,-83.181258,US Census 2024 Gazetteer,MATCHED
+United States,Michigan,Midland,43.624796,-84.231984,US Census 2024 Gazetteer,MATCHED
+United States,Michigan,Mount Pleasant,43.59671,-84.775972,US Census 2024 Gazetteer,MATCHED
+United States,Michigan,Oak Park,42.464943,-83.18241,US Census 2024 Gazetteer,MATCHED
+United States,Michigan,Rochester Hills,42.663484,-83.159196,US Census 2024 Gazetteer,MATCHED
+United States,Michigan,Roseville,42.507586,-82.936582,US Census 2024 Gazetteer,MATCHED
+United States,Michigan,Royal Oak,42.507816,-83.15389,US Census 2024 Gazetteer,MATCHED
+United States,Michigan,Saginaw,43.419945,-83.950172,US Census 2024 Gazetteer,MATCHED
+United States,Michigan,Sterling Heights,42.581206,-83.030316,US Census 2024 Gazetteer,MATCHED
+United States,Michigan,Taylor,42.225283,-83.267691,US Census 2024 Gazetteer,MATCHED
+United States,Michigan,Trenton,42.140058,-83.192914,US Census 2024 Gazetteer,MATCHED
+United States,Michigan,Westland,42.319173,-83.380778,US Census 2024 Gazetteer,MATCHED
+United States,Minnesota,Apple Valley,44.745301,-93.199413,US Census 2024 Gazetteer,MATCHED
+United States,Minnesota,Coon Rapids,45.176411,-93.311454,US Census 2024 Gazetteer,MATCHED
+United States,Minnesota,Cottage Grove,44.813326,-92.914315,US Census 2024 Gazetteer,MATCHED
+United States,Minnesota,Eagan,44.815217,-93.162816,US Census 2024 Gazetteer,MATCHED
+United States,Minnesota,Lakeville,44.676134,-93.251743,US Census 2024 Gazetteer,MATCHED
+United States,Minnesota,Maple Grove,45.112764,-93.462975,US Census 2024 Gazetteer,MATCHED
+United States,Minnesota,Minneapolis,44.963324,-93.26832,US Census 2024 Gazetteer,MATCHED
+United States,Minnesota,Moorhead,46.864704,-96.744552,US Census 2024 Gazetteer,MATCHED
+United States,Minnesota,Rochester,44.014299,-92.478592,US Census 2024 Gazetteer,MATCHED
+United States,Minnesota,Roseville,45.015625,-93.153807,US Census 2024 Gazetteer,MATCHED
+United States,Minnesota,Saint Cloud,45.526658,-94.171007,US Census 2024 Gazetteer,MATCHED
+United States,Minnesota,Saint Paul,44.948901,-93.104063,US Census 2024 Gazetteer,MATCHED
+United States,Minnesota,Woodbury,44.906283,-92.923703,US Census 2024 Gazetteer,MATCHED
+United States,Mississippi,Gulfport,30.419487,-89.069022,US Census 2024 Gazetteer,MATCHED
+United States,Mississippi,Hattiesburg,31.307305,-89.317434,US Census 2024 Gazetteer,MATCHED
+United States,Mississippi,Jackson,32.315834,-90.21285,US Census 2024 Gazetteer,MATCHED
+United States,Mississippi,Southaven,34.951005,-89.977669,US Census 2024 Gazetteer,MATCHED
+United States,Missouri,Columbia,38.94729,-92.326387,US Census 2024 Gazetteer,MATCHED
+United States,Missouri,Gladstone,39.21298,-94.558956,US Census 2024 Gazetteer,MATCHED
+United States,Missouri,Independence,39.085469,-94.352082,US Census 2024 Gazetteer,MATCHED
+United States,Missouri,Jefferson City,38.567461,-92.175254,US Census 2024 Gazetteer,MATCHED
+United States,Missouri,Kirkwood,38.579356,-90.420881,US Census 2024 Gazetteer,MATCHED
+United States,Missouri,Saint Charles,38.795702,-90.515364,US Census 2024 Gazetteer,MATCHED
+United States,Missouri,Saint Louis,38.635699,-90.244582,US Census 2024 Gazetteer,MATCHED
+United States,Missouri,Saint Peters,38.78352,-90.605075,US Census 2024 Gazetteer,MATCHED
+United States,Missouri,Springfield,37.194157,-93.292642,US Census 2024 Gazetteer,MATCHED
+United States,Montana,Billings,45.788538,-108.552475,US Census 2024 Gazetteer,MATCHED
+United States,Montana,Bozeman,45.683155,-111.053782,US Census 2024 Gazetteer,MATCHED
+United States,Montana,Great Falls,47.502518,-111.29997,US Census 2024 Gazetteer,MATCHED
+United States,Montana,Helena,46.596556,-112.021765,US Census 2024 Gazetteer,MATCHED
+United States,Montana,Missoula,46.874359,-114.026136,US Census 2024 Gazetteer,MATCHED
+United States,Nebraska,Fremont,41.439842,-96.487,US Census 2024 Gazetteer,MATCHED
+United States,Nebraska,Grand Island,40.921352,-98.358559,US Census 2024 Gazetteer,MATCHED
+United States,Nebraska,Norfolk,42.028216,-97.427807,US Census 2024 Gazetteer,MATCHED
+United States,Nebraska,Omaha,41.262705,-96.053475,US Census 2024 Gazetteer,MATCHED
+United States,Nevada,Henderson,36.008958,-115.0268,US Census 2024 Gazetteer,MATCHED
+United States,Nevada,Las Vegas,36.233499,-115.264037,US Census 2024 Gazetteer,MATCHED
+United States,Nevada,North Las Vegas,36.289865,-115.089181,US Census 2024 Gazetteer,MATCHED
+United States,Nevada,Reno,39.549097,-119.849907,US Census 2024 Gazetteer,MATCHED
+United States,Nevada,Sparks,39.574341,-119.715154,US Census 2024 Gazetteer,MATCHED
+United States,New Hampshire,Concord,43.232493,-71.561252,US Census 2024 Gazetteer,MATCHED
+United States,New Hampshire,Dover,43.18636,-70.883623,US Census 2024 Gazetteer,MATCHED
+United States,New Hampshire,Nashua,42.749074,-71.490544,US Census 2024 Gazetteer,MATCHED
+United States,New Jersey,Atlantic City,39.377337,-74.45107,US Census 2024 Gazetteer,MATCHED
+United States,New Jersey,Bayonne,40.662495,-74.110201,US Census 2024 Gazetteer,MATCHED
+United States,New Jersey,Belleville,40.793481,-74.161159,2024 Census County Subdivisions Gazetteer: Belleville township,MATCHED
+United States,New Jersey,Bridgeton,39.429192,-75.228595,US Census 2024 Gazetteer,MATCHED
+United States,New Jersey,Clifton,40.862137,-74.160393,US Census 2024 Gazetteer,MATCHED
+United States,New Jersey,East Orange,40.765055,-74.211655,US Census 2024 Gazetteer,MATCHED
+United States,New Jersey,Hackensack,40.889398,-74.045698,US Census 2024 Gazetteer,MATCHED
+United States,New Jersey,Lakewood,40.093975,-74.211478,US Census 2024 Gazetteer,MATCHED
+United States,New Jersey,Linden,40.627337,-74.23631,US Census 2024 Gazetteer,MATCHED
+United States,New Jersey,Morristown,40.796562,-74.477318,US Census 2024 Gazetteer,MATCHED
+United States,New Jersey,New Brunswick,40.486677,-74.444414,US Census 2024 Gazetteer,MATCHED
+United States,New Jersey,Orange,40.76804,-74.235692,2024 Census County Subdivisions Gazetteer: City of Orange township,MATCHED
+United States,New Jersey,Passaic,40.857552,-74.129089,US Census 2024 Gazetteer,MATCHED
+United States,New Jersey,Paterson,40.914766,-74.162829,US Census 2024 Gazetteer,MATCHED
+United States,New Jersey,Perth Amboy,40.52016,-74.271331,US Census 2024 Gazetteer,MATCHED
+United States,New Jersey,Plainfield,40.615444,-74.415775,US Census 2024 Gazetteer,MATCHED
+United States,New Jersey,Vineland,39.465007,-74.997115,US Census 2024 Gazetteer,MATCHED
+United States,New Jersey,Westfield,40.651644,-74.343447,US Census 2024 Gazetteer,MATCHED
+United States,New Mexico,Albuquerque,35.10478,-106.646809,US Census 2024 Gazetteer,MATCHED
+United States,New Mexico,Carlsbad,32.40079,-104.241012,US Census 2024 Gazetteer,MATCHED
+United States,New Mexico,Clovis,34.438569,-103.194194,US Census 2024 Gazetteer,MATCHED
+United States,New Mexico,Farmington,36.753833,-108.18053,US Census 2024 Gazetteer,MATCHED
+United States,New Mexico,Las Cruces,32.326444,-106.789695,US Census 2024 Gazetteer,MATCHED
+United States,New Mexico,Rio Rancho,35.28507,-106.698867,US Census 2024 Gazetteer,MATCHED
+United States,New Mexico,Santa Fe,35.661981,-105.981815,US Census 2024 Gazetteer,MATCHED
+United States,New York,Auburn,42.9338,-76.567181,US Census 2024 Gazetteer,MATCHED
+United States,New York,Buffalo,42.892492,-78.859686,US Census 2024 Gazetteer,MATCHED
+United States,New York,Freeport,40.650851,-73.584575,US Census 2024 Gazetteer,MATCHED
+United States,New York,Hempstead,40.704374,-73.619445,US Census 2024 Gazetteer,MATCHED
+United States,New York,Jamestown,42.097603,-79.236135,US Census 2024 Gazetteer,MATCHED
+United States,New York,Lindenhurst,40.685751,-73.371594,US Census 2024 Gazetteer,MATCHED
+United States,New York,Long Beach,40.585835,-73.665403,US Census 2024 Gazetteer,MATCHED
+United States,New York,Mount Vernon,40.913105,-73.829317,US Census 2024 Gazetteer,MATCHED
+United States,New York,New Rochelle,40.923243,-73.779344,US Census 2024 Gazetteer,MATCHED
+United States,New York,New York City,40.662712,-73.938677,US Census 2024 Gazetteer,MATCHED
+United States,New York,Niagara Falls,43.092841,-79.014743,US Census 2024 Gazetteer,MATCHED
+United States,New York,Oceanside,40.63302,-73.637701,US Census 2024 Gazetteer,MATCHED
+United States,New York,Rochester,43.169927,-77.616891,US Census 2024 Gazetteer,MATCHED
+United States,New York,Rome,43.226002,-75.489523,US Census 2024 Gazetteer,MATCHED
+United States,New York,Troy,42.735812,-73.675321,US Census 2024 Gazetteer,MATCHED
+United States,New York,Utica,43.096382,-75.225983,US Census 2024 Gazetteer,MATCHED
+United States,New York,Watertown,43.973292,-75.910039,US Census 2024 Gazetteer,MATCHED
+United States,New York,Yonkers,40.945862,-73.867446,US Census 2024 Gazetteer,MATCHED
+United States,North Carolina,Asheville,35.570972,-82.552725,US Census 2024 Gazetteer,MATCHED
+United States,North Carolina,Burlington,36.076128,-79.4683,US Census 2024 Gazetteer,MATCHED
+United States,North Carolina,Cary,35.781302,-78.823444,US Census 2024 Gazetteer,MATCHED
+United States,North Carolina,Chapel Hill,35.928328,-79.041375,US Census 2024 Gazetteer,MATCHED
+United States,North Carolina,Charlotte,35.209045,-80.83099,US Census 2024 Gazetteer,MATCHED
+United States,North Carolina,Concord,35.392094,-80.63551,US Census 2024 Gazetteer,MATCHED
+United States,North Carolina,Durham,35.977928,-78.898109,US Census 2024 Gazetteer,MATCHED
+United States,North Carolina,Fayetteville,35.082766,-78.973515,US Census 2024 Gazetteer,MATCHED
+United States,North Carolina,Gastonia,35.248796,-81.186436,US Census 2024 Gazetteer,MATCHED
+United States,North Carolina,Goldsboro,35.378226,-77.971869,US Census 2024 Gazetteer,MATCHED
+United States,North Carolina,Greensboro,36.09485,-79.823624,US Census 2024 Gazetteer,MATCHED
+United States,North Carolina,Greenville,35.596431,-77.375256,US Census 2024 Gazetteer,MATCHED
+United States,North Carolina,Hickory,35.739671,-81.320237,US Census 2024 Gazetteer,MATCHED
+United States,North Carolina,Jacksonville,34.72973,-77.393661,US Census 2024 Gazetteer,MATCHED
+United States,North Carolina,Monroe,35.001591,-80.561277,US Census 2024 Gazetteer,MATCHED
+United States,North Carolina,Raleigh,35.831868,-78.641042,US Census 2024 Gazetteer,MATCHED
+United States,North Carolina,Thomasville,35.881308,-80.081549,US Census 2024 Gazetteer,MATCHED
+United States,North Carolina,Wilmington,34.209225,-77.885767,US Census 2024 Gazetteer,MATCHED
+United States,North Carolina,Wilson,35.731488,-77.93075,US Census 2024 Gazetteer,MATCHED
+United States,North Dakota,Fargo,46.8647,-96.82908,US Census 2024 Gazetteer,MATCHED
+United States,Ohio,Akron,41.080456,-81.521429,US Census 2024 Gazetteer,MATCHED
+United States,Ohio,Bowling Green,41.377677,-83.649584,US Census 2024 Gazetteer,MATCHED
+United States,Ohio,Cincinnati,39.140183,-84.505829,US Census 2024 Gazetteer,MATCHED
+United States,Ohio,Cleveland,41.478462,-81.679435,US Census 2024 Gazetteer,MATCHED
+United States,Ohio,Columbus,39.983938,-82.984882,US Census 2024 Gazetteer,MATCHED
+United States,Ohio,Cuyahoga Falls,41.182881,-81.553008,US Census 2024 Gazetteer,MATCHED
+United States,Ohio,Dublin,40.113304,-83.145774,US Census 2024 Gazetteer,MATCHED
+United States,Ohio,Elyria,41.372778,-82.108009,US Census 2024 Gazetteer,MATCHED
+United States,Ohio,Fairfield,39.33142,-84.542716,US Census 2024 Gazetteer,MATCHED
+United States,Ohio,Grove City,39.885822,-83.096959,US Census 2024 Gazetteer,MATCHED
+United States,Ohio,Hamilton,39.394328,-84.565522,US Census 2024 Gazetteer,MATCHED
+United States,Ohio,Kent,41.147561,-81.361965,US Census 2024 Gazetteer,MATCHED
+United States,Ohio,Lakewood,41.483258,-81.801143,US Census 2024 Gazetteer,MATCHED
+United States,Ohio,Lancaster,39.725228,-82.605246,US Census 2024 Gazetteer,MATCHED
+United States,Ohio,Lorain,41.438805,-82.179722,US Census 2024 Gazetteer,MATCHED
+United States,Ohio,Marion,40.596746,-83.123185,US Census 2024 Gazetteer,MATCHED
+United States,Ohio,Mason,39.360722,-84.295867,US Census 2024 Gazetteer,MATCHED
+United States,Ohio,Medina,41.134636,-81.869513,US Census 2024 Gazetteer,MATCHED
+United States,Ohio,Mentor,41.690159,-81.33588,US Census 2024 Gazetteer,MATCHED
+United States,Ohio,Newark,40.071503,-82.424221,US Census 2024 Gazetteer,MATCHED
+United States,Ohio,Parma,41.383569,-81.728641,US Census 2024 Gazetteer,MATCHED
+United States,Ohio,Springfield,39.928908,-83.794241,US Census 2024 Gazetteer,MATCHED
+United States,Ohio,Toledo,41.664071,-83.581861,US Census 2024 Gazetteer,MATCHED
+United States,Ohio,Troy,40.041012,-84.222355,US Census 2024 Gazetteer,MATCHED
+United States,Oklahoma,Broken Arrow,36.036529,-95.780996,US Census 2024 Gazetteer,MATCHED
+United States,Oklahoma,Edmond,35.673807,-97.413076,US Census 2024 Gazetteer,MATCHED
+United States,Oklahoma,Lawton,34.617172,-98.4214,US Census 2024 Gazetteer,MATCHED
+United States,Oklahoma,Muskogee,35.743797,-95.356405,US Census 2024 Gazetteer,MATCHED
+United States,Oklahoma,Norman,35.240569,-97.345299,US Census 2024 Gazetteer,MATCHED
+United States,Oklahoma,Oklahoma City,35.467079,-97.513657,US Census 2024 Gazetteer,MATCHED
+United States,Oklahoma,Tulsa,36.127949,-95.902316,US Census 2024 Gazetteer,MATCHED
+United States,Oregon,Eugene,44.056848,-123.119019,US Census 2024 Gazetteer,MATCHED
+United States,Oregon,Gresham,45.502319,-122.441609,US Census 2024 Gazetteer,MATCHED
+United States,Oregon,Hillsboro,45.526798,-122.935395,US Census 2024 Gazetteer,MATCHED
+United States,Oregon,Medford,42.336006,-122.851762,US Census 2024 Gazetteer,MATCHED
+United States,Oregon,Portland,45.536951,-122.649971,US Census 2024 Gazetteer,MATCHED
+United States,Oregon,Redmond,44.260694,-121.182425,US Census 2024 Gazetteer,MATCHED
+United States,Oregon,Salem,44.9239,-123.023007,US Census 2024 Gazetteer,MATCHED
+United States,Oregon,Springfield,44.053694,-122.980936,US Census 2024 Gazetteer,MATCHED
+United States,Oregon,Tigard,45.422921,-122.784388,US Census 2024 Gazetteer,MATCHED
+United States,Pennsylvania,Allentown,40.593648,-75.478393,US Census 2024 Gazetteer,MATCHED
+United States,Pennsylvania,Altoona,40.508052,-78.401114,US Census 2024 Gazetteer,MATCHED
+United States,Pennsylvania,Bethlehem,40.626424,-75.367898,US Census 2024 Gazetteer,MATCHED
+United States,Pennsylvania,Chester,39.845558,-75.371882,US Census 2024 Gazetteer,MATCHED
+United States,Pennsylvania,Lancaster,40.042061,-76.30099,US Census 2024 Gazetteer,MATCHED
+United States,Pennsylvania,Philadelphia,40.009376,-75.133346,US Census 2024 Gazetteer,MATCHED
+United States,Pennsylvania,Reading,40.33922,-75.926277,US Census 2024 Gazetteer,MATCHED
+United States,Pennsylvania,York,39.964798,-76.73184,US Census 2024 Gazetteer,MATCHED
+United States,Rhode Island,Cranston,41.769734,-71.485049,US Census 2024 Gazetteer,MATCHED
+United States,Rhode Island,Providence,41.823056,-71.418784,US Census 2024 Gazetteer,MATCHED
+United States,Rhode Island,Warwick,41.703085,-71.42031,US Census 2024 Gazetteer,MATCHED
+United States,Rhode Island,Woonsocket,42.001708,-71.499947,US Census 2024 Gazetteer,MATCHED
+United States,South Carolina,Columbia,34.040519,-80.906099,US Census 2024 Gazetteer,MATCHED
+United States,South Carolina,Florence,34.178923,-79.792217,US Census 2024 Gazetteer,MATCHED
+United States,South Carolina,Mount Pleasant,32.808382,-79.865038,US Census 2024 Gazetteer,MATCHED
+United States,South Carolina,North Charleston,32.917881,-80.065,US Census 2024 Gazetteer,MATCHED
+United States,South Carolina,Rock Hill,34.938216,-81.019177,US Census 2024 Gazetteer,MATCHED
+United States,South Carolina,Summerville,33.005836,-80.179306,US Census 2024 Gazetteer,MATCHED
+United States,South Dakota,Aberdeen,45.464678,-98.468104,US Census 2024 Gazetteer,MATCHED
+United States,South Dakota,Rapid City,44.071071,-103.217924,US Census 2024 Gazetteer,MATCHED
+United States,South Dakota,Sioux Falls,43.540696,-96.731962,US Census 2024 Gazetteer,MATCHED
+United States,Tennessee,Bartlett,35.234169,-89.820266,US Census 2024 Gazetteer,MATCHED
+United States,Tennessee,Bristol,36.558549,-82.217001,US Census 2024 Gazetteer,MATCHED
+United States,Tennessee,Chattanooga,35.065958,-85.248386,US Census 2024 Gazetteer,MATCHED
+United States,Tennessee,Clarksville,36.56643,-87.345216,US Census 2024 Gazetteer,MATCHED
+United States,Tennessee,Columbia,35.625616,-87.044232,US Census 2024 Gazetteer,MATCHED
+United States,Tennessee,Franklin,35.914025,-86.852161,US Census 2024 Gazetteer,MATCHED
+United States,Tennessee,Hendersonville,36.307294,-86.598891,US Census 2024 Gazetteer,MATCHED
+United States,Tennessee,Jackson,35.65417,-88.835335,US Census 2024 Gazetteer,MATCHED
+United States,Tennessee,Johnson City,36.342325,-82.380915,US Census 2024 Gazetteer,MATCHED
+United States,Tennessee,Knoxville,35.97068,-83.94927,US Census 2024 Gazetteer,MATCHED
+United States,Tennessee,Lebanon,36.199381,-86.344634,US Census 2024 Gazetteer,MATCHED
+United States,Tennessee,Memphis,35.109164,-89.968511,US Census 2024 Gazetteer,MATCHED
+United States,Tennessee,Murfreesboro,35.853915,-86.421224,US Census 2024 Gazetteer,MATCHED
+United States,Tennessee,Nashville,36.1718,-86.785002,2024 Census Places Gazetteer: Nashville-Davidson metropolitan government,MATCHED
+United States,Tennessee,Smyrna,35.969019,-86.528617,US Census 2024 Gazetteer,MATCHED
+United States,Texas,Abilene,32.454514,-99.738147,US Census 2024 Gazetteer,MATCHED
+United States,Texas,Allen,33.109736,-96.673032,US Census 2024 Gazetteer,MATCHED
+United States,Texas,Amarillo,35.198064,-101.833107,US Census 2024 Gazetteer,MATCHED
+United States,Texas,Arlington,32.700708,-97.124691,US Census 2024 Gazetteer,MATCHED
+United States,Texas,Austin,30.298622,-97.754134,US Census 2024 Gazetteer,MATCHED
+United States,Texas,Baytown,29.76478,-94.967457,US Census 2024 Gazetteer,MATCHED
+United States,Texas,Beaumont,30.084912,-94.14533,US Census 2024 Gazetteer,MATCHED
+United States,Texas,Bedford,32.845838,-97.135076,US Census 2024 Gazetteer,MATCHED
+United States,Texas,Brownsville,25.995689,-97.450848,US Census 2024 Gazetteer,MATCHED
+United States,Texas,Bryan,30.666016,-96.381049,US Census 2024 Gazetteer,MATCHED
+United States,Texas,Carrollton,32.989386,-96.89994,US Census 2024 Gazetteer,MATCHED
+United States,Texas,Cedar Hill,32.584326,-96.958898,US Census 2024 Gazetteer,MATCHED
+United States,Texas,College Station,30.58516,-96.29636,US Census 2024 Gazetteer,MATCHED
+United States,Texas,Conroe,30.328717,-95.4846,US Census 2024 Gazetteer,MATCHED
+United States,Texas,Coppell,32.963306,-96.990556,US Census 2024 Gazetteer,MATCHED
+United States,Texas,Corpus Christi,27.754252,-97.173385,US Census 2024 Gazetteer,MATCHED
+United States,Texas,Dallas,32.793333,-96.766513,US Census 2024 Gazetteer,MATCHED
+United States,Texas,Deer Park,29.687279,-95.115897,US Census 2024 Gazetteer,MATCHED
+United States,Texas,Edinburg,26.318285,-98.153449,US Census 2024 Gazetteer,MATCHED
+United States,Texas,El Paso,31.84778,-106.431106,US Census 2024 Gazetteer,MATCHED
+United States,Texas,Fort Worth,32.781954,-97.348573,US Census 2024 Gazetteer,MATCHED
+United States,Texas,Frisco,33.155427,-96.822596,US Census 2024 Gazetteer,MATCHED
+United States,Texas,Garland,32.909826,-96.630334,US Census 2024 Gazetteer,MATCHED
+United States,Texas,Grand Prairie,32.686108,-97.020804,US Census 2024 Gazetteer,MATCHED
+United States,Texas,Grapevine,32.934969,-97.075912,US Census 2024 Gazetteer,MATCHED
+United States,Texas,Haltom City,32.817698,-97.271152,US Census 2024 Gazetteer,MATCHED
+United States,Texas,Harlingen,26.191204,-97.697383,US Census 2024 Gazetteer,MATCHED
+United States,Texas,Houston,29.785743,-95.388806,US Census 2024 Gazetteer,MATCHED
+United States,Texas,Huntsville,30.700542,-95.55489,US Census 2024 Gazetteer,MATCHED
+United States,Texas,Irving,32.857748,-96.970022,US Census 2024 Gazetteer,MATCHED
+United States,Texas,Keller,32.932877,-97.224513,US Census 2024 Gazetteer,MATCHED
+United States,Texas,La Porte,29.667413,-95.049139,US Census 2024 Gazetteer,MATCHED
+United States,Texas,Laredo,27.560379,-99.489181,US Census 2024 Gazetteer,MATCHED
+United States,Texas,League City,29.490064,-95.109093,US Census 2024 Gazetteer,MATCHED
+United States,Texas,Lubbock,33.561901,-101.888883,US Census 2024 Gazetteer,MATCHED
+United States,Texas,Mansfield,32.569188,-97.120532,US Census 2024 Gazetteer,MATCHED
+United States,Texas,Mcallen,26.224966,-98.246083,US Census 2024 Gazetteer,MATCHED
+United States,Texas,Mesquite,32.75955,-96.584164,US Census 2024 Gazetteer,MATCHED
+United States,Texas,Missouri City,29.562944,-95.535999,US Census 2024 Gazetteer,MATCHED
+United States,Texas,Odessa,31.880461,-102.345314,US Census 2024 Gazetteer,MATCHED
+United States,Texas,Pasadena,29.654996,-95.151055,US Census 2024 Gazetteer,MATCHED
+United States,Texas,Pearland,29.555732,-95.323012,US Census 2024 Gazetteer,MATCHED
+United States,Texas,Pharr,26.163436,-98.19389,US Census 2024 Gazetteer,MATCHED
+United States,Texas,Plano,33.050769,-96.747944,US Census 2024 Gazetteer,MATCHED
+United States,Texas,Port Arthur,29.900008,-93.89442,US Census 2024 Gazetteer,MATCHED
+United States,Texas,Richardson,32.972291,-96.708069,US Census 2024 Gazetteer,MATCHED
+United States,Texas,Round Rock,30.526146,-97.663532,US Census 2024 Gazetteer,MATCHED
+United States,Texas,San Angelo,31.441078,-100.450499,US Census 2024 Gazetteer,MATCHED
+United States,Texas,San Antonio,29.462809,-98.524635,US Census 2024 Gazetteer,MATCHED
+United States,Texas,San Marcos,29.87361,-97.936725,US Census 2024 Gazetteer,MATCHED
+United States,Texas,Texas City,29.433717,-94.892695,US Census 2024 Gazetteer,MATCHED
+United States,Texas,The Colony,33.089598,-96.903368,US Census 2024 Gazetteer,MATCHED
+United States,Texas,Tyler,32.317258,-95.305886,US Census 2024 Gazetteer,MATCHED
+United States,Texas,Waco,31.557994,-97.18975,US Census 2024 Gazetteer,MATCHED
+United States,Utah,Draper,40.49715,-111.864636,US Census 2024 Gazetteer,MATCHED
+United States,Utah,Layton,41.077423,-111.960727,US Census 2024 Gazetteer,MATCHED
+United States,Utah,Lehi,40.41708,-111.871147,US Census 2024 Gazetteer,MATCHED
+United States,Utah,Logan,41.740256,-111.841764,US Census 2024 Gazetteer,MATCHED
+United States,Utah,Murray,40.650654,-111.886568,US Census 2024 Gazetteer,MATCHED
+United States,Utah,Orem,40.298065,-111.699445,US Census 2024 Gazetteer,MATCHED
+United States,Utah,Pleasant Grove,40.371497,-111.741281,US Census 2024 Gazetteer,MATCHED
+United States,Utah,Provo,40.245312,-111.645057,US Census 2024 Gazetteer,MATCHED
+United States,Utah,Salt Lake City,40.776928,-111.930991,US Census 2024 Gazetteer,MATCHED
+United States,Utah,West Jordan,40.602666,-112.001255,US Census 2024 Gazetteer,MATCHED
+United States,Vermont,Burlington,44.491927,-73.238882,US Census 2024 Gazetteer,MATCHED
+United States,Virginia,Alexandria,38.819251,-77.08367,US Census 2024 Gazetteer,MATCHED
+United States,Virginia,Arlington,38.878337,-77.100703,US Census 2024 Gazetteer,MATCHED
+United States,Virginia,Charlottesville,38.037658,-78.485381,US Census 2024 Gazetteer,MATCHED
+United States,Virginia,Chesapeake,36.679376,-76.301788,US Census 2024 Gazetteer,MATCHED
+United States,Virginia,Hampton,37.047961,-76.297293,US Census 2024 Gazetteer,MATCHED
+United States,Virginia,Harrisonburg,38.436255,-78.873303,US Census 2024 Gazetteer,MATCHED
+United States,Virginia,Newport News,37.076136,-76.52198,US Census 2024 Gazetteer,MATCHED
+United States,Virginia,Richmond,37.531399,-77.476009,US Census 2024 Gazetteer,MATCHED
+United States,Virginia,Salem,37.285333,-80.055241,US Census 2024 Gazetteer,MATCHED
+United States,Virginia,Springfield,38.781571,-77.183921,US Census 2024 Gazetteer,MATCHED
+United States,Virginia,Suffolk,36.697157,-76.634781,US Census 2024 Gazetteer,MATCHED
+United States,Virginia,Virginia Beach,36.779525,-76.029142,US Census 2024 Gazetteer,MATCHED
+United States,Virginia,Waynesboro,38.067157,-78.90142,US Census 2024 Gazetteer,MATCHED
+United States,Washington,Auburn,47.303773,-122.21,US Census 2024 Gazetteer,MATCHED
+United States,Washington,Bellevue,47.597837,-122.15648,US Census 2024 Gazetteer,MATCHED
+United States,Washington,Bellingham,48.753442,-122.470179,US Census 2024 Gazetteer,MATCHED
+United States,Washington,Covington,47.364793,-122.104561,US Census 2024 Gazetteer,MATCHED
+United States,Washington,Des Moines,47.388708,-122.317581,US Census 2024 Gazetteer,MATCHED
+United States,Washington,Edmonds,47.813604,-122.35333,US Census 2024 Gazetteer,MATCHED
+United States,Washington,Everett,47.965413,-122.189895,US Census 2024 Gazetteer,MATCHED
+United States,Washington,Kent,47.38797,-122.212727,US Census 2024 Gazetteer,MATCHED
+United States,Washington,Longview,46.145707,-122.964299,US Census 2024 Gazetteer,MATCHED
+United States,Washington,Marysville,48.080214,-122.154312,US Census 2024 Gazetteer,MATCHED
+United States,Washington,Olympia,47.040604,-122.895,US Census 2024 Gazetteer,MATCHED
+United States,Washington,Pasco,46.266113,-119.121426,US Census 2024 Gazetteer,MATCHED
+United States,Washington,Redmond,47.677924,-122.115336,US Census 2024 Gazetteer,MATCHED
+United States,Washington,Renton,47.47919,-122.194613,US Census 2024 Gazetteer,MATCHED
+United States,Washington,Seattle,47.619335,-122.351538,US Census 2024 Gazetteer,MATCHED
+United States,Washington,Spokane,47.666935,-117.433322,US Census 2024 Gazetteer,MATCHED
+United States,Washington,Vancouver,45.637156,-122.596567,US Census 2024 Gazetteer,MATCHED
+United States,West Virginia,Wheeling,40.073753,-80.696027,US Census 2024 Gazetteer,MATCHED
+United States,Wisconsin,Appleton,44.278873,-88.388284,US Census 2024 Gazetteer,MATCHED
+United States,Wisconsin,Eau Claire,44.818343,-91.494769,US Census 2024 Gazetteer,MATCHED
+United States,Wisconsin,Franklin,42.883879,-88.011548,US Census 2024 Gazetteer,MATCHED
+United States,Wisconsin,Green Bay,44.521542,-87.986568,US Census 2024 Gazetteer,MATCHED
+United States,Wisconsin,Kenosha,42.587526,-87.879996,US Census 2024 Gazetteer,MATCHED
+United States,Wisconsin,La Crosse,43.824685,-91.224616,US Census 2024 Gazetteer,MATCHED
+United States,Wisconsin,Madison,43.087815,-89.429856,US Census 2024 Gazetteer,MATCHED
+United States,Wisconsin,Milwaukee,43.063348,-87.966695,US Census 2024 Gazetteer,MATCHED
+United States,Wisconsin,Sheboygan,43.738713,-87.731531,US Census 2024 Gazetteer,MATCHED
+United States,Wisconsin,Superior,46.692119,-92.080356,US Census 2024 Gazetteer,MATCHED
+United States,Wisconsin,Waukesha,43.009084,-88.245062,US Census 2024 Gazetteer,MATCHED
+United States,Wisconsin,Wausau,44.961766,-89.646538,US Census 2024 Gazetteer,MATCHED
+United States,Wisconsin,West Allis,43.007186,-88.028986,US Census 2024 Gazetteer,MATCHED
+United States,Wyoming,Cheyenne,41.128702,-104.790778,US Census 2024 Gazetteer,MATCHED
+Canada,Alberta,Calgary,51.0458333,-114.0574999,Government of Canada Geolocator API (geolocator.api.geo.ca),MATCHED
+Canada,Alberta,Edmonton,53.5344445,-113.4902778,Government of Canada Geolocator API (geolocator.api.geo.ca),MATCHED
+Canada,British Columbia,Vancouver,49.261111,-123.113889,Government of Canada Geolocator API (geolocator.api.geo.ca),MATCHED
+Canada,Manitoba,Winnipeg,49.884444,-97.146389,Government of Canada Geolocator API (geolocator.api.geo.ca),MATCHED
+Canada,New Brunswick,Moncton,46.099479,-64.799802,Government of Canada Geolocator API (geolocator.api.geo.ca),MATCHED
+Canada,Newfoundland and Labrador,St. John's,47.482197,-52.797069,Government of Canada Geolocator API (geolocator.api.geo.ca),MATCHED
+Canada,Nova Scotia,Halifax,44.647401,-63.590651,Government of Canada Geolocator API (geolocator.api.geo.ca),MATCHED
+Canada,Ontario,Toronto,43.7417,-79.3733,Government of Canada Geolocator API (geolocator.api.geo.ca),MATCHED
+Canada,Prince Edward Island,Charlottetown,46.240278,-63.134722,Government of Canada Geolocator API (geolocator.api.geo.ca),MATCHED
+Canada,Quebec,Montreal,45.508822,-73.554077,Government of Canada Geolocator API (geolocator.api.geo.ca),MATCHED
+Canada,Quebec,Quebec City,46.813819,-71.207997,Government of Canada Geolocator API (geolocator.api.geo.ca),MATCHED
+Canada,Saskatchewan,Regina,50.4548389,-104.6066083,Government of Canada Geolocator API (geolocator.api.geo.ca),MATCHED

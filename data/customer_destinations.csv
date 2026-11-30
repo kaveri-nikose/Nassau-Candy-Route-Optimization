@@ -1,0 +1,617 @@
+Country/Region,State/Province,City,Total_Records,Unique_Orders,Unique_Postal_Codes
+Canada,Alberta,Calgary,18,16,2
+Canada,Alberta,Edmonton,8,6,1
+Canada,British Columbia,Vancouver,22,22,5
+Canada,Manitoba,Winnipeg,12,8,2
+Canada,New Brunswick,Moncton,8,8,1
+Canada,Newfoundland and Labrador,St. John's,6,5,1
+Canada,Nova Scotia,Halifax,6,6,1
+Canada,Ontario,Toronto,58,41,4
+Canada,Prince Edward Island,Charlottetown,10,8,1
+Canada,Quebec,Montreal,34,29,3
+Canada,Quebec,Quebec City,16,9,1
+Canada,Saskatchewan,Regina,2,2,1
+United States,Alabama,Auburn,6,5,1
+United States,Alabama,Decatur,13,11,1
+United States,Alabama,Florence,5,4,1
+United States,Alabama,Hoover,4,3,1
+United States,Alabama,Huntsville,10,9,1
+United States,Alabama,Mobile,11,10,1
+United States,Alabama,Montgomery,10,9,1
+United States,Alabama,Tuscaloosa,2,2,1
+United States,Arizona,Avondale,6,6,1
+United States,Arizona,Bullhead City,2,2,1
+United States,Arizona,Chandler,7,6,1
+United States,Arizona,Gilbert,15,12,1
+United States,Arizona,Glendale,23,21,1
+United States,Arizona,Mesa,28,22,1
+United States,Arizona,Peoria,16,12,1
+United States,Arizona,Phoenix,63,56,1
+United States,Arizona,Scottsdale,12,10,1
+United States,Arizona,Sierra Vista,3,3,1
+United States,Arizona,Tempe,13,10,1
+United States,Arizona,Tucson,32,26,1
+United States,Arizona,Yuma,4,4,1
+United States,Arkansas,Conway,1,1,1
+United States,Arkansas,Fayetteville,14,12,1
+United States,Arkansas,Hot Springs,4,4,1
+United States,Arkansas,Jonesboro,11,9,1
+United States,Arkansas,Little Rock,24,16,1
+United States,Arkansas,Pine Bluff,2,2,1
+United States,Arkansas,Rogers,1,1,1
+United States,Arkansas,Springdale,1,1,1
+United States,Arkansas,Texarkana,2,2,1
+United States,California,Anaheim,27,19,1
+United States,California,Antioch,1,1,1
+United States,California,Apple Valley,7,7,1
+United States,California,Bakersfield,16,12,1
+United States,California,Brentwood,16,12,1
+United States,California,Burbank,3,1,1
+United States,California,Camarillo,5,4,1
+United States,California,Chico,11,9,1
+United States,California,Chula Vista,3,3,1
+United States,California,Citrus Heights,1,1,1
+United States,California,Coachella,2,2,1
+United States,California,Concord,8,8,1
+United States,California,Costa Mesa,11,10,1
+United States,California,Danville,6,6,1
+United States,California,Davis,1,1,1
+United States,California,Dublin,1,1,1
+United States,California,El Cajon,2,2,1
+United States,California,Encinitas,5,3,1
+United States,California,Escondido,3,3,1
+United States,California,Fairfield,9,5,1
+United States,California,Fresno,26,21,1
+United States,California,Hesperia,4,4,1
+United States,California,Huntington Beach,6,6,1
+United States,California,Inglewood,16,13,1
+United States,California,La Mesa,2,2,1
+United States,California,La Quinta,1,1,1
+United States,California,Laguna Niguel,4,4,1
+United States,California,Lake Elsinore,1,1,1
+United States,California,Lake Forest,6,5,1
+United States,California,Lakewood,8,8,1
+United States,California,Lancaster,5,5,1
+United States,California,Lodi,2,2,1
+United States,California,Long Beach,27,21,1
+United States,California,Los Angeles,747,629,6
+United States,California,Manteca,3,2,1
+United States,California,Mission Viejo,5,3,1
+United States,California,Modesto,3,3,1
+United States,California,Montebello,1,1,1
+United States,California,Moreno Valley,10,10,1
+United States,California,Morgan Hill,4,3,1
+United States,California,Murrieta,1,1,1
+United States,California,Oakland,26,21,1
+United States,California,Oceanside,8,7,1
+United States,California,Ontario,1,1,1
+United States,California,Oxnard,9,8,1
+United States,California,Pasadena,25,21,1
+United States,California,Pico Rivera,1,1,1
+United States,California,Pomona,7,6,1
+United States,California,Rancho Cucamonga,4,4,1
+United States,California,Redding,1,1,1
+United States,California,Redlands,16,10,1
+United States,California,Redondo Beach,8,6,1
+United States,California,Redwood City,1,1,1
+United States,California,Riverside,14,13,1
+United States,California,Roseville,14,10,1
+United States,California,Sacramento,13,11,1
+United States,California,Salinas,8,7,1
+United States,California,San Bernardino,9,7,1
+United States,California,San Clemente,2,1,1
+United States,California,San Diego,170,149,3
+United States,California,San Francisco,510,430,3
+United States,California,San Gabriel,3,2,1
+United States,California,San Jose,42,37,1
+United States,California,San Luis Obispo,1,1,1
+United States,California,San Mateo,1,1,1
+United States,California,Santa Ana,14,13,1
+United States,California,Santa Barbara,8,8,1
+United States,California,Santa Clara,6,5,1
+United States,California,Santa Maria,1,1,1
+United States,California,Stockton,6,6,1
+United States,California,Sunnyvale,6,5,1
+United States,California,Temecula,4,3,1
+United States,California,Thousand Oaks,5,5,1
+United States,California,Torrance,4,4,1
+United States,California,Vacaville,1,1,1
+United States,California,Vallejo,6,6,1
+United States,California,Visalia,4,3,1
+United States,California,Westminster,17,10,1
+United States,California,Whittier,1,1,1
+United States,California,Woodland,3,3,1
+United States,California,Yucaipa,1,1,1
+United States,Colorado,Arvada,4,3,1
+United States,Colorado,Aurora,34,27,1
+United States,Colorado,Broomfield,5,3,1
+United States,Colorado,Colorado Springs,25,18,1
+United States,Colorado,Commerce City,1,1,1
+United States,Colorado,Denver,44,34,1
+United States,Colorado,Englewood,2,1,1
+United States,Colorado,Fort Collins,7,6,1
+United States,Colorado,Greeley,2,2,1
+United States,Colorado,Littleton,1,1,1
+United States,Colorado,Longmont,3,3,1
+United States,Colorado,Louisville,24,19,1
+United States,Colorado,Loveland,4,4,1
+United States,Colorado,Parker,8,4,1
+United States,Colorado,Pueblo,8,8,1
+United States,Colorado,Thornton,10,6,1
+United States,Connecticut,Bristol,8,8,1
+United States,Connecticut,Danbury,1,1,1
+United States,Connecticut,Fairfield,19,19,1
+United States,Connecticut,Manchester,11,8,1
+United States,Connecticut,Meriden,11,10,1
+United States,Connecticut,Middletown,9,8,1
+United States,Connecticut,Milford,6,4,1
+United States,Connecticut,Norwich,4,4,1
+United States,Connecticut,Shelton,2,2,1
+United States,Connecticut,Waterbury,11,10,1
+United States,Delaware,Dover,9,9,1
+United States,Delaware,Newark,60,50,1
+United States,Delaware,Wilmington,27,21,1
+United States,District of Columbia,Washington,10,8,1
+United States,Florida,Apopka,7,7,1
+United States,Florida,Boca Raton,3,3,1
+United States,Florida,Boynton Beach,10,8,1
+United States,Florida,Coral Gables,2,2,1
+United States,Florida,Coral Springs,8,7,1
+United States,Florida,Daytona Beach,4,3,1
+United States,Florida,Delray Beach,3,3,1
+United States,Florida,Deltona,5,5,1
+United States,Florida,Fort Lauderdale,15,15,1
+United States,Florida,Hialeah,18,17,1
+United States,Florida,Hollywood,11,11,1
+United States,Florida,Homestead,3,3,1
+United States,Florida,Jacksonville,75,63,1
+United States,Florida,Jupiter,1,1,1
+United States,Florida,Kissimmee,1,1,1
+United States,Florida,Lakeland,22,13,1
+United States,Florida,Margate,1,1,1
+United States,Florida,Melbourne,1,1,1
+United States,Florida,Miami,57,47,3
+United States,Florida,Miramar,8,6,1
+United States,Florida,North Miami,2,2,1
+United States,Florida,Orlando,11,9,1
+United States,Florida,Ormond Beach,1,1,1
+United States,Florida,Palm Coast,5,5,1
+United States,Florida,Pembroke Pines,14,8,1
+United States,Florida,Pensacola,1,1,1
+United States,Florida,Plantation,11,8,1
+United States,Florida,Pompano Beach,3,2,1
+United States,Florida,Port Orange,1,1,1
+United States,Florida,Port Saint Lucie,3,3,1
+United States,Florida,Saint Petersburg,14,11,1
+United States,Florida,Sanford,2,2,1
+United States,Florida,Tallahassee,17,15,1
+United States,Florida,Tamarac,4,4,1
+United States,Florida,Tampa,36,27,1
+United States,Florida,West Palm Beach,3,3,1
+United States,Georgia,Athens,8,7,1
+United States,Georgia,Atlanta,39,30,1
+United States,Georgia,Columbus,68,60,1
+United States,Georgia,East Point,3,2,1
+United States,Georgia,Macon,6,6,1
+United States,Georgia,Marietta,7,6,1
+United States,Georgia,Roswell,18,15,1
+United States,Georgia,Sandy Springs,14,10,1
+United States,Georgia,Smyrna,17,11,1
+United States,Georgia,Warner Robins,2,2,1
+United States,Georgia,Woodstock,2,2,1
+United States,Idaho,Boise,4,3,1
+United States,Idaho,Caldwell,3,2,1
+United States,Idaho,Lewiston,1,1,1
+United States,Idaho,Meridian,4,3,1
+United States,Idaho,Pocatello,7,7,1
+United States,Idaho,Twin Falls,2,2,1
+United States,Illinois,Arlington Heights,1,1,1
+United States,Illinois,Aurora,34,28,1
+United States,Illinois,Bloomington,8,7,1
+United States,Illinois,Bolingbrook,6,4,1
+United States,Illinois,Buffalo Grove,2,2,1
+United States,Illinois,Carol Stream,5,5,1
+United States,Illinois,Champaign,1,1,1
+United States,Illinois,Chicago,314,276,3
+United States,Illinois,Danville,1,1,1
+United States,Illinois,Decatur,22,20,1
+United States,Illinois,Des Plaines,6,5,1
+United States,Illinois,Elmhurst,4,4,1
+United States,Illinois,Evanston,4,3,1
+United States,Illinois,Frankfort,2,2,1
+United States,Illinois,Freeport,4,4,1
+United States,Illinois,Glenview,1,1,1
+United States,Illinois,Highland Park,7,5,1
+United States,Illinois,Naperville,8,8,1
+United States,Illinois,Normal,1,1,1
+United States,Illinois,Oak Park,1,1,1
+United States,Illinois,Orland Park,1,1,1
+United States,Illinois,Oswego,3,3,1
+United States,Illinois,Palatine,1,1,1
+United States,Illinois,Park Ridge,3,3,1
+United States,Illinois,Peoria,7,6,1
+United States,Illinois,Quincy,9,8,1
+United States,Illinois,Rockford,11,10,1
+United States,Illinois,Romeoville,1,1,1
+United States,Illinois,Saint Charles,6,5,1
+United States,Illinois,Skokie,11,9,1
+United States,Illinois,Tinley Park,1,1,1
+United States,Illinois,Wheeling,3,3,1
+United States,Illinois,Woodstock,3,3,1
+United States,Indiana,Bloomington,7,6,1
+United States,Indiana,Columbus,34,30,1
+United States,Indiana,Elkhart,2,2,1
+United States,Indiana,Greenwood,4,3,1
+United States,Indiana,Indianapolis,23,20,1
+United States,Indiana,La Porte,8,6,1
+United States,Indiana,Lafayette,12,10,1
+United States,Indiana,Lawrence,11,11,1
+United States,Indiana,Mishawaka,2,2,1
+United States,Indiana,New Albany,4,2,1
+United States,Indiana,New Castle,2,2,1
+United States,Indiana,Noblesville,4,3,1
+United States,Indiana,Portage,1,1,1
+United States,Indiana,Richmond,29,21,1
+United States,Indiana,South Bend,6,4,1
+United States,Iowa,Burlington,3,3,1
+United States,Iowa,Cedar Rapids,1,1,1
+United States,Iowa,Des Moines,12,10,1
+United States,Iowa,Dubuque,3,3,1
+United States,Iowa,Iowa City,1,1,1
+United States,Iowa,Marion,6,4,1
+United States,Iowa,Urbandale,3,3,1
+United States,Iowa,Waterloo,1,1,1
+United States,Kansas,Garden City,5,5,1
+United States,Kansas,Manhattan,1,1,1
+United States,Kansas,Olathe,5,4,1
+United States,Kansas,Overland Park,6,6,1
+United States,Kansas,Wichita,7,7,1
+United States,Kentucky,Bowling Green,2,2,1
+United States,Kentucky,Florence,10,8,1
+United States,Kentucky,Georgetown,8,7,1
+United States,Kentucky,Henderson,48,38,1
+United States,Kentucky,Louisville,33,26,1
+United States,Kentucky,Murray,2,2,1
+United States,Kentucky,Owensboro,2,2,1
+United States,Kentucky,Richmond,34,27,1
+United States,Louisiana,Bossier City,6,5,1
+United States,Louisiana,Kenner,2,2,1
+United States,Louisiana,Lafayette,19,18,1
+United States,Louisiana,Lake Charles,3,3,1
+United States,Louisiana,Monroe,12,10,1
+United States,Maine,Bangor,5,5,1
+United States,Maine,Lewiston,3,2,1
+United States,Maryland,Baltimore,43,30,1
+United States,Maryland,Clinton,29,22,1
+United States,Maryland,Columbia,23,19,1
+United States,Maryland,Gaithersburg,2,2,1
+United States,Maryland,Hagerstown,1,1,1
+United States,Maryland,Laurel,2,2,1
+United States,Maryland,Rockville,5,4,1
+United States,Massachusetts,Andover,4,3,1
+United States,Massachusetts,Beverly,3,2,1
+United States,Massachusetts,Cambridge,6,6,1
+United States,Massachusetts,Everett,21,15,1
+United States,Massachusetts,Franklin,17,14,1
+United States,Massachusetts,Holyoke,1,1,1
+United States,Massachusetts,Lawrence,33,24,1
+United States,Massachusetts,Leominster,6,5,1
+United States,Massachusetts,Lowell,16,13,1
+United States,Massachusetts,Malden,3,3,1
+United States,Massachusetts,Marlborough,2,2,1
+United States,Massachusetts,New Bedford,5,4,1
+United States,Massachusetts,Quincy,11,8,1
+United States,Massachusetts,Revere,7,6,1
+United States,Michigan,Ann Arbor,5,4,1
+United States,Michigan,Canton,3,3,1
+United States,Michigan,Dearborn,5,3,1
+United States,Michigan,Dearborn Heights,6,4,1
+United States,Michigan,Detroit,115,90,3
+United States,Michigan,Grand Rapids,7,7,1
+United States,Michigan,Holland,3,3,1
+United States,Michigan,Jackson,38,33,1
+United States,Michigan,Lansing,8,5,1
+United States,Michigan,Lincoln Park,3,3,1
+United States,Michigan,Midland,12,11,1
+United States,Michigan,Mount Pleasant,1,1,1
+United States,Michigan,Oak Park,2,2,1
+United States,Michigan,Rochester Hills,1,1,1
+United States,Michigan,Roseville,6,6,1
+United States,Michigan,Royal Oak,2,2,1
+United States,Michigan,Saginaw,6,5,1
+United States,Michigan,Sterling Heights,3,3,1
+United States,Michigan,Taylor,3,3,1
+United States,Michigan,Trenton,13,11,1
+United States,Michigan,Westland,13,9,1
+United States,Minnesota,Apple Valley,2,2,1
+United States,Minnesota,Coon Rapids,2,2,1
+United States,Minnesota,Cottage Grove,2,2,1
+United States,Minnesota,Eagan,8,7,1
+United States,Minnesota,Lakeville,15,13,1
+United States,Minnesota,Maple Grove,4,4,1
+United States,Minnesota,Minneapolis,23,18,1
+United States,Minnesota,Moorhead,2,2,1
+United States,Minnesota,Rochester,17,14,1
+United States,Minnesota,Roseville,6,4,1
+United States,Minnesota,Saint Cloud,3,2,1
+United States,Minnesota,Saint Paul,2,2,1
+United States,Minnesota,Woodbury,3,3,1
+United States,Mississippi,Gulfport,3,3,1
+United States,Mississippi,Hattiesburg,9,6,1
+United States,Mississippi,Jackson,34,28,1
+United States,Mississippi,Southaven,7,6,1
+United States,Missouri,Columbia,10,7,1
+United States,Missouri,Gladstone,2,2,1
+United States,Missouri,Independence,2,2,1
+United States,Missouri,Jefferson City,1,1,1
+United States,Missouri,Kirkwood,2,2,1
+United States,Missouri,Saint Charles,4,4,1
+United States,Missouri,Saint Louis,5,5,1
+United States,Missouri,Saint Peters,1,1,1
+United States,Missouri,Springfield,39,32,1
+United States,Montana,Billings,1,1,1
+United States,Montana,Bozeman,2,2,1
+United States,Montana,Great Falls,8,5,1
+United States,Montana,Helena,3,3,1
+United States,Montana,Missoula,1,1,1
+United States,Nebraska,Fremont,8,8,1
+United States,Nebraska,Grand Island,1,1,1
+United States,Nebraska,Norfolk,1,1,1
+United States,Nebraska,Omaha,28,23,1
+United States,Nevada,Henderson,3,3,1
+United States,Nevada,Las Vegas,13,13,1
+United States,Nevada,North Las Vegas,16,14,1
+United States,Nevada,Reno,4,3,1
+United States,Nevada,Sparks,3,3,1
+United States,New Hampshire,Concord,15,14,1
+United States,New Hampshire,Dover,10,10,1
+United States,New Hampshire,Nashua,2,2,1
+United States,New Jersey,Atlantic City,1,1,1
+United States,New Jersey,Bayonne,3,2,1
+United States,New Jersey,Belleville,10,8,1
+United States,New Jersey,Bridgeton,2,2,1
+United States,New Jersey,Clifton,2,2,1
+United States,New Jersey,East Orange,5,4,1
+United States,New Jersey,Hackensack,6,3,1
+United States,New Jersey,Lakewood,24,21,1
+United States,New Jersey,Linden,1,1,1
+United States,New Jersey,Morristown,7,6,1
+United States,New Jersey,New Brunswick,2,2,1
+United States,New Jersey,Orange,6,6,1
+United States,New Jersey,Passaic,6,4,1
+United States,New Jersey,Paterson,20,16,1
+United States,New Jersey,Perth Amboy,8,7,1
+United States,New Jersey,Plainfield,13,10,1
+United States,New Jersey,Vineland,8,7,1
+United States,New Jersey,Westfield,6,6,1
+United States,New Mexico,Albuquerque,14,12,1
+United States,New Mexico,Carlsbad,11,10,1
+United States,New Mexico,Clovis,2,2,1
+United States,New Mexico,Farmington,3,3,1
+United States,New Mexico,Las Cruces,3,3,1
+United States,New Mexico,Rio Rancho,2,2,1
+United States,New Mexico,Santa Fe,2,2,1
+United States,New York,Auburn,17,11,1
+United States,New York,Buffalo,10,9,1
+United States,New York,Freeport,6,6,1
+United States,New York,Hempstead,11,10,1
+United States,New York,Jamestown,2,2,1
+United States,New York,Lindenhurst,1,1,1
+United States,New York,Long Beach,34,31,1
+United States,New York,Mount Vernon,8,7,1
+United States,New York,New Rochelle,9,7,1
+United States,New York,New York City,915,761,4
+United States,New York,Niagara Falls,3,3,1
+United States,New York,Oceanside,22,16,1
+United States,New York,Rochester,36,33,1
+United States,New York,Rome,6,5,1
+United States,New York,Troy,15,12,1
+United States,New York,Utica,8,6,1
+United States,New York,Watertown,10,10,1
+United States,New York,Yonkers,15,12,1
+United States,North Carolina,Asheville,7,7,1
+United States,North Carolina,Burlington,11,10,1
+United States,North Carolina,Cary,6,6,1
+United States,North Carolina,Chapel Hill,1,1,1
+United States,North Carolina,Charlotte,52,42,1
+United States,North Carolina,Concord,8,7,1
+United States,North Carolina,Durham,9,9,1
+United States,North Carolina,Fayetteville,27,21,1
+United States,North Carolina,Gastonia,4,3,1
+United States,North Carolina,Goldsboro,1,1,1
+United States,North Carolina,Greensboro,13,12,1
+United States,North Carolina,Greenville,9,8,1
+United States,North Carolina,Hickory,2,2,1
+United States,North Carolina,Jacksonville,50,43,1
+United States,North Carolina,Monroe,9,9,1
+United States,North Carolina,Raleigh,22,18,1
+United States,North Carolina,Thomasville,3,3,1
+United States,North Carolina,Wilmington,9,9,1
+United States,North Carolina,Wilson,6,5,1
+United States,North Dakota,Fargo,7,5,1
+United States,Ohio,Akron,21,16,1
+United States,Ohio,Bowling Green,8,6,1
+United States,Ohio,Cincinnati,17,14,1
+United States,Ohio,Cleveland,42,38,1
+United States,Ohio,Columbus,120,98,1
+United States,Ohio,Cuyahoga Falls,3,3,1
+United States,Ohio,Dublin,13,9,1
+United States,Ohio,Elyria,1,1,1
+United States,Ohio,Fairfield,17,17,1
+United States,Ohio,Grove City,2,2,1
+United States,Ohio,Hamilton,4,4,1
+United States,Ohio,Kent,5,5,1
+United States,Ohio,Lakewood,17,17,1
+United States,Ohio,Lancaster,31,26,1
+United States,Ohio,Lorain,9,8,1
+United States,Ohio,Marion,14,12,1
+United States,Ohio,Mason,3,3,1
+United States,Ohio,Medina,9,7,1
+United States,Ohio,Mentor,6,3,1
+United States,Ohio,Newark,35,26,1
+United States,Ohio,Parma,10,7,1
+United States,Ohio,Springfield,36,30,1
+United States,Ohio,Toledo,32,27,1
+United States,Ohio,Troy,14,13,1
+United States,Oklahoma,Broken Arrow,5,5,1
+United States,Oklahoma,Edmond,2,2,1
+United States,Oklahoma,Lawton,4,4,1
+United States,Oklahoma,Muskogee,4,4,1
+United States,Oklahoma,Norman,2,2,1
+United States,Oklahoma,Oklahoma City,23,18,1
+United States,Oklahoma,Tulsa,26,21,1
+United States,Oregon,Eugene,6,5,1
+United States,Oregon,Gresham,5,5,1
+United States,Oregon,Hillsboro,4,3,1
+United States,Oregon,Medford,4,4,1
+United States,Oregon,Portland,24,24,1
+United States,Oregon,Redmond,8,7,1
+United States,Oregon,Salem,27,21,1
+United States,Oregon,Springfield,38,29,1
+United States,Oregon,Tigard,8,7,1
+United States,Pennsylvania,Allentown,7,4,1
+United States,Pennsylvania,Altoona,2,1,1
+United States,Pennsylvania,Bethlehem,5,4,1
+United States,Pennsylvania,Chester,16,11,1
+United States,Pennsylvania,Lancaster,10,8,1
+United States,Pennsylvania,Philadelphia,537,450,4
+United States,Pennsylvania,Reading,5,5,1
+United States,Pennsylvania,York,5,4,1
+United States,Rhode Island,Cranston,16,11,1
+United States,Rhode Island,Providence,31,26,1
+United States,Rhode Island,Warwick,5,5,1
+United States,Rhode Island,Woonsocket,4,4,1
+United States,South Carolina,Columbia,30,22,1
+United States,South Carolina,Florence,6,6,1
+United States,South Carolina,Mount Pleasant,1,1,1
+United States,South Carolina,North Charleston,2,2,1
+United States,South Carolina,Rock Hill,1,1,1
+United States,South Carolina,Summerville,2,2,1
+United States,South Dakota,Aberdeen,1,1,1
+United States,South Dakota,Rapid City,2,1,1
+United States,South Dakota,Sioux Falls,9,6,1
+United States,Tennessee,Bartlett,1,1,1
+United States,Tennessee,Bristol,5,5,1
+United States,Tennessee,Chattanooga,10,9,1
+United States,Tennessee,Clarksville,7,7,1
+United States,Tennessee,Columbia,18,15,1
+United States,Tennessee,Franklin,11,8,1
+United States,Tennessee,Hendersonville,5,5,1
+United States,Tennessee,Jackson,10,9,1
+United States,Tennessee,Johnson City,12,9,1
+United States,Tennessee,Knoxville,24,20,1
+United States,Tennessee,Lebanon,3,3,1
+United States,Tennessee,Memphis,30,21,1
+United States,Tennessee,Murfreesboro,11,8,1
+United States,Tennessee,Nashville,29,24,1
+United States,Tennessee,Smyrna,7,7,1
+United States,Texas,Abilene,1,1,1
+United States,Texas,Allen,4,4,1
+United States,Texas,Amarillo,10,8,1
+United States,Texas,Arlington,28,22,1
+United States,Texas,Austin,39,35,1
+United States,Texas,Baytown,1,1,1
+United States,Texas,Beaumont,5,5,1
+United States,Texas,Bedford,5,3,1
+United States,Texas,Brownsville,7,6,1
+United States,Texas,Bryan,6,5,1
+United States,Texas,Carrollton,15,12,1
+United States,Texas,Cedar Hill,2,2,1
+United States,Texas,College Station,3,3,1
+United States,Texas,Conroe,1,1,1
+United States,Texas,Coppell,4,4,1
+United States,Texas,Corpus Christi,8,8,1
+United States,Texas,Dallas,157,129,3
+United States,Texas,Deer Park,1,1,1
+United States,Texas,Edinburg,3,3,1
+United States,Texas,El Paso,19,17,1
+United States,Texas,Fort Worth,27,24,1
+United States,Texas,Frisco,2,2,1
+United States,Texas,Garland,4,3,1
+United States,Texas,Grand Prairie,13,10,1
+United States,Texas,Grapevine,2,2,1
+United States,Texas,Haltom City,4,4,1
+United States,Texas,Harlingen,5,5,1
+United States,Texas,Houston,377,323,4
+United States,Texas,Huntsville,26,20,1
+United States,Texas,Irving,8,8,1
+United States,Texas,Keller,1,1,1
+United States,Texas,La Porte,2,2,1
+United States,Texas,Laredo,13,9,1
+United States,Texas,League City,6,4,1
+United States,Texas,Lubbock,6,5,1
+United States,Texas,Mansfield,2,2,1
+United States,Texas,Mcallen,19,14,1
+United States,Texas,Mesquite,5,4,1
+United States,Texas,Missouri City,1,1,1
+United States,Texas,Odessa,5,4,1
+United States,Texas,Pasadena,17,15,1
+United States,Texas,Pearland,3,3,1
+United States,Texas,Pharr,4,3,1
+United States,Texas,Plano,15,13,1
+United States,Texas,Port Arthur,6,5,1
+United States,Texas,Richardson,2,2,1
+United States,Texas,Round Rock,7,7,1
+United States,Texas,San Angelo,4,4,1
+United States,Texas,San Antonio,59,46,1
+United States,Texas,San Marcos,4,2,1
+United States,Texas,Texas City,3,3,1
+United States,Texas,The Colony,3,2,1
+United States,Texas,Tyler,5,5,1
+United States,Texas,Waco,6,6,1
+United States,Utah,Draper,3,3,1
+United States,Utah,Layton,1,1,1
+United States,Utah,Lehi,2,2,1
+United States,Utah,Logan,5,4,1
+United States,Utah,Murray,3,3,1
+United States,Utah,Orem,9,8,1
+United States,Utah,Pleasant Grove,7,6,1
+United States,Utah,Provo,10,7,1
+United States,Utah,Salt Lake City,8,6,1
+United States,Utah,West Jordan,5,4,1
+United States,Vermont,Burlington,11,10,1
+United States,Virginia,Alexandria,16,10,1
+United States,Virginia,Arlington,32,29,1
+United States,Virginia,Charlottesville,2,2,1
+United States,Virginia,Chesapeake,18,15,1
+United States,Virginia,Hampton,11,8,1
+United States,Virginia,Harrisonburg,7,6,1
+United States,Virginia,Newport News,12,9,1
+United States,Virginia,Richmond,27,21,1
+United States,Virginia,Salem,13,9,1
+United States,Virginia,Springfield,50,42,1
+United States,Virginia,Suffolk,10,9,1
+United States,Virginia,Virginia Beach,16,16,1
+United States,Virginia,Waynesboro,10,9,1
+United States,Washington,Auburn,1,1,1
+United States,Washington,Bellevue,6,6,1
+United States,Washington,Bellingham,3,3,1
+United States,Washington,Covington,4,4,1
+United States,Washington,Des Moines,7,5,1
+United States,Washington,Edmonds,14,10,1
+United States,Washington,Everett,1,1,1
+United States,Washington,Kent,8,6,1
+United States,Washington,Longview,3,3,1
+United States,Washington,Marysville,2,2,1
+United States,Washington,Olympia,5,5,1
+United States,Washington,Pasco,6,6,1
+United States,Washington,Redmond,3,3,1
+United States,Washington,Renton,3,3,1
+United States,Washington,Seattle,428,362,3
+United States,Washington,Spokane,7,7,1
+United States,Washington,Vancouver,5,5,1
+United States,West Virginia,Wheeling,4,4,1
+United States,Wisconsin,Appleton,2,2,1
+United States,Wisconsin,Eau Claire,6,6,1
+United States,Wisconsin,Franklin,9,7,1
+United States,Wisconsin,Green Bay,4,4,1
+United States,Wisconsin,Kenosha,9,6,1
+United States,Wisconsin,La Crosse,5,5,1
+United States,Wisconsin,Madison,10,8,1
+United States,Wisconsin,Milwaukee,45,37,1
+United States,Wisconsin,Sheboygan,4,4,1
+United States,Wisconsin,Superior,9,5,1
+United States,Wisconsin,Waukesha,1,1,1
+United States,Wisconsin,Wausau,4,4,1
+United States,Wisconsin,West Allis,2,2,1
+United States,Wyoming,Cheyenne,1,1,1
