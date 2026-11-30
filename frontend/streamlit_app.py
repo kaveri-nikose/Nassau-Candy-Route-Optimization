@@ -723,6 +723,23 @@ div[data-baseweb="select"] div[role="combobox"] {
     }
 }
 
+
+/* ROUTEOPS GLOBE IFRAME RESPONSIVE */
+@media (max-width: 700px) {
+    div[data-testid="stElementContainer"]:has(iframe) {
+        height: 480px !important;
+    }
+    div[data-testid="stElementContainer"]:has(iframe) iframe {
+        height: 470px !important;
+        width: 100% !important;
+    }
+}
+@media (min-width: 701px) and (max-width: 900px) {
+    div[data-testid="stElementContainer"]:has(iframe) iframe {
+        height: 580px !important;
+    }
+}
+
 </style>
 """, unsafe_allow_html=True)
 
@@ -1022,10 +1039,16 @@ if st.session_state["routeops_page"] == "Landing":
         globe.controls().enableDamping = true;
         globe.controls().dampingFactor = 0.08;
 
-        globe.width(el.clientWidth).height(720);
-        window.addEventListener('resize', () => {
-            globe.width(el.clientWidth).height(720);
-        });
+        const resizeGlobe = () => {
+            const w = el.clientWidth;
+            const h = window.innerWidth <= 600
+                ? Math.min(460, Math.max(340, w * 1.05))
+                : window.innerWidth <= 900 ? 560 : 720;
+            globe.width(w).height(h);
+        };
+
+        resizeGlobe();
+        window.addEventListener('resize', resizeGlobe);
     }
     </script>
     </div>
