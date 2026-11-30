@@ -628,6 +628,101 @@ div[data-baseweb="select"] div[role="combobox"] {
     -webkit-text-fill-color: #FFFFFF !important;
 }
 
+
+/* ROUTEOPS RESPONSIVE LAYOUT */
+
+/* Tablet */
+@media (max-width: 900px) {
+    .block-container {
+        padding: 1.25rem 1.25rem !important;
+        max-width: 100% !important;
+    }
+}
+
+/* Mobile and small tablets */
+@media (max-width: 700px) {
+    .block-container {
+        width: 100% !important;
+        max-width: 100% !important;
+        padding: 1rem 0.8rem !important;
+    }
+
+    [data-testid="stHorizontalBlock"] {
+        flex-wrap: wrap !important;
+        align-items: stretch !important;
+        gap: 0.75rem !important;
+    }
+
+    [data-testid="stHorizontalBlock"] > [data-testid="column"] {
+        min-width: min(100%, 260px) !important;
+        flex: 1 1 260px !important;
+    }
+
+    /* Keep metric cards in a compact two-column grid */
+    [data-testid="stHorizontalBlock"]:has([data-testid="stMetric"])
+    > [data-testid="column"] {
+        min-width: calc(50% - 0.5rem) !important;
+        flex: 1 1 calc(50% - 0.5rem) !important;
+    }
+
+    [data-testid="stMetric"] {
+        min-height: 85px !important;
+        padding: 12px !important;
+    }
+
+    [data-testid="stMetricValue"] {
+        font-size: 20px !important;
+    }
+
+    [data-testid="stMetricLabel"] {
+        font-size: 11px !important;
+    }
+
+    h1 { font-size: 27px !important; }
+    h2 { font-size: 23px !important; }
+    h3 { font-size: 19px !important; }
+
+    .stTabs [data-baseweb="tab"] {
+        font-size: 13px !important;
+        padding: 9px 10px !important;
+    }
+
+    [data-testid="stPlotlyChart"],
+    [data-testid="stDataFrame"],
+    [data-testid="stTable"] {
+        max-width: 100% !important;
+        min-width: 0 !important;
+    }
+
+    iframe {
+        max-width: 100% !important;
+    }
+
+    .stButton button,
+    .stDownloadButton button {
+        max-width: 100% !important;
+        white-space: normal !important;
+    }
+}
+
+/* Very small phones */
+@media (max-width: 400px) {
+    .block-container {
+        padding: 0.8rem 0.6rem !important;
+    }
+
+    h1 { font-size: 24px !important; }
+    h2 { font-size: 21px !important; }
+
+    [data-testid="stMetricValue"] {
+        font-size: 17px !important;
+    }
+
+    [data-testid="stMetric"] {
+        padding: 9px !important;
+    }
+}
+
 </style>
 """, unsafe_allow_html=True)
 
